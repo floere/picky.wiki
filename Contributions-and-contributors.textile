@@ -2,6 +2,7 @@ h1. Contributors
 
 In alphabetical order:
 * "Andreas Schacke":http://github.com/andi (interface) - see his "simple-navigation":http://github.com/andi/simple-navigation navigation plugin for webapps.
+* "Benno Baumgartner":http://bennobaumgartner.com/ - listen and vote on CC music on "his evolution player":http://evolutionplayer.com/.
 * "Eloy Duran":http://github.com/alloy (feedback on code) - many small and inspired ruby projects.
 * Fabian Roth (original ur-version)
 * Fritz Hanke (general feedback) - my dad, see "his impressive panoramic images":http://www.gigapan.org/profiles/22456/.
