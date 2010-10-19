@@ -1,0 +1,72 @@
+h1. Queries
+
+Queries search Picky indexes.
+
+Queries are defined in @app/application.rb@ like all other search specific options.
+
+h2. Example
+
+```ruby
+class PickySearch < Application
+  
+  # ...
+  
+  books_index = index # ...
+  dvd_index   = index # ...
+  music_index = index # ...
+  
+  # ...
+  
+  full_books = Query::Full.new books_index
+  live_books = Query::Live.new books_index
+  
+end
+```
+
+h2. Example with multiple indexes per Query
+
+```ruby
+class PickySearch < Application
+  
+  # ...
+  
+  books_index = index # ...
+  dvd_index   = index # ...
+  music_index = index # ...
+  
+  # ...
+  
+  full_books = Query::Full.new books_index
+  live_books = Query::Live.new books_index
+  
+end
+```
+
+h2. 
+
+books_index = index :books,
+                    Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml'),
+                    field(:title, :similarity => Similarity::DoubleLevenshtone.new(3)), # Up to three similar title word indexed.
+                    field(:author),
+                    field(:isbn,  :partial => Partial::None.new) # Partially searching on an ISBN makes not much sense.
+
+# Defines the maximum tokens (words) that pass through to the engine.
+#
+querying.maximum_tokens 5
+
+# Note that Picky needs the following characters to
+# pass through, as they are control characters: *"~:
+#
+querying.removes_characters(/[^a-zA-Z0-9\s\/\-\,\&\"\~\*\:]/)
+querying.stopwords(/\b(and|the|of|it|in|for)\b/)
+querying.splits_text_on(/[\s\/\-\,\&]+/)
+
+# The example defines two queries that use the same index(es).
+#
+# A Full query returns ids, combinations, and counts.
+# A Live query does return all that Full returns, without ids.
+#
+# Note: You can pass a query multiple indexes and it will combine them.
+#
+full_books = Query::Full.new books_index
+live_books = Query::Live.new books_index

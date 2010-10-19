@@ -1,0 +1,17 @@
+h1. Querying
+
+Querying is defined in @app/application.rb@ like all other search specific options.
+
+h2. Example
+
+```ruby
+class PickySearch < Application
+
+  # ...
+
+  route %r{^/books/full} => full_books_query
+  route %r{^/books/live} => live_books_query
+  root 200
+
+end
+```

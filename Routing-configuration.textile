@@ -1,5 +1,7 @@
 h1. Routing
 
+Routes define a mapping for URL paths like /searches?query=something to [[Picky Query objects|Queries Configuration]].
+
 Routing is defined in @app/application.rb@ like all other search specific options.
 
 h2. Example
