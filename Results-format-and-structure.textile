@@ -32,6 +32,7 @@ Picky gives you a hash:
           "pynchon" // The search term as picky interpreted it.
         ],
         ... // More search terms in this allocation.
+        [27], // An array of the found ids. Up to 20 per default, or more or less if you define otherwise. See [[Query Configuration]].
       ],
       ... // More allocations, ordered by weight, descending.
     ]
@@ -42,10 +43,15 @@ That's it. Simple and easy to remember :)
 
 h2. What is an allocation?
 
+It's a number of results, with additional metadata:
+* Which index it came from. (Helpful if you use multiple indexes in a Query)
+* What weight it has.
+* How many results are in this allocation.
+* The core of the allocation: What search terms were found in which categories. In the example below, both terms were found in the title.
+* An array of ids. Up to 20, by default.
+
 Say you've searched for "Pinchn~ Novel". You'll get an allocation from Picky, like this:
-```ruby
-["books",7.39,1,[["title","Pinchn~","pynchon"],["title","Novel","novel"]],[]]
-```
+@'["books",7.39,1,[["title","Pinchn~","pynchon"],["title","Novel","novel"]],[27]]@
 
 *"books"*: The name of the index this allocation is coming from.
 *7.39*: The weight of this allocation. You can increase this by setting weights in the Query configuration, see [[Query Configuration]].
