@@ -1,17 +1,57 @@
 h1. Querying
 
+Querying options define what Picky does with your query before actually searching. E.g. where does it split the search terms?
+
 Querying is defined in @app/application.rb@ like all other search specific options.
 
-h2. Example
+h2. Examples
 
 ```ruby
 class PickySearch < Application
 
   # ...
-
-  route %r{^/books/full} => full_books_query
-  route %r{^/books/live} => live_books_query
-  root 200
-
+  
+  querying.removes_characters(/[^a-zA-Z0-9\s\/\-\,\&\"\~\*\:]/)
+  querying.contracts_expressions(/Mr\.|Mister/, 'mr ')
+  querying.stopwords(/\b(and|the|of|it|in|for)\b/)
+  querying.normalizes_words([
+    [//, ''],
+    [//, '']
+  ])
+  querying.splits_text_on(/[\s\/\-\,\&]+/)
+  querying.removes_characters_after_splitting(//)
+  
+  # ...
+  
 end
 ```
+
+h2. Options
+
+Picky offers 6 different filters to handle query text. Those are described further down.
+* removes_characters(regexp)
+* contracts_expressions(regexp, replacement)
+* stopwords(regexp)
+* normalizes_words(array of [regexp, replacement])
+* splits_text_on(regexp)
+* removes_characters_after_splitting(regexp)
+
+By default, there is only one of these defined:
+@splits_text_on(/\s/)@
+So, if none of the above options is defined, Picky splits on whitespaces (\s).
+
+h3. removes_characters(regexp)
+
+h3. contracts_expressions(regexp, replacement)
+
+h3. stopwords(regexp)
+
+h3. normalizes_words(array of [regexp, replacement])
+
+h3. splits_text_on(regexp)
+
+Define how the text is split into tokens. Tokens are what Picky works with and tries to find in indexes.
+
+So, if you define @splits_text_on(/\s/)@, then Picky will split input text "my beautiful query" into tokens [:my, :beautiful, :query].
+
+h3. removes_characters_after_splitting(regexp)
