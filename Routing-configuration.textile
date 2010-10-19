@@ -18,7 +18,7 @@ end
 
 @root 200@ is convenience for @route %r{^/$} => an empty 200 success response@
 
-h3. route(path_mapping_hash)
+h2. route(path_mapping_hash)
 
 It's simple. @route@ maps multiple (or just one) path matching regexps to queries.
 
@@ -34,7 +34,7 @@ end
 
 This will match all URL paths beginning with @/books/full@ and map the request to the query @my_query@.
 
-h3. Matching query params
+h2. Matching query params
 
 route has another trick up its sleeve, it can also match a query param (just a single one):
 
