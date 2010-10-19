@@ -20,7 +20,7 @@ end
 
 h3. route(path_mapping_hash)
 
-It's simple. @route@ maps a path matching regexp to a query.
+It's simple. @route@ maps multiple (or just one) path matching regexps to queries.
 
 ```ruby
 class PickySearch < Application
