@@ -10,7 +10,7 @@ You get back a JSON formatted string from Picky:
 
 h2. The format
 
-JSON.
+[[JSON|http://www.json.org/]]. A very lightweight data interchange format. Picky is using a very fast, C-based lib to put the JSON strings together. The client is using the same lib to unwrap the JSON-formatted results. 
 
 h2. The structure
 
