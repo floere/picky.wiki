@@ -1,1 +1,12 @@
-Bla
+h1. Picky Wiki
+
+Welcome to the Picky Wiki!
+
+Picky is a really _easy to use_ and _fast_ Ruby search engine that helps your users _find what they are looking for_.
+
+h2. Helpful Links
+
+[[Wiki Overview|Overview And Linkage]]
+[[The official introductory page|http://floere.github.com/picky/]] (Check the Getting Started section if you're just, well, getting started)
+
+*Thanks for stopping by!*
