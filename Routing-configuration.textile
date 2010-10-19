@@ -16,7 +16,7 @@ class PickySearch < Application
 end
 ```
 
-@root@ is convenience for @route %r{^/$} => an empty 200 success response@
+@root 200@ is convenience for @route %r{^/$} => an empty 200 success response@
 
 h3. route(path_mapping_hash)
 
