@@ -64,4 +64,4 @@ h2. Help!
 
 If all this sounds complicated, it really isn't.
 
-Just take a look at the results that Picky returns, using FireBug on the [[simple example:http://picky-simple-example.heroku.com/]]. I think that helps.
+Just take a look at the results that Picky returns, using FireBug on the [[simple example|http://picky-simple-example.heroku.com/]]. I think that helps.
