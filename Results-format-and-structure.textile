@@ -59,3 +59,9 @@ Say you've searched for "Pinchn~ Novel". You'll get an allocation from Picky, li
 *"title"*: The category where "pynchon" has been found.
 *"Pinchn~"*: The original search term the user entered.
 *"pynchon"*: The search term that has been normalized by Picky. This one can be reused for a future query, as the interface actually does.
+
+h2. Help!
+
+If all this sounds complicated, it really isn't.
+
+Just take a look at the results that Picky returns, using FireBug on the [simple example:http://picky-simple-example.heroku.com/]. I think that helps.
