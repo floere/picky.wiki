@@ -16,8 +16,13 @@ h3. Configuring the server
 
 h3. Configuring the client
 
+[[The Rails/Sinatra etc. client|Client]]
 [[Client Configuration]]
 [[JS Frontend Configuration]]
+
+h3. Results
+
+[[Format|Results Format]]
 
 h3. Performance Tips
 
