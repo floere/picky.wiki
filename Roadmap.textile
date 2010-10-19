@@ -1,0 +1,15 @@
+h1. Roadmap
+
+# Improve this Wiki.
+# Query normalization includes complete i18n handling (not just german/french/spanish).
+# Get user feedback, get more beta testers.
+# Expose more configurations, if needed.
+# Listen to tester feedback. Act on it.
+# Geospatial search.
+# Default configurations, like "long indexing, great results", or "quick indexing, ok results".
+# Admin Interface to enable "live" settings.
+# "Live" Statistics interface.
+# Add Solr for enhanced similarity capability.
+# Obtain real live octopus. Conquer earth with it.
+# Implement coffee making capabilities.
+# Buy Krakow. Hold conferences there.

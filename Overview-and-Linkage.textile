@@ -6,6 +6,7 @@ h2. Where to go from here?
 [[FAQ]]
 [[Google group (discussions)|http://groups.google.com/group/picky-ruby]]
 [[Contributions and Contributors]]
+[[Roadmap]]
 
 h3. Configuring the server
 
