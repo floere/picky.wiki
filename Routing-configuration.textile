@@ -38,6 +38,8 @@ h2. Matching query params
 
 route has another trick up its sleeve, it can also match a query param (just a single one):
 
-@route %r{^/books} => my_query, :some_type => :full@
+```ruby
+route %r{^/books} => my_query, :some_type => :full@
+```
 
 This will match only @/books...?some_type=full@ (with the given query param).
