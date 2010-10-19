@@ -14,6 +14,8 @@ h2. The format
 
 h2. The structure
 
+Note: If you use the Picky client and frontend JS, you never need the JSON directly.
+
 Picky gives you a hash:
 ```javascript
 {
