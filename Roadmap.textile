@@ -1,5 +1,8 @@
 h1. Roadmap
 
+# -Release first version-
+# -Clean up code-
+# -Work on JS interface-
 # Improve this Wiki.
 # Query normalization includes complete i18n handling (not just german/french/spanish).
 # Get user feedback, get more beta testers.
