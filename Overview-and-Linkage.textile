@@ -5,6 +5,7 @@ h2. Where to go from here?
 [[The official introductory page|http://floere.github.com/picky/]] (Check the Getting Started section if you're just, well, getting started)
 [[FAQ]]
 [[Google group (discussions)|http://groups.google.com/group/picky-ruby]]
+[[Contributions and Contributors]]
 
 h3. Configuring the server
 
