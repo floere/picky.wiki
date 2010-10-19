@@ -1,8 +1,14 @@
 h1. Queries
 
-Queries search Picky indexes.
+Queries search Picky indexes: @Query::<Full or Live>.new(*indexes_to_search, options = {})@
 
 Queries are defined in @app/application.rb@ like all other search specific options.
+
+h2. FAQ
+
+h3. How to prefer certain results?
+
+See below, under "weights option".
 
 h2. Simplest Example
 
@@ -52,33 +58,39 @@ end
 
 This will return results found in all three indexes.
 
-h2. Example with options.
+h1. Query Options
 
 Apart from a list of indexes, queries take options.
 
-The options are:
-* weight: Takes a Query::Weights object (see example below).
+The options are currently:
+* weights:   Define a number of combinations that should receive positive or negative weights (see example below).
+* tokenizer: The [[Tokenizer|Querying Configuration]] to use. Default is Tokenizer::Query.
+
+h2. weights option
 
 ```ruby
-class PickySearch < Application
-  
-  # ...
-  
-  books_index = index # ...
-  
-  # ...
-  
+
   options = {
     :weights => Query::Weights.new([:author] => 6,
                                    [:title, :author] => 5,
                                    [:author, :year] => 2)
     }
   
-  full_main = Query::Full.new main_index, isbn_index, options
-  live_main = Query::Live.new main_index, isbn_index, options
-  
-  full_books = Query::Full.new books_index
-  live_books = Query::Live.new books_index
+  full_books = Query::Full.new books_index, options
+  live_books = Query::Live.new books_index, options
   
 end
 ```
+Giving @[:author] => 6@ means that if results are found where Picky thinks that one or all search terms are in the title, it is weighed by 6 (a lot) higher.
+
+@[:title, :author] => 5@ will add 5 to the weight, if Picky finds a title _followed by_ an author, e.g. "ulysses joyce". If it finds an author followed by a title, 5 points will not be added.
+
+The order is important!
+
+So for example you can give more weight to @[:street, :streetnumber]@, but subtract points for @[:streetnumber, :street]@, an unlikely order of search terms.
+
+As a rule of thumb: 6 is very high, 0 is the default added weight, -6 is a very harsh penalty.
+
+h2. tokenizer option
+
+TODO
