@@ -4,9 +4,11 @@ h2. Example
 
 Consider a library search. You search for "Pinchn~", and Picky has a result with Pynchon in the title.
 
-You get back a JSON formatted string from Picky:
+You get back a JSON formatted string from Picky that looks like this:
 
 @{"offset":0,"total":1,"duration":0.022148,"allocations":[["books",6.0,1,[["title","Pinchn~","pynchon"]],[27]]]}@
+
+What does it all mean?
 
 h2. The format
 
