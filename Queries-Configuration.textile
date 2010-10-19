@@ -72,8 +72,8 @@ h2. weights option
 
   options = {
     :weights => Query::Weights.new([:author] => 6,
-                                   [:title, :author] => 5,
-                                   [:author, :year] => 2)
+                                    [:title, :author] => 5,
+                                    [:author, :year] => 2)
     }
   
   full_books = Query::Full.new books_index, options
