@@ -40,4 +40,4 @@ route has another trick up its sleeve, it can also match a query param (just a s
 
 @route %r{^/books} => my_query, :some_type => :full@
 
-This will match only @/books...?some_type=full@.
+This will match only @/books...?some_type=full@ (with the given query param).
