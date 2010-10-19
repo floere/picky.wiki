@@ -34,7 +34,7 @@ Picky gives you a hash:
     ]
 }
 
-That's it simple and easy.
+That's it. Simple and easy to remember :)
 
 h2. What is an allocation?
 
