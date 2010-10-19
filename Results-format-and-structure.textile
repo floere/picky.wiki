@@ -17,11 +17,11 @@ h2. The structure
 Picky gives you a hash:
 ```javascript
 {
-  offset: // The results have this offset. An offset of 10 will omit the first 10 ids and
-          // give you ids from the 11th position and up.
-  total: // The total amount of results found, covering all allocations.
-  duration: // How long it took Picky to find the results. Rack time, transfer time,
-            // and HTTP header adding not included. Just the time it took Picky itself to find the result.
+  offset: 0 // The results have this offset. An offset of 10 will omit the first 10 ids and
+            // give you ids from the 11th position and up.
+  total: 1 // The total amount of results found, covering all allocations.
+  duration: 0.000807 // How long it took Picky to find the results. Rack time, transfer time,
+                     // and HTTP header adding not included. Just the time it took Picky itself to find the result.
   allocations: // An array of possible allocations of search terms to categories (see below). Using the example above we get:
     [
       ["books", // The index name.
