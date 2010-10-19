@@ -1,0 +1,32 @@
+h1. The Picky Results
+
+h2. Example
+
+It's a library search. You search for "Pinchn~", and Picky has a result with Pynchon in the title.
+
+You get back a JSON formatted string from Picky:
+
+@{"offset":0,"total":1,"duration":0.022148,"allocations":[["books",6.0,1,[["title","Pinchn~","pynchon"]],[27]]]}@
+
+h2. The format
+
+JSON.
+
+h2. The structure
+
+Picky gives you a hash:
+{
+  *offset*: The results have this offset. An offset of 10 will omit the first 10 ids and give you ids from the 11th position and up.
+  *total*: The total amount of results found, covering all allocations.
+  *duration*: How long it took Picky to find the results. Rack time, transfer time, and HTTP header adding not included. Just the time it took Picky itself to find the result.
+  *allocations*: An array of possible allocations of search terms to categories (see below). Using the example above we get:
+    [
+      [*"books"*, <- The index name.
+        *6.0*, <- The weight of the result. Allocations are ordered by their weights.
+        [
+          *"title"*, <- Name of the category of the following search terms.
+          *"Pinchn~"*, <- The original search term (upper case and all).
+          *"pynchon"* <- The search term as picky interpreted it.
+h2. What is an allocation?
+
+
