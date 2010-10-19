@@ -21,12 +21,21 @@ Picky gives you a hash:
   *duration*: How long it took Picky to find the results. Rack time, transfer time, and HTTP header adding not included. Just the time it took Picky itself to find the result.
   *allocations*: An array of possible allocations of search terms to categories (see below). Using the example above we get:
     [
-      [*"books"*, <- The index name.
-        *6.0*, <- The weight of the result. Allocations are ordered by their weights.
+      [*"books"*, # The index name.
+        *6.0*, # The weight of the result. Allocations are ordered by their weights.
         [
-          *"title"*, <- Name of the category of the following search terms.
-          *"Pinchn~"*, <- The original search term (upper case and all).
-          *"pynchon"* <- The search term as picky interpreted it.
+          *"title"*, # Name of the category of the following search terms.
+          *"Pinchn~"*, # The original search term (upper case and all).
+          *"pynchon"* # The search term as picky interpreted it.
+        ],
+        ... # More search terms in this allocation.
+      ],
+      ... # More allocations, ordered by weight, descending.
+    ]
+}
+
+That's it simple and easy.
+
 h2. What is an allocation?
 
 
