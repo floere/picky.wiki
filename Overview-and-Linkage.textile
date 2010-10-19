@@ -22,7 +22,7 @@ h3. Configuring the client
 
 h3. The results
 
-[[Format and Structure|Results Format]]
+[[Format and Structure|Results Format and Structure]]
 
 h3. Performance Tips
 
