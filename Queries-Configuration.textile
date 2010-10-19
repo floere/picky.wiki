@@ -4,27 +4,35 @@ Queries search Picky indexes.
 
 Queries are defined in @app/application.rb@ like all other search specific options.
 
-h2. Example
+h2. Simplest Example
+
+Queries operate on [[Indexes|Index Configuration]] and come in two flavors:
+* Full: Includes ids in results.
+* Live: Does not include ids in result. Mainly used for "live" queries, queries that only need the total of results, or what allocations are possible, to show to the end user.
 
 ```ruby
 class PickySearch < Application
   
   # ...
   
-  books_index = index # ...
-  dvd_index   = index # ...
-  music_index = index # ...
+  books_index = index # ... Index definition omitted.
   
   # ...
   
   full_books = Query::Full.new books_index
   live_books = Query::Live.new books_index
   
+  # ...
+  
 end
 ```
+
+This defines two Query possibilities, one with full results, one with live results.
 
 h2. Example with multiple indexes per Query
 
+You can search over an arbitrary number of indexes. Say, you have multiple indexes, one for books, one for dvds, one for music. You can combine them to search through them all in a single query request!
+
 ```ruby
 class PickySearch < Application
   
@@ -36,37 +44,41 @@ class PickySearch < Application
   
   # ...
   
+  full_books = Query::Full.new books_index, dvd_index, music_index
+  live_books = Query::Live.new books_index, dvd_index, music_index
+  
+end
+```
+
+This will return results found in all three indexes.
+
+h2. Example with options.
+
+Apart from a list of indexes, queries take options.
+
+The options are:
+* weight: Takes a Query::Weights object (see example below).
+
+```ruby
+class PickySearch < Application
+  
+  # ...
+  
+  books_index = index # ...
+  
+  # ...
+  
+  options = {
+    :weights => Query::Weights.new([:author] => 6,
+                                   [:title, :author] => 5,
+                                   [:author, :year] => 2)
+    }
+  
+  full_main = Query::Full.new main_index, isbn_index, options
+  live_main = Query::Live.new main_index, isbn_index, options
+  
   full_books = Query::Full.new books_index
   live_books = Query::Live.new books_index
   
 end
 ```
-
-h2. 
-
-books_index = index :books,
-                    Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml'),
-                    field(:title, :similarity => Similarity::DoubleLevenshtone.new(3)), # Up to three similar title word indexed.
-                    field(:author),
-                    field(:isbn,  :partial => Partial::None.new) # Partially searching on an ISBN makes not much sense.
-
-# Defines the maximum tokens (words) that pass through to the engine.
-#
-querying.maximum_tokens 5
-
-# Note that Picky needs the following characters to
-# pass through, as they are control characters: *"~:
-#
-querying.removes_characters(/[^a-zA-Z0-9\s\/\-\,\&\"\~\*\:]/)
-querying.stopwords(/\b(and|the|of|it|in|for)\b/)
-querying.splits_text_on(/[\s\/\-\,\&]+/)
-
-# The example defines two queries that use the same index(es).
-#
-# A Full query returns ids, combinations, and counts.
-# A Live query does return all that Full returns, without ids.
-#
-# Note: You can pass a query multiple indexes and it will combine them.
-#
-full_books = Query::Full.new books_index
-live_books = Query::Live.new books_index
