@@ -32,7 +32,7 @@ Picky gives you a hash:
           "pynchon" // The search term as picky interpreted it.
         ],
         ... // More search terms in this allocation.
-        [27], // An array of the found ids. Up to 20 per default, or more or less if you define otherwise. See [[Query Configuration]].
+        [27], // An array of the found ids. Up to 20 per default, or more or less if you define otherwise.
       ],
       ... // More allocations, ordered by weight, descending.
     ]
