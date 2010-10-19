@@ -2,7 +2,7 @@ This is the Wiki overview page of Picky, Ruby's first small-text search engine w
 
 h2. Where to go from here?
 
-[[The official introductory page|http://floere.github.com/picky/]]
+[[The official introductory page|http://floere.github.com/picky/]] (Check the Getting Started section if you're just, well, getting started)
 [[FAQ]]
 [[Google group (discussions)|http://groups.google.com/group/picky-ruby]]
 
