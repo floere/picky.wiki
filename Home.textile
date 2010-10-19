@@ -8,5 +8,9 @@ h2. Helpful Links
 
 [[Wiki Overview|Overview And Linkage]]
 [[The official introductory page|http://floere.github.com/picky/]] (Check the Getting Started section if you're just, well, getting started)
+[[FAQ]]
+[[Google group (discussions)|http://groups.google.com/group/picky-ruby]]
+[[Contributions and Contributors]]
+[[Roadmap]]
 
 *Thanks for stopping by!*
