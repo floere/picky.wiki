@@ -38,4 +38,12 @@ That's it simple and easy.
 
 h2. What is an allocation?
 
+Say you've searched for "Pinchn~ Novel". You'll get an allocation from Picky, like this:
+@["books",7.39,1,[["title","Pinchn~","pynchon"],["title","Novel","novel"]],[]]@
 
+*"books"*: The name of the index this allocation is coming from.
+*7.39*: The weight of this allocation. You can increase this by setting weights in the Query configuration, see [[Query Configuration]].
+*[["title","Pinchn~","pynchon"],["title","Novel","novel"]]*: Search terms with categories and Picky-interpreted terms. They are ordered as the user entered them. Described below:
+*"title"*: The category where "pynchon" has been found.
+*"Pinchn~"*: The original search term the user entered.
+*"pynchon"*: The search term that has been normalized by Picky. This one can be reused for a future query, as the interface actually does.
