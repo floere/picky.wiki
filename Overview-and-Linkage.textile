@@ -20,9 +20,9 @@ h3. Configuring the client
 [[Client Configuration]]
 [[JS Frontend Configuration]]
 
-h3. Results
+h3. The results
 
-[[Format|Results Format]]
+[[Format and Structure|Results Format]]
 
 h3. Performance Tips
 
