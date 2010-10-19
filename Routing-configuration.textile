@@ -1,6 +1,6 @@
 h1. Routing
 
-Routing is defined in @app/application.rb@.
+Routing is defined in @app/application.rb@ like all other search specific options.
 
 h2. Example
 
