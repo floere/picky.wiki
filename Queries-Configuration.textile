@@ -37,7 +37,7 @@ This defines two Query possibilities, one with full results, one with live resul
 
 h2. Example with multiple indexes per Query
 
-You can search over an arbitrary number of indexes. Say, you have multiple indexes, one for books, one for dvds, one for music. You can combine them to search through them all in a single query request!
+You can search over an arbitrary number of indexes. Say, you have multiple indexes, one for books, one for dvds, one for music. You can combine them to search through them all with a single query!
 
 ```ruby
 class PickySearch < Application
