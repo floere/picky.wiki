@@ -2,7 +2,7 @@ h1. The Picky Results
 
 h2. Example
 
-It's a library search. You search for "Pinchn~", and Picky has a result with Pynchon in the title.
+Consider a library search. You search for "Pinchn~", and Picky has a result with Pynchon in the title.
 
 You get back a JSON formatted string from Picky:
 
