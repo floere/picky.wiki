@@ -1,0 +1,43 @@
+h1. Routing
+
+Routing is defined in @app/application.rb@.
+
+h2. Example
+
+```ruby
+class PickySearch < Application
+
+  # ...
+
+  route %r{^/books/full} => full_books_query
+  route %r{^/books/live} => live_books_query
+  root 200
+
+end
+```
+
+@root@ is convenience for @route %r{^/$} => an empty 200 success response@
+
+h3. route(path_mapping_hash)
+
+It's simple. @route@ maps a path matching regexp to a query.
+
+```ruby
+class PickySearch < Application
+
+  # ...
+  my_query = Query::Full.new my_beautiful_books_index
+  route %r{^/books/full} => my_query
+
+end
+```
+
+This will match all URL paths beginning with @/books/full@ and map the request to the query @my_query@.
+
+h3. Matching query params
+
+route has another trick up its sleeve, it can also match a query param (just a single one):
+
+@route %r{^/books} => my_query, :some_type => :full@
+
+This will match only @/books...?some_type=full@.
