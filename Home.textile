@@ -1,6 +1,6 @@
 h1. Picky Wiki
 
-Welcome to the Picky Wiki!
+Welcome to the Picky Wicky!
 
 Picky is a really _easy to use_ and _fast_ Ruby search engine that helps your users _find what they are looking for_.
 
