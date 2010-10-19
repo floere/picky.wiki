@@ -1,0 +1,24 @@
+This is the Wiki overview page of Picky, Ruby's first small-text search engine with single field search. 
+
+h2. Where to go from here?
+
+[[The official introductory page|http://floere.github.com/picky/]]
+[[FAQ]]
+
+h3. Configuring the server
+
+[[Indexing|Indexing Configuration]]
+[[Indexes|Index Configuration]]
+[[Querying|Querying Configuration]]
+[[Queries|Queries Configuration]]
+[[Routing|Routing Configuration]]
+
+h3. Configuring the client
+
+[[Client Configuration]]
+[[JS Frontend Configuration]]
+
+h3. Performance Tips
+
+[[Best Practices Setup]]
+[[Indexing Performance]]
