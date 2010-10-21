@@ -4,13 +4,33 @@ Welcome to the Picky Wicky *cough* Wiki!
 
 Picky is a really _easy to use_ and _fast_ Ruby search engine that helps your users _find what they are looking for_.
 
-h2. Helpful Links
+h2. Where to go from here?
 
-[[Wiki Overview|Overview And Linkage]]
-[[The official introductory page|http://floere.github.com/picky/]] (Check the Getting Started section if you're just, well, getting started)
+[[The official introductory page|http://floere.github.com/picky/]]
 [[FAQ]]
 [[Google group (discussions)|http://groups.google.com/group/picky-ruby]]
 [[Contributions and Contributors]]
 [[Roadmap]]
 
-*Thanks for stopping by!*
+h3. Configuring the server
+
+[[Indexing|Indexing Configuration]]
+[[Indexes|Index Configuration]]
+[[Querying|Querying Configuration]]
+[[Queries|Queries Configuration]]
+[[Routing|Routing Configuration]]
+
+h3. Configuring the client
+
+[[The Rails/Sinatra etc. client|Client]]
+[[Client Configuration]]
+[[JS Frontend Configuration]]
+
+h3. The results
+
+[[Format and Structure|Results Format and Structure]]
+
+h3. Performance Tips
+
+[[Best Practices Setup]]
+[[Indexing Performance]]
