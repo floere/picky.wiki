@@ -4,7 +4,7 @@ h1. Contributors
 * Fabian Roth (original ur-version)
 * Fritz Hanke (general feedback)
 * Johanna Ziegel (maths)
-* "Kaspar Schiess":http://github.com/kschiess (discussions, feedback on setup) - see his project "Parslet", rocks.
+* "Kaspar Schiess":http://github.com/kschiess (discussions, feedback on setup) - see his project "parslet". Much cooler than Treetop.
 * "Niko Dittmann":http://github.com/niko (general feedback) - see his "ice cream" audio streaming server.
 * "Severin Schoepke":http://github.com/severin (general feedback) - see his "tree run" game.
 * "Stefan Lüchinger":http://github.com/slu (javascript)
