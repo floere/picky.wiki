@@ -1,5 +1,6 @@
 h1. Contributors
 
+In alphabetical order:
 * "Andreas Schacke":http://github.com/andi (interface) - see his "simple navigation" navigation plugin for webapp servers.
 * "Eloy Duran":http://github.com/alloy (feedback on code)
 * Fabian Roth (original ur-version)
