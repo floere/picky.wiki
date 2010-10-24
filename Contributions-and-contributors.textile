@@ -1,6 +1,7 @@
 h1. Contributors
 
 * "Andreas Schacke":http://github.com/andi (interface) - see his "simple navigation" navigation plugin for webapp servers.
+* "Eloy Duran":http://github.com/alloy (code feedback)
 * Fabian Roth (original ur-version)
 * Fritz Hanke (general feedback)
 * Johanna Ziegel (maths)
