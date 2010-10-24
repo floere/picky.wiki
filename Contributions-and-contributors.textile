@@ -1,0 +1,21 @@
+h1. Contributors
+
+* "Andreas Schacke":http://github.com/andi (interface)
+* Fabian Roth (original ur-version)
+* Fritz Hanke (general feedback)
+* Johanna Ziegel (maths)
+* "Kaspar Schiess":http://github.com/kschiess (discussions, feedback on setup)
+* "Niko Dittmann":http://github.com/niko (general feedback)
+* "Severin Schoepke":http://github.com/severin (general feedback)
+* "Stefan Lüchinger":http://github.com/slu (javascript)
+
+Andreas and Stefan worked with me on the original "TwixTel":http://twixtel.ch project.
+
+h1. Contributions
+
+* Fork the project.
+* Add specs for it. This is important so I don’t break it in a future version unintentionally.
+* Make your feature addition or bug fix.
+* Commit, do not mess with rakefile, version, or history. (if you want to have your own version, that is fine but bump version in a commit by itself I can ignore when I pull)
+* Send me a pull request. Bonus points for topic branches.
+* Get thanks from me :)
