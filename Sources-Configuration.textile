@@ -17,6 +17,8 @@ The method index(identifier_symbol, source, *fields, options = {}) takes a sourc
   end
 ```
 
+The source defines where this index is getting its data from.
+
 h2. Possible sources
 
 h3. Database
@@ -58,3 +60,17 @@ h3. Delicious
 ```
 
 Delicious then provides a selection of fields: title, tags, url.
+
+h2. Experimental
+
+If needed you can provide each field with its own index.
+
+```ruby
+  
+  Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml'),
+  field(:isbn, :source => Sources::CSV.new(:isbn, :file => 'app/isbn.csv')),
+  field(:title, :source => Sources::Delicious.new('username', 'password')), # ...
+  
+```
+
+But normally you won't need this. Don't hesitate to ask if you don't see any other possibility than using this.
