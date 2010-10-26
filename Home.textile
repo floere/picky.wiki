@@ -16,6 +16,7 @@ h3. Configuring the server
 
 [[Indexing|Indexing Configuration]]
 [[Indexes|Index Configuration]]
+[[Sources|Sources Configuration]]
 [[Querying|Querying Configuration]]
 [[Queries|Queries Configuration]]
 [[Routing|Routing Configuration]]

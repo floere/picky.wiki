@@ -1,0 +1,60 @@
+h1. Sources
+
+Sources tell an index where to get its data.
+
+h2. Example
+
+The method index(identifier_symbol, source, *fields, options = {}) takes a source as second argument.
+
+```ruby
+  
+  class PickySearch < Application
+    
+    books_index = index :books,
+                        Sources::CSV.new(:title, :author, :isbn, :year, :publisher, :subjects, :file => 'app/library.csv'),
+                        field(:title, # ...
+    
+  end
+```
+
+h2. Possible sources
+
+h3. Database
+
+```ruby
+
+  Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml')
+  Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', active_records_configuration_options_hash)
+
+```
+
+You can use join statements etc. (The :file option points to a yml with an active record config hash)
+Then, reference your columns by their names in the fields:
+
+```ruby
+
+  Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml'),
+  field(:isbn),
+  field(:title), # ...
+
+```
+
+h3. CSV
+
+```ruby
+
+  Sources::CSV.new(:title, :author, :isbn, :year, :publisher, :subjects, :file => 'app/library.csv')
+
+```
+
+The first column in the CSV needs to be the id. The others are assumed to be in the order you provide.
+
+h3. Delicious
+
+```ruby
+
+  Sources::Delicious.new('username', 'password')
+
+```
+
+Delicious then provides a selection of fields: title, tags, url.
