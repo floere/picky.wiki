@@ -4,7 +4,7 @@ Sources tell an index where to get its data.
 
 h2. Example
 
-The method index(identifier_symbol, source, *fields, options = {}) takes a source as second argument.
+The method *index(identifier_symbol, _source_, *fields, options = {})* takes a source as *second* argument.
 
 ```ruby
   
