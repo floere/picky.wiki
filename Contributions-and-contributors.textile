@@ -4,7 +4,7 @@ In alphabetical order:
 * "Andreas Schacke":http://github.com/andi (interface) - see his "simple navigation" navigation plugin for webapp servers.
 * "Eloy Duran":http://github.com/alloy (feedback on code)
 * Fabian Roth (original ur-version)
-* Fritz Hanke (general feedback)
+* "Fritz Hanke":http://www.gigapan.org/profiles/22456/ (general feedback)
 * Johanna Ziegel (maths)
 * "Kaspar Schiess":http://github.com/kschiess (discussions, feedback on setup) - see his project "parslet". Much cooler than Treetop.
 * "Niko Dittmann":http://github.com/niko (general feedback) - see his "ice cream" audio streaming server.
