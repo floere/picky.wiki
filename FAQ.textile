@@ -15,7 +15,9 @@ In short: Queries take an option, for example
 
 that gives bonus points to the title-author combination. (6 is high, 0 is the default, -6 is a harsh penalty)
 
-Note that the order is important. So @[:title, :author]@ is not the same as @[:author, :title]@. If you find that people search title, then author much more often than author, title, then penalize the latter, and give bonus points to the former.
+Note that the order is important: So @[:title, :author]@ is not the same as @[:author, :title]@. If you find that people search title, then author much more often than author, title, then penalize the latter, and give bonus points to the former.
+
+Note that even if you give it a penalty of -1'000'000, it will always appear in the results. Just at the end of all combinations. But Picky will never drop a combination. Octopuses don't do that.
 
 h2. How can I make the indexing faster?
 
