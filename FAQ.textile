@@ -15,7 +15,7 @@ In short: Queries take an option, for example
 
 that gives bonus points to the title-author combination. (6 is high, 0 is the default, -6 is a harsh penalty)
 
-Note that the order is important.
+Note that the order is important. So @[:title, :author]@ is not the same as @[:author, :title]@. If you find that people search title, then author much more often than author, title, then penalize the latter, and give bonus points to the former.
 
 h2. How can I make the indexing faster?
 
