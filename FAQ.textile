@@ -26,7 +26,7 @@ Currently, Picky uses as default a partial index (for * Queries, like "Yukihiro 
 * "Yukihiro Matsumot"
 * "Yukihiro Matsumoto" (from the exact index)
 
-It is intensive, generating an index for all subtokens of e.g. Matsumoto.
+It is intensive, generating an index for subtokens of e.g. Matsumoto. From -3 is not so hard on the indexer, but:
 If you don't need partial searching:
 
 @field(:title, :partial => Partial::None.new)@
@@ -47,7 +47,7 @@ That would yield:
 
 (Usually the negative value makes more sense)
 
-Hope that helps!
+Hope that helps! If you have the time, use @Partial::Substring.new(:from => 1)@. It yields the best results, usually.
 
 h2. How do I set the language of the Picky Javascript front end?
 
