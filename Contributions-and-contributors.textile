@@ -6,7 +6,7 @@ In alphabetical order:
 * Fabian Roth (original ur-version)
 * "Fritz Hanke":http://www.gigapan.org/profiles/22456/ (general feedback)
 * Johanna Ziegel (maths)
-* "Kaspar Schiess":http://github.com/kschiess (discussions, feedback on setup) - see his project "Parslet":http://github.com/kschiess/parslet. A PEG parser/transformer that rocks more than TreeTop.
+* "Kaspar Schiess":http://github.com/kschiess (discussions, feedback on setup) - see his project "Parslet":http://github.com/kschiess/parslet. A PEG parser/transformer that rocks way harder than TreeTop.
 * "Niko Dittmann":http://github.com/niko (general feedback) - see his "ruby-shout":http://github.com/niko/ruby-shout audio streaming ruby wrapper.
 * "Severin Schoepke":http://github.com/severin (general feedback) - see his "tree run":http://github.com/severin/tree_run game.
 * "Stefan Lüchinger":http://github.com/slu (javascript)
