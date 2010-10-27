@@ -46,3 +46,10 @@ That would yield:
 (Usually the negative value makes more sense)
 
 Hope that helps!
+
+h2. How do I set the language of the Picky Javascript front end?
+
+The front end has 5 built-in languages: en, de, fr, it, ch.
+It uses the "lang attribute set in the html tag":http://www.w3.org/TR/html401/struct/dirlang.html as a queue as to which language to use. en is default.
+
+Contact me if you need more.
