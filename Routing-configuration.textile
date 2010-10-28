@@ -20,6 +20,11 @@ end
 
 @root 200@ is convenience for @route %r{^/$} => an empty 200 success response@
 
+The @query@ object will then extract and use the query params (after ?)
+* query: The query text.
+* offset: The offset, default 0.
+to calculate the results.
+
 h2. route(path_mapping_hash)
 
 It's simple. @route@ maps multiple (or just one) path matching regexps to queries.
