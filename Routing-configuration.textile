@@ -29,7 +29,7 @@ So, sending the following url by curl to the above example server configuration
 
 @curl 'localhost:8080/books/live?query=test&offset=10'@
 
-would return all result combinations (no ids as it is a live search) with an offset of 10, which means that the first 10 results would be omitted.
+would return all [[result|Results Format and Structure]] combinations (no ids as it is a live search) with an offset of 10, which means that the first 10 results would be omitted.
 
 h2. route(path_mapping_hash)
 
