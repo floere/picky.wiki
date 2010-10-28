@@ -4,7 +4,7 @@ In alphabetical order:
 * "Andreas Schacke":http://github.com/andi (interface) - see his "simple-navigation":http://github.com/andi/simple-navigation navigation plugin for webapps.
 * "Eloy Duran":http://github.com/alloy (feedback on code) - many small and inspired ruby projects.
 * Fabian Roth (original ur-version)
-* "Fritz Hanke":http://www.gigapan.org/profiles/22456/ (general feedback) - my dad, use the link to see huge impressive panoramic images.
+* Fritz Hanke (general feedback) - my dad, see "his impressive panoramic images":http://www.gigapan.org/profiles/22456/.
 * Johanna Ziegel (maths)
 * "Kaspar Schiess":http://github.com/kschiess (discussions, feedback on setup) - see his project "Parslet":http://github.com/kschiess/parslet. A PEG parser/transformer that rocks way harder than TreeTop.
 * "Niko Dittmann":http://github.com/niko (general feedback) - see his "ruby-shout":http://github.com/niko/ruby-shout audio streaming ruby wrapper.
