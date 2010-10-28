@@ -21,8 +21,10 @@ end
 @root 200@ is convenience for @route %r{^/$} => an empty 200 success response@
 
 The @query@ object will then extract and use the [[query string|http://en.wikipedia.org/wiki/Query_string]] (after ?)
+
 * query: The query text.
 * offset: The offset, default 0.
+
 to calculate the results.
 
 So, sending the following url by curl to the above example server configuration
