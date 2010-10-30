@@ -2,6 +2,10 @@ h1. Sources
 
 Sources tell an index where to get its data.
 
+[[Example|Sources Configuration#Example]]
+[[Possible Sources|Sources Configuration#Possible sources]]
+[[Experimental|Sources Configuration#Experimental]]
+
 h2. Example
 
 The method *index(identifier_symbol, _source_, *fields, options = {})* takes a source as *second* argument.
