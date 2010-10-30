@@ -70,7 +70,7 @@ Delicious then provides a selection of fields: title, tags, url.
 
 h2(#experimental). Experimental
 
-If needed you can provide each field with its own index.
+If needed you can provide each field with its own source.
 
 ```ruby
   
