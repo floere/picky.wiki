@@ -2,12 +2,12 @@ h1. Sources
 
 Sources tell an index where to get its data.
 
-[[Example|#example]]
-[[Possible Sources|#sources]]
-[[Database|#sources_database]]
-[[CSV|#sources_csv]]
-[[Delicious|#sources_delicious]]
-[[Experimental|#experimental]]
+[[Example|Sources-Configuration#example]]
+[[Possible Sources|Sources-Configuration#sources]]
+[[Database|Sources-Configuration#sources_database]]
+[[CSV|Sources-Configuration#sources_csv]]
+[[Delicious|Sources-Configuration#sources_delicious]]
+[[Experimental|Sources-Configuration#experimental]]
 
 h2(#example). Example
 
