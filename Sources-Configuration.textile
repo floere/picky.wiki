@@ -2,11 +2,14 @@ h1. Sources
 
 Sources tell an index where to get its data.
 
-[[Example|Sources Configuration#Example]]
-[[Possible Sources|Sources Configuration#Possible sources]]
-[[Experimental|Sources Configuration#Experimental]]
+[[Example|#example]]
+[[Possible Sources|#sources]]
+[[Database|#sources_database]]
+[[CSV|#sources_csv]]
+[[Delicious|#sources_delicious]]
+[[Experimental|#experimental]]
 
-h2. Example
+h2(#example). Example
 
 The method *index(identifier_symbol, _source_, *fields, options = {})* takes a source as *second* argument.
 
@@ -23,9 +26,9 @@ The method *index(identifier_symbol, _source_, *fields, options = {})* takes a s
 
 The source defines where this index is getting its data from.
 
-h2. Possible sources
+h2(#sources). Possible sources
 
-h3. Database
+h3(#sources_database). Database
 
 ```ruby
 
@@ -45,7 +48,7 @@ Then, reference your columns by their names in the fields:
 
 ```
 
-h3. CSV
+h3(#sources_csv). CSV
 
 ```ruby
 
@@ -55,7 +58,7 @@ h3. CSV
 
 The first column in the CSV needs to be the id. The others are assumed to be in the order you provide.
 
-h3. Delicious
+h3(#sources_delicious). Delicious
 
 ```ruby
 
@@ -65,7 +68,7 @@ h3. Delicious
 
 Delicious then provides a selection of fields: title, tags, url.
 
-h2. Experimental
+h2(#experimental). Experimental
 
 If needed you can provide each field with its own index.
 
