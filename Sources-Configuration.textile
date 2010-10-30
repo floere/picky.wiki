@@ -4,9 +4,9 @@ Sources tell an index where to get its data.
 
 [[Example|Sources-Configuration#example]]
 [[Possible Sources|Sources-Configuration#sources]]
-[[Database|Sources-Configuration#sources_database]]
-[[CSV|Sources-Configuration#sources_csv]]
-[[Delicious|Sources-Configuration#sources_delicious]]
+&nbsp;&nbsp;[[Database|Sources-Configuration#sources_database]]
+&nbsp;&nbsp;[[CSV|Sources-Configuration#sources_csv]]
+&nbsp;&nbsp;[[Delicious|Sources-Configuration#sources_delicious]]
 [[Experimental|Sources-Configuration#experimental]]
 
 h2(#example). Example
