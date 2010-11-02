@@ -457,7 +457,7 @@ Picky server}</string>
 
 \f0\fs24 \cf2 Note: Only full requests (with rendered results)\
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural
-\cf2 go through the web application.}</string>
+\cf2 go through the web application (app servers).}</string>
 				<key>VerticalPad</key>
 				<integer>0</integer>
 			</dict>
@@ -2277,7 +2277,7 @@ Picky Clients}</string>
 	<key>MasterSheets</key>
 	<array/>
 	<key>ModificationDate</key>
-	<string>2010-11-02 22:59:45 +0100</string>
+	<string>2010-11-02 23:02:34 +0100</string>
 	<key>Modifier</key>
 	<string>Florian Hanke</string>
 	<key>NotesVisible</key>
