@@ -12,6 +12,7 @@ In alphabetical order:
 * "Kaspar Schiess":http://github.com/kschiess (discussions, feedback on setup) - see his project "Parslet":http://github.com/kschiess/parslet. A PEG parser/transformer that rocks way harder than TreeTop.
 * "Niko Dittmann":http://github.com/niko (general feedback) - see his "ruby-shout":http://github.com/niko/ruby-shout audio streaming ruby wrapper.
 * "Severin Schoepke":http://github.com/severin (general feedback) - see his "tree run":http://github.com/severin/tree_run game. Made in under 3 hours.
+* "Stanisław Wasiutyński":http://github.com/stanley (bugfix)
 * "Stefan Lüchinger":http://github.com/slu (javascript)
 
 Andreas and Stefan worked with me on the original "TwixTel":http://twixtel.ch project.
