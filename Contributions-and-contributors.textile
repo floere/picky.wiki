@@ -11,7 +11,7 @@ In alphabetical order:
 * Johanna Ziegel (maths)
 * "Kaspar Schiess":http://github.com/kschiess (discussions, feedback on setup) - see his project "Parslet":http://github.com/kschiess/parslet. A PEG parser/transformer that rocks way harder than TreeTop.
 * "Niko Dittmann":http://github.com/niko (general feedback) - see his "ruby-shout":http://github.com/niko/ruby-shout audio streaming ruby wrapper.
-* "Samuel Tonini":http://github.com/zastav (stylin') - see his "shiny":https://github.com/zastav/shiny project. It's shiny!
+* "Samuel Tonini":http://github.com/zastav (stylin') - see his "shiny":https://github.com/zastav/shiny project. Ansi and HTML formatting. It's shiny!
 * "Severin Schoepke":http://github.com/severin (general feedback) - see his "tree run":http://github.com/severin/tree_run game. Made in under 3 hours.
 * "Stanisław Wasiutyński":http://github.com/stanley (CouchDB source, bugfix)
 * "Stefan Lüchinger":http://github.com/slu (javascript)
