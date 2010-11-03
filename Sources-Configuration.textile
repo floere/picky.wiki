@@ -68,6 +68,18 @@ h3(#sources_delicious). Delicious
 
 Delicious then provides a selection of categories: title, tags, url.
 
+h3(#sources_couchdb). CouchDB
+
+```ruby
+
+  Sources::Couch.new(:title, :author, :isbn, :year, :publisher, :subjects, {:url => 'http://localhost:5984/library', :user => 'user', :password => 'password'})
+
+```
+
+TODO:
+* Get mapped/filtered documents,
+* add picky-client example with documents retrieving
+
 h2(#experimental). Experimental
 
 If needed you can provide each category with its own source.
