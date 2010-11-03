@@ -6,16 +6,8 @@ Sources tell an index where to get its data.
 [[Possible Sources|Sources-Configuration#sources]]
 &nbsp;&nbsp;[[Database|Sources-Configuration#sources_database]]
 &nbsp;&nbsp;[[CSV|Sources-Configuration#sources_csv]]
-&nbsp;&nbsp;[[CouchDB|Sources-Configuration#sources_couchdb]]
-h1. Sources
-
-Sources tell an index where to get its data.
-
-[[Example|Sources-Configuration#example]]
-[[Possible Sources|Sources-Configuration#sources]]
-&nbsp;&nbsp;[[Database|Sources-Configuration#sources_database]]
-&nbsp;&nbsp;[[CSV|Sources-Configuration#sources_csv]]
 &nbsp;&nbsp;[[Delicious|Sources-Configuration#sources_delicious]]
+&nbsp;&nbsp;[[CouchDB|Sources-Configuration#sources_couchdb]]
 [[Experimental|Sources-Configuration#experimental]]
 
 h2(#example). Example
