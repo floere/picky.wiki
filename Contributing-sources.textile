@@ -1,4 +1,4 @@
-Glad you'd like to add another source to Picky!
+Glad you'd like to add another -tentacle- source to Picky!
 
 Here'd how you do it:
 # Check [[the available Sources|Sources-Configuration]] if the source already exists.
