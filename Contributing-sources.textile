@@ -1,4 +1,5 @@
 Glad you'd like to add another -tentacle- source to Picky!
+(to use for your index)
 
 h3. How to do it
 
