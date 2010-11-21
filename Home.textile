@@ -21,7 +21,7 @@ h3. Configuring the server
 &nbsp;&nbsp;[[Categories|Categories Configuration]]
 [[Querying|Querying Configuration]] defines how query text is handled
 &nbsp;&nbsp;[[Character Substitution|Charactersubstituters-configuration]]
-[[Queries|Queries Configuration]] hold indexes and offer a search interface
+[[Queries|Queries Configuration]] use indexes to offer a search interface
 [[Routing|Routing Configuration]] maps urls to queries
 
 h3. Configuring the client
