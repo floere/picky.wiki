@@ -17,8 +17,8 @@ h3. Configuring the server
 [[Indexing|Indexing Configuration]] defines how data is indexed.
 &nbsp;&nbsp;[[Character Substitution|Charactersubstituters-configuration]]
 [[Indexes|Index Configuration]] hold the data.
-&nbsp;&nbsp;[[Sources|Sources Configuration]]
-&nbsp;&nbsp;[[Categories|Categories Configuration]]
+&nbsp;&nbsp;[[Sources|Sources Configuration]] of data.
+&nbsp;&nbsp;[[Categories|Categories Configuration]] categorize parts of the data.
 [[Querying|Querying Configuration]] defines how query text is handled.
 &nbsp;&nbsp;[[Character Substitution|Charactersubstituters-configuration]]
 [[Queries|Queries Configuration]] use indexes to offer a search interface.
