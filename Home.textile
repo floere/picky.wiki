@@ -35,6 +35,7 @@ h3. The results
 h3. Extending and contributing to Picky
 
 [[Adding a Source|Contributing Sources]]
+[[Adding a Character Substitution|Contributing CharacterSubstituters]]
 
 h3. Performance Tips
 
