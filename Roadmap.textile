@@ -4,13 +4,13 @@ h1. Roadmap
 # -Clean up code-
 # -Work on JS interface-
 # -Query normalization includes european i18n handling-
+# -Explanation on how to extend Picky with a new character normalizer-
 # Improve this Wiki.
-# Explanation on how to extend Picky with a new character normalizer.
+# Geospatial search.
 # Admin Interface to enable "live" settings.
 # Get user feedback, get more beta testers.
 # Expose more configurations, if needed.
 # Listen to tester feedback. Act on it.
-# Geospatial search.
 # Default configurations, like "long indexing, great results", or "quick indexing, ok results".
 # "Live" Statistics interface.
 # Add Solr for enhanced similarity capability.
