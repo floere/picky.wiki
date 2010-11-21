@@ -14,15 +14,15 @@ h2. Where to go from here?
 
 h3. Configuring the server
 
-[[Indexing|Indexing Configuration]] defines how data is indexed
+[[Indexing|Indexing Configuration]] defines how data is indexed.
 &nbsp;&nbsp;[[Character Substitution|Charactersubstituters-configuration]]
-[[Indexes|Index Configuration]] hold the data
+[[Indexes|Index Configuration]] hold the data.
 &nbsp;&nbsp;[[Sources|Sources Configuration]]
 &nbsp;&nbsp;[[Categories|Categories Configuration]]
-[[Querying|Querying Configuration]] defines how query text is handled
+[[Querying|Querying Configuration]] defines how query text is handled.
 &nbsp;&nbsp;[[Character Substitution|Charactersubstituters-configuration]]
-[[Queries|Queries Configuration]] use indexes to offer a search interface
-[[Routing|Routing Configuration]] maps urls to queries
+[[Queries|Queries Configuration]] use indexes to offer a search interface.
+[[Routing|Routing Configuration]] maps URLs to queries.
 
 h3. Configuring the client
 
@@ -33,12 +33,12 @@ Note: For now, see the instructions at "http://localhost:3000/configure":http://
 
 h3. The results
 
-[[Format and Structure|Results Format and Structure]]
+[[Format and Structure|Results Format and Structure]] of the Picky JSON.
 
 h3. Extending and contributing to Picky
 
-[[Adding a Source|Contributing Sources]]
-[[Adding a Character Substituter|Contributing CharacterSubstituters]]
+[[Adding a Source|Contributing Sources]] of data. 
+[[Adding a Character Substituter|Contributing CharacterSubstituters]] that replaces single characters.
 
 h3. Performance Tips
 
