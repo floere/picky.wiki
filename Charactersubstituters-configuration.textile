@@ -6,6 +6,9 @@ Character substituters tell an indexer or query how to replace funky characters,
 [[Possible CharacterSubstituters|Charactersubstituters-configuration#character_substituters]]
 &nbsp;&nbsp;[[WestEuropean|Charactersubstituters-Configuration#character_substituters_west_european]]
 
+Q: Why don't you provide a single substituter for all the world's characters?
+A: Since it is expensive, it's better to use one that is just doing what you need.
+
 h2(#example). Example
 
 The option *substitutes_characters_with character_substituter* is defined for methods @default_indexing@ and @default_querying@.
