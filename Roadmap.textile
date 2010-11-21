@@ -15,4 +15,4 @@ h1. Roadmap
 # Add Solr for enhanced similarity capability.
 # Obtain real live octopus. Conquer earth with it.
 # Implement coffee making capabilities.
-# Buy Krakow. Hold conferences there.
+# Become mayor of Krakow. Hold more conferences there. Eat all the available polish food.
