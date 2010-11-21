@@ -26,6 +26,7 @@ h3. Configuring the server
 
 h3. Configuring the client
 
+Note: For now, see the instructions at "localhost:3000/configure":localhost:3000/configure in the scaffolding client.
 [[The Rails/Sinatra etc. client|Client]]
 [[Client Configuration]]
 [[JS Frontend Configuration]]
