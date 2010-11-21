@@ -1,0 +1,6 @@
+Glad you'd like to add another source to Picky!
+
+Here'd how you do it:
+# Check [[the available Sources|Sources-Configuration]] if the source already exists.
+# If yes, use (and improve) it :)
+# If not, fork the repository and follow the instructions below.
