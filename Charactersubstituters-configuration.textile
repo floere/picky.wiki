@@ -3,7 +3,7 @@ h1. Character substituters
 Character substituters tell an indexer or query how to replace funky characters, like "ç".
 
 [[Example|Charactersubstituters-configuration#example]]
-[[Possible CharacterSubstituters|Charactersubstituters-configuration#charactersubstituters]]
+[[Possible CharacterSubstituters|Charactersubstituters-configuration#character_substituters]]
 &nbsp;&nbsp;[[WestEuropean|Charactersubstituters-Configuration#character_substituters_west_european]]
 
 h2(#example). Example
@@ -11,7 +11,6 @@ h2(#example). Example
 The option *substitutes_characters_with character_substituter* is defined for methods @default_indexing@ and @default_querying@.
 
 ```ruby
-  
   class PickySearch < Application
     
     default_indexing substitutes_characters_with: CharacterSubstituters::WestEuropean.new
@@ -27,9 +26,8 @@ h2(#character_substituters). Possible character substituters
 h3(#character_substituters_west_european). WestEuropean
 
 ```ruby
-
-
-
+    default_indexing substitutes_characters_with: CharacterSubstituters::WestEuropean.new
+    default_querying substitutes_characters_with: CharacterSubstituters::WestEuropean.new
 ```
 
 You can use join statements etc. (The :file option points to a yml with an active record config hash)
