@@ -15,10 +15,12 @@ h2. Where to go from here?
 h3. Configuring the server
 
 [[Indexing|Indexing Configuration]]
+&nbsp;&nbsp;[[Character Substitution|Charactersubstituters-configuration]]
 [[Indexes|Index Configuration]]
   [[Sources|Sources Configuration]]
   [[Categories|Categories Configuration]]
 [[Querying|Querying Configuration]]
+&nbsp;&nbsp;[[Character Substitution|Charactersubstituters-configuration]]
 [[Queries|Queries Configuration]]
 [[Routing|Routing Configuration]]
 
@@ -35,7 +37,7 @@ h3. The results
 h3. Extending and contributing to Picky
 
 [[Adding a Source|Contributing Sources]]
-[[Adding a Character Substitution|Contributing CharacterSubstituters]]
+[[Adding a Character Substituter|Contributing CharacterSubstituters]]
 
 h3. Performance Tips
 
