@@ -5,7 +5,16 @@ h2. Where to ask my questions?
 * Directly through my git account, I'm happy to help :)
 * Through the [[google group for Picky|http://groups.google.com/group/picky-ruby]]
 
-h2. How can I make Picky weigh certain results higher?
+h2. Questions
+* [[How do I add a source?|FAQ#adding_source]]
+* [[How can I make Picky weigh certain results higher?|FAQ#weigh_results]]
+* [[How can I make the indexing faster?|FAQ#faster_indexing]]
+
+h2#adding_source. How do I add a source?
+
+See [[contributing sources|Contributing-sources]].
+
+h2#weigh_results. How can I make Picky weigh certain results higher?
 
 See weights option in [[Queries Configuration]].
 
@@ -19,7 +28,7 @@ Note that the order is important: So @[:title, :author]@ is not the same as @[:a
 
 Note that even if you give it a penalty of -1'000'000, it will always appear in the results. Just at the end of all combinations. But Picky will never drop a combination. Octopuses don't do that.
 
-h2. How can I make the indexing faster?
+h2#faster_indexing. How can I make the indexing faster?
 
 Currently, Picky uses as default a partial index (for * Queries, like "Yukihiro Matsu*") a generator @Partial::Substring.new(:from => -3)@ (negative numbers count from the end), which means that you will get a result when searching for:
 * "Yukihiro Matsumo"
