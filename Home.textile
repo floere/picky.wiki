@@ -32,6 +32,10 @@ h3. The results
 
 [[Format and Structure|Results Format and Structure]]
 
+h3. Extending and contributing to Picky
+
+[[Adding a Source|Contributing Sources]]
+
 h3. Performance Tips
 
 [[Best Practices Setup]]
