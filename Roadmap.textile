@@ -6,7 +6,9 @@ h1. Roadmap
 # -Query normalization includes european i18n handling-
 # -Explanation on how to extend Picky with a new character normalizer-
 # Improve this Wiki.
+# Release 1.0.
 # Geospatial search.
+# More configuration examples in Wiki.
 # Admin Interface to enable "live" settings.
 # Get user feedback, get more beta testers.
 # Expose more configurations, if needed.
