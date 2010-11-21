@@ -19,8 +19,8 @@ h3. Example
 This is how the CSV source implements the harvest method. It's currently not optimized.
 
 ```ruby
-    def harvest _, field # We don't care about the type.
-      index = field_names.index field.name # Get the right column from the data.
+    def harvest _, category # We don't care about the type, just about the category.
+      index = field_names.index category.name # Get the right column from the data.
       ::CSV.foreach file_name do |ary| # A helper method that reads a line from the csv file.
         indexed_id = ary.shift
         text = ary[index]
