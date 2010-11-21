@@ -71,7 +71,7 @@ h2. weights option
 ```ruby
 
   options = {
-    :weights => [:author]         => 6,
+    :weights => [:author]          => 6,
                 [:title, :author]  => 5,
                 [:author, :year]   => 2
   }
