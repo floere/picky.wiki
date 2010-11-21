@@ -1,14 +1,17 @@
 Glad you'd like to add another -tentacle- source to Picky!
 
-Here'd how you do it:
+h3. How to do it
+
 # Check [[the available Sources|Sources-Configuration]] if the source already exists.
 # If yes, use (and improve) it :)
 # If not, fork the repository and follow the instructions below.
 
 Every source derives from the base class @Sources::Base@, which contains 3 methods. These methods are all called by the indexer:
-* connect_backend # Connect to the backend here if your source needs that.
-* take_snapshot(type) # If you have fast moving data, you might want to get a snapshot here (into a hash, or a temp table etc.)
-* harvest(type, category) # This is the mandatory method. Yield each id and data for that id.
+* @connect_backend@ # Connect to the backend here if your source needs that.
+* @take_snapshot(type)@ # If you have fast moving data, you might want to get a snapshot here (into a hash, or a temp table etc.)
+* @harvest(type, category)@ # This is the mandatory method. Yield each id and data for that id.
+
+By default, the methods are empty. So if you don't need to connect to a backend, just don't override the method.
 
 h3. Example
 
