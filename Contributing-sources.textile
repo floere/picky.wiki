@@ -6,6 +6,7 @@ h3. How to do it
 # Check [[the available Sources|Sources-Configuration]] if the source already exists.
 # If yes, use (and improve) it :)
 # If not, fork the repository and follow the instructions below.
+# Add a new load statement to lib/picky/loader.rb
 
 Every source derives from the base class @Sources::Base@, which contains 3 methods. These methods are all called by the indexer:
 * @connect_backend@ # Connect to the backend here if your source needs that.
