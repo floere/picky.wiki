@@ -30,13 +30,13 @@ end
 ```
 
 This example does:
-* not remove the abc, numbers, /, -, &, ", ~, *, and :. (Note that Picky needs you to pass through ", ~, *, and :)
-* remove the words and, the, of, it, in, and for. (If they are not the single word to occur in the query)
-* splits query text on whitespaces, /, -, and &. "peter & fish-bone" would become "peter", "fish", "bone".
-* removes characters after splitting in the same mode as removes_characters, but for each split word.
-* substitutes certain west european special characters, e.g. "ü" to "ue", or "ø" to "o". (if you have them indexed that way)
-* normalize "Deoxyribonucleic" (and similar) to "DN", and "...street", "...str" to "...st".
-* Finally, it only allows maximally 4 tokens through. (usually, 3 words are more than enough for Picky to find something)
+* not *remove* the abc, numbers, /, -, &, ", ~, *, and :. (Note that Picky needs you to pass through ", ~, *, and :)
+* *remove* the *words* and, the, of, it, in, and for. (If they are not the single word to occur in the query)
+* *split* query *text* on whitespaces, /, -, and &. "peter & fish-bone" would become "peter", "fish", "bone".
+* *remove characters* after splitting in the same mode as removes_characters, but for each split word.
+* *substitute* certain west european *special characters*, e.g. "ü" to "ue", or "ø" to "o". (if you have them indexed that way)
+* *normalize* "Deoxyribonucleic" (and similar) to "DN", and "...street", "...str" to "...st".
+* finally only *allow maximally* 4 tokens through. (usually, 3 words are more than enough for Picky to find something)
 
 h2. default_querying options
 
