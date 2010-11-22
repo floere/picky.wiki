@@ -14,14 +14,14 @@ h2. Where to go from here?
 
 h3. Configuring the server
 
-[[Indexing|Indexing Configuration]] defines how *data is indexed*.
+[[Indexing|Indexing Configuration]] defines how data *is indexed*.
 &nbsp;&nbsp;[[Character Substitution|Charactersubstituters-configuration]] replaces e.g. "ö" with "oe".
 [[Indexes|Index Configuration]] *hold* the *data*.
-&nbsp;&nbsp;[[Sources|Sources Configuration]] of data.
+&nbsp;&nbsp;[[Sources|Sources Configuration]] tell Picky where to *get* the *data*.
 &nbsp;&nbsp;[[Categories|Categories Configuration]] *categorize* parts of the *data*.
-[[Querying|Querying Configuration]] defines *how query text is handled*.
+[[Querying|Querying Configuration]] defines how to *handle* a *query*.
 &nbsp;&nbsp;[[Character Substitution|Charactersubstituters-configuration]] replaces e.g. "ñ" with "n".
-[[Queries|Queries Configuration]] *offer a search interface* on indexes.
+[[Queries|Queries Configuration]] offer a *search interface* on indexes.
 [[Routing|Routing Configuration]] *maps URLs* to queries.
 
 h3. Configuring the client
