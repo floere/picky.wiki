@@ -40,6 +40,8 @@ This example does:
 
 h2. default_querying options
 
+Note: The options are almost the same as in the [[Indexing Configuration|Indexing-Configuration]].
+
 The options are:
 * removes_characters(regexp)
 * stopwords(regexp)
