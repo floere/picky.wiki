@@ -6,7 +6,7 @@ Querying is defined in @app/application.rb@ like all other search specific optio
 
 h2. Examples
 
-Define the default querying behaviour by calling @default_querying(options)@ with various options (described below):
+Define the default querying behaviour by calling @default_querying(options)@ with various options (described below, in the new Ruby 1.9 hash style):
 
 ```ruby
 class PickySearch < Application
@@ -20,7 +20,7 @@ class PickySearch < Application
                      [/stre?e?t?/, 'st']
                    ],
                    splits_text_on: /[\s\/\-\,\\&]+/,
-                   removes_characters_after_splitting: //,
+                   removes_characters_after_splitting: /\./,
                    substitutes_characters_with: CharacterSubstituters::WestEuropean.new
   
   # ...
