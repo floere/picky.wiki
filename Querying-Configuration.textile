@@ -28,6 +28,9 @@ class PickySearch < Application
 end
 ```
 
+This example does:
+* not remove the abc, numbers, /, -, &, ", ~, *, and :. (Note that Picky needs you to pass through ", ~, *, and :)
+
 h2. default_querying options
 
 The options are:
