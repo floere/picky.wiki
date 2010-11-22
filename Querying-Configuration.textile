@@ -14,7 +14,7 @@ class PickySearch < Application
   # ...
   
   default_querying removes_characters: /[^a-zA-Z0-9\s\/\-\,\\&\\"\~\*\:]/,
-                   querying.stopwords:/\b(and|the|of|it|in|for)\b/,
+                   stopwords: /\b(and|the|of|it|in|for)\b/,
                    normalizes_words: [
                      [/deoxyribonucleic\sacid/i, 'DNA'],
                      [/stre?e?t?/, 'st']
