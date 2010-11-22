@@ -36,16 +36,17 @@ This example does:
 * removes characters after splitting in the same mode as removes_characters, but for each split word.
 * substitutes certain west european special characters, e.g. "ü" to "ue", or "ø" to "o". (if you have them indexed that way)
 * normalize "Deoxyribonucleic" (and similar) to "DN", and "...street", "...str" to "...st".
-* Finally, it only allows maximally 4 words through. (usually, 3 words are more than enough for Picky to find something)
+* Finally, it only allows maximally 4 tokens through. (usually, 3 words are more than enough for Picky to find something)
 
 h2. default_querying options
 
 The options are:
 * removes_characters(regexp)
 * stopwords(regexp)
-* normalizes_words(array of [regexp, replacement])
 * splits_text_on(regexp)
 * removes_characters_after_splitting(regexp)
+* substitutes_characters_with(substituter)
+* normalizes_words(array of [regexp, replacement])
 * maximum_tokens(amount)
 
 By default, there is only one of these defined:
@@ -58,8 +59,6 @@ h3. contracts_expressions(regexp, replacement)
 
 h3. stopwords(regexp)
 
-h3. normalizes_words(array of [regexp, replacement])
-
 h3. splits_text_on(regexp)
 
 Define how the text is split into tokens. Tokens are what Picky works with and tries to find in indexes.
@@ -67,3 +66,9 @@ Define how the text is split into tokens. Tokens are what Picky works with and t
 So, if you define @splits_text_on(/\s/)@, then Picky will split input text "my beautiful query" into tokens [:my, :beautiful, :query].
 
 h3. removes_characters_after_splitting(regexp)
+
+h3. substitutes_characters_with(substituter)
+
+h3. normalizes_words(array of [regexp, replacement])
+
+h3. maximum_tokens(amount)
