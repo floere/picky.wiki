@@ -6,34 +6,37 @@ Querying is defined in @app/application.rb@ like all other search specific optio
 
 h2. Examples
 
+Define the default querying behaviour by calling @default_querying(options)@ with various options (described below):
+
 ```ruby
 class PickySearch < Application
 
   # ...
   
-  querying.removes_characters(/[^a-zA-Z0-9\s\/\-\,\\&\\"\~\*\:]/)
-  querying.stopwords(/\b(and|the|of|it|in|for)\b/)
-  querying.normalizes_words([
-    [//, ''],
-    [//, '']
-  ])
-  querying.splits_text_on(/[\s\/\-\,\\&]+/)
-  querying.removes_characters_after_splitting(//)
+  default_querying removes_characters: /[^a-zA-Z0-9\s\/\-\,\\&\\"\~\*\:]/,
+                   querying.stopwords:/\b(and|the|of|it|in|for)\b/,
+                   normalizes_words: [
+                     [/deoxyribonucleic\sacid/i, 'DNA'],
+                     [/stre?e?t?/, 'st']
+                   ],
+                   splits_text_on: /[\s\/\-\,\\&]+/,
+                   removes_characters_after_splitting: //,
+                   substitutes_characters_with: CharacterSubstituters::WestEuropean.new
   
   # ...
   
 end
 ```
 
-h2. Options
+h2. default_querying options
 
-Picky offers 6 different filters to handle query text. Those are described further down.
+The options are:
 * removes_characters(regexp)
-* contracts_expressions(regexp, replacement)
 * stopwords(regexp)
 * normalizes_words(array of [regexp, replacement])
 * splits_text_on(regexp)
 * removes_characters_after_splitting(regexp)
+* maximum_tokens(amount)
 
 By default, there is only one of these defined:
 @splits_text_on(/\s/)@
