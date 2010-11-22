@@ -12,7 +12,6 @@ class PickySearch < Application
   # ...
   
   querying.removes_characters(/[^a-zA-Z0-9\s\/\-\,\\&\\"\~\*\:]/)
-  querying.contracts_expressions(/Mr\.|Mister/, 'mr ')
   querying.stopwords(/\b(and|the|of|it|in|for)\b/)
   querying.normalizes_words([
     [//, ''],
