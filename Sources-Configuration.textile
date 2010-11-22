@@ -19,7 +19,7 @@ The method *index(identifier_symbol, _source_, *categories, options = {})* takes
     
     books_index = index :books,
                         Sources::CSV.new(:title, :author, :isbn, :year, :publisher, :subjects, :file => 'app/library.csv')
-    books_index.category :title, # ...
+    books_index.define_category :title, # ...
     
   end
 ```
@@ -42,9 +42,9 @@ Then, reference your columns by their names in the catgories:
 
 ```ruby
 
-  index = :name, Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml')
-  index.category :isbn
-  index.category :title
+  index = index :name, Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml')
+  index.define_category :isbn
+  index.define_category :title
 
 ```
 
@@ -74,9 +74,9 @@ If needed you can provide each category with its own source.
 
 ```ruby
   
-  index = :name, Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml')
-  index.category :isbn, :source => Sources::CSV.new(:isbn, :file => 'app/isbn.csv')
-  index.category :title, :source => Sources::Delicious.new('username', 'password')
+  index = index :name, Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml')
+  index.define_category :isbn, :source => Sources::CSV.new(:isbn, :file => 'app/isbn.csv')
+  index.define_category :title, :source => Sources::Delicious.new('username', 'password')
   
 ```
 
