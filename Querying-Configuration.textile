@@ -17,7 +17,7 @@ class PickySearch < Application
                    stopwords: /\b(and|the|of|it|in|for)\b/,
                    normalizes_words: [
                      [/deoxyribonucleic\sacid/i, 'DNA'],
-                     [/stre?e?t?/, 'st']
+                     [/\b(\w*)str(eet)?/, '\1st']
                    ],
                    splits_text_on: /[\s\/\-\,\\&]+/,
                    removes_characters_after_splitting: /\./,
@@ -30,6 +30,11 @@ end
 
 This example does:
 * not remove the abc, numbers, /, -, &, ", ~, *, and :. (Note that Picky needs you to pass through ", ~, *, and :)
+* remove the words and, the, of, it, in, and for. (If they are not the single word to occur in the query)
+* normalize "Deoxyribonucleic Acid" (and similar) to "DNA", and "...street", "...str" to "...st".
+* splits query text on whitespaces, /, -, and &. "peter & fish-bone" would become "peter", "fish", "bone".
+* removes characters after splitting in the same mode as removes_characters, but for each split word.
+* Finally, it substitutes 
 
 h2. default_querying options
 
