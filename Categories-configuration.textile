@@ -21,12 +21,30 @@ books_index.define_category :isbn,
 
 ```
 
-This creates a new index (with the @index@ method), which has a CSV source with (an implicit id) title, author, and isbn. It then links the title field in the input with the title, author, and isbn category.
+This creates a new index – using the @index@ method –, which has some data source (not important for the example). That [[data source|Sources-Configuration]] provides us with a title, an author, and an isbn for each entry.
 
-For the title category, we tell Picky to find a title word even if it is only partially matched, so "Hob" will find "Hobbit". Since it is partial from the first character, even a single "H" will find "hobbit". (Search for partial words using the asterisk *. The last word in a query is partially searched by default.)
+For the title category, we tell Picky to find a title word even if it is only partially matched, so "Hob" will find "Hobbit". Since it is partial from the first character, even a single "H" will find "hobbit". Search for partial words using the asterisk *. The last word in a query is partially searched by default.
 
-For the author category, we also want Picky to find partial matches, and also phonetically similar matches. So "Solschenyzin" will also find "Solschenizyn". (Search for similar words using the tilde ~)
+For the author category, we also want Picky to find partial matches, and also phonetically similar matches. So "Solschenyzin" will also find "Solschenizyn". Search for similar words using the tilde ~.
 
-The isbn category uses neither a similarity, nor a partial search (does not make sense on an ISBN), but a special tokenizer which will define how ISBNs are indexed. (If you're starting out with Picky you won't need that)
+The isbn category uses neither a similarity, nor a partial search – does not make sense on an ISBN –, but a special tokenizer which will define how ISBNs are indexed. If you're starting out with Picky you won't need that yet.
 
 h3. define_category options
+
+define_category defines both how data is indexed and how data is searched.
+
+* partial: 
+* similarity: 
+
+* source: 
+
+h3. Advanced options
+
+TODO
+
+* weights
+* tokenizer
+* exact_index_bundle
+* partial_index_bundle
+* exact_indexing_bundle
+* partial_indexing_bundle
