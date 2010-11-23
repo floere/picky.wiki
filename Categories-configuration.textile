@@ -35,10 +35,10 @@ h3. Options of define_category
 
 @define_category@ defines both how data is indexed and how data is searched. The first argument is the identifier of the category. This identifier is used in the front end, but also to categorize query text. For example, "title:hobbit" will narrow the hobbit query on categories with the identifier @:title@.
 
-* partial: Partial::None.new or Partial::Substring.new(from: starting_char (default: -3), to: ending_char (default: -1))
-* similarity: 
+* partial: @Partial::None.new@ or @Partial::Substring.new(from: starting_char, to: ending_char)@. Default is @Partial::Substring.new(from: -3, to: -1)@.
+* similarity: @Similarity::None.new@ or @Similarity::Phonetic.new(similar_words_searched)@. Default is @Similarity::None.new@.
 
-* source: 
+* source: Use a different source than the index uses. If you think you need that, there might be a better solution to your problem. Please post to the mailing list first with your application.rb :)
 
 h3. Advanced options
 
