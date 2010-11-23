@@ -2,9 +2,9 @@ Indexes in Picky hold categorized data. You use Queries to search in these index
 
 An index needs:
 * A [[Source|Sources-Configuration]]: Where the data comes from.
-* One or more [[Categories|Categories-Configuration]]: The various ways data can be accessed.
+* One or more [[Categories|Categories-Configuration]]: The various ways data is accessed.
 
-For a valid index, you will need to define the index and various categories. An index without categories cannot be searched. The categories link the data in the source to how the data can be searched for. 
+For a valid index, you will need to define the index and various categories. An index without categories cannot be searched. The categories link the data in the source to how the data is searched. 
 
 In code (using Ruby 1.9 new style hashes):
 ```ruby
