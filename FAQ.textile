@@ -38,14 +38,14 @@ Currently, Picky uses as default a partial index (for * Queries, like "Yukihiro 
 It is intensive, generating an index for subtokens of e.g. Matsumoto. From -3 is not so hard on the indexer, but:
 If you don't need partial searching:
 
-@category(:title, :partial => Partial::None.new)@
+@define_category(:title, :partial => Partial::None.new)@
 
 Like this you find only:
 * "Yukihiro Matsumoto"
 
 Another option is one that starts from the e.g. fifth character:
 
-@category(:title, :partial => Partial::Substring.new(:from => 5))@
+@define_category(:title, :partial => Partial::Substring.new(:from => 5))@
 
 That would yield:
 * "Yukihiro Matsu"
