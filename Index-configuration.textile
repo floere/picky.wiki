@@ -14,7 +14,7 @@ books_index.define_category :title,
                             partial: Partial::Substring.new(from: 1)
 ```
 
-This creates a new index (with the @index@ method), which has a CSV source with (an implicit id) title, author, and isbn. It then links the title field in the input with the title category. (see  [[options|Categories-Configuration]])In the example, we tell Picky to also find phonetically similar results (each indexed word is linked to up to three other indexed, similar words). Also, it will find a title word even if it is only partially matched, so "Hob" will find "Hobbit".
+This creates a new index (with the @index@ method), which has a CSV source with (an implicit id) title, author, and isbn. It then links the title field in the input with the title category. (see  [[options|Categories-Configuration]]) In the example, we tell Picky to also find phonetically similar results (each indexed word is linked to up to three other indexed, similar words). Also, it will find a title word even if it is only partially matched, so "Hob" will find "Hobbit".
 
 If you are of the "an image says 1000 words" type, I hope this helps:
 [[/images/indexes.png]]
