@@ -8,6 +8,8 @@ For a valid index, you will need to define the index and one or more categories.
 
 To define a category on an index (and its data), use the @define_category@ method.
 
+h3. Example
+
 In code (using Ruby 1.9 new style hashes):
 ```ruby
 books_index = index :books, some_source # some_source can be a DB, CSV etc.
@@ -29,11 +31,11 @@ For the author category, we also want Picky to find partial matches, and also ph
 
 The isbn category uses neither a similarity, nor a partial search – does not make sense on an ISBN –, but a special tokenizer which will define how ISBNs are indexed. If you're starting out with Picky you won't need that yet.
 
-h3. define_category options
+h3. Options of define_category
 
-define_category defines both how data is indexed and how data is searched.
+@define_category@ defines both how data is indexed and how data is searched. The first argument is the identifier of the category. This identifier is used in the front end, but also to categorize query text. For example, "title:hobbit" will narrow the hobbit query on categories with the identifier @:title@.
 
-* partial: 
+* partial: Partial::None.new or Partial::Substring.new(from: starting_char (default: -3), to: ending_char (default: -1))
 * similarity: 
 
 * source: 
