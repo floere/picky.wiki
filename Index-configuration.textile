@@ -1,4 +1,4 @@
-Picky uses highly categorized data to be able to find out what you're looking for. This data is all in indexes.
+Picky uses highly categorized data to be able to find out what you're looking for. This data is all stored and categorized in indexes.
 
 Indexes in Picky hold categorized data. You use Queries to search in these indexes.
 
