@@ -1,4 +1,6 @@
-Indexes in Picky hold categorized data.
+Picky uses highly categorized data to be able to find out what you're looking for. This data is all in indexes.
+
+Indexes in Picky hold categorized data. You use Queries to search in these indexes.
 
 An index needs:
 * A [[Source|Sources-Configuration]]
