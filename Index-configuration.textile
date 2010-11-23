@@ -18,6 +18,7 @@ This creates a new index (with the @index@ method), which has a CSV source with 
 
 If you are of the "an image says 1000 words" type, I hope this helps:
 [[/images/indexes.png]]
+(This image only has about 197 words on it, so the other 803 words are in the forms and colors)
 
 For the bigger picture, this shows the indexes in context. You can have multiple indexes. Each query can have multiple indexes. Each query also can have multiple URLs mapping to it.
 [[/images/queries.png]]
