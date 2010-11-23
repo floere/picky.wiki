@@ -4,7 +4,7 @@ An index needs:
 * A [[Source|Sources-Configuration]]: Where the data comes from.
 * One or more [[Categories|Categories-Configuration]]: The various ways data is accessed.
 
-For a valid index, you will need to define the index and various categories. An index without categories cannot be searched. The categories link the data in the source to how the data is searched. 
+For a valid index, you will need to define the index and one or more categories. An index without categories cannot be searched. The categories link the data – the *what* – in the source to *how* the data is searched. 
 
 In code (using Ruby 1.9 new style hashes):
 ```ruby
@@ -14,7 +14,7 @@ books_index.define_category :title,
                             partial: Partial::Substring.new(from: 1)
 ```
 
-This creates a new index (with the @index@ method), which has a CSV source with (an implicit id) title, author, and isbn. It then links the title field in the input with the title category. (see  [[options|Categories-Configuration]]) In the example, we tell Picky to also find phonetically similar results (each indexed word is linked to up to three other indexed, similar words). Also, it will find a title word even if it is only partially matched, so "Hob" will find "Hobbit".
+This creates a new index (with the @index@ method), which has a CSV source with (an implicit id) title, author, and isbn. It then links the title field in the input with the title category (see  [[options|Categories-Configuration]]). In the example, we tell Picky to also find phonetically similar results (each indexed word is linked to up to three other indexed, similar words). In addition to that, it will find a title word even if it is only partially matched, so "Hob" will find "Hobbit".
 
 If you are of the "an image says 1000 words" type, I hope this helps:
 [[/images/indexes.png]]
