@@ -4,7 +4,7 @@ An index needs:
 * A [[Source|Sources-Configuration]]
 * One or more [[Categories|Categories-Configuration]]
 
-In code:
+In code (using Ruby 1.9 new style hashes):
 ```ruby
 books_index = index :books, Sources::CSV.new(:title, :author, :isbn, file: 'app/library.csv')
 books_index.define_category :title,
