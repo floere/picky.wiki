@@ -1,0 +1,32 @@
+Indexes in Picky hold categorized data. You use Categories to define *how* Picky searches in the data.
+
+An index needs:
+* A [[Source|Sources-Configuration]]: Where the data comes from.
+* One or more [[Categories|Categories-Configuration]]: The various ways the data is accessed.
+
+For a valid index, you will need to define the index and one or more categories. An index without categories cannot be searched. The categories link the data – the *what* – in the source to *how* the data is searched. 
+
+To define a category on an index (and its data), use the @define_category@ method.
+
+In code (using Ruby 1.9 new style hashes):
+```ruby
+books_index = index :books, some_source # some_source can be a DB, CSV etc.
+books_index.define_category :title,
+                            partial: Partial::Substring.new(from: 1)
+books_index.define_category :author,
+                            similarity: Similarity::Phonetic.new(3),
+                            partial: Partial::Substring.new(from: 1)
+books_index.define_category :isbn,
+                            tokenizer: IsbnTokenizer.new
+
+```
+
+This creates a new index (with the @index@ method), which has a CSV source with (an implicit id) title, author, and isbn. It then links the title field in the input with the title, author, and isbn category.
+
+For the title category, we tell Picky to find a title word even if it is only partially matched, so "Hob" will find "Hobbit". Since it is partial from the first character, even a single "H" will find "hobbit". (Search for partial words using the asterisk *. The last word in a query is partially searched by default.)
+
+For the author category, we also want Picky to find partial matches, and also phonetically similar matches. So "Solschenyzin" will also find "Solschenizyn". (Search for similar words using the tilde ~)
+
+The isbn category uses neither a similarity, nor a partial search (does not make sense on an ISBN), but a special tokenizer which will define how ISBNs are indexed. (If you're starting out with Picky you won't need that)
+
+h3. define_category options
