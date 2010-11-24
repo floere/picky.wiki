@@ -62,7 +62,7 @@ h4. Options
 
 * file: Relative file path of the data csv file.
 
-Ruby 1.9 options like col_sep, row_sep etc. (see "http://ruby-doc.org/ruby-1.9/classes/CSV.html":http://ruby-doc.org/ruby-1.9/classes/CSV.html for details) are all available.
+Ruby 1.9 options like col_sep, row_sep etc. are all available (see "http://ruby-doc.org/ruby-1.9/classes/CSV.html":http://ruby-doc.org/ruby-1.9/classes/CSV.html#M001346 for details).
 
 h3(#sources_delicious). Delicious
 
