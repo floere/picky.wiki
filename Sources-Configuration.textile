@@ -58,6 +58,12 @@ h3(#sources_csv). CSV
 
 The first column in the CSV needs to be the id. The others are assumed to be in the order you provide.
 
+h4. Options
+
+* file: Relative file path of the data csv file.
+
+Ruby 1.9 options like col_sep, row_sep etc. (see http://ruby-doc.org/ruby-1.9/classes/CSV.html for details) are all available.
+
 h3(#sources_delicious). Delicious
 
 ```ruby
