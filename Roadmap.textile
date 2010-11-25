@@ -9,6 +9,7 @@ h1. Roadmap
 # Release 1.0.
 # Geospatial search.
 # More configuration examples in Wiki.
+# Better error reporting and helpful messages.
 # Admin Interface to enable "live" settings.
 # Enable non-integer keys for key/value stores.
 # Get user feedback, get more beta testers.
