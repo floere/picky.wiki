@@ -40,6 +40,8 @@ h3. Extending and contributing to Picky
 [[Adding a Source|Contributing Sources]] of data. 
 [[Adding a Character Substituter|Contributing CharacterSubstituters]] that replaces single characters.
 
+[[Feature Philosophy]]
+
 h3. Performance Tips
 
 [[Best Practices Setup]]
