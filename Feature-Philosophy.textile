@@ -1,5 +1,5 @@
 Features are added like this:
 
-* If it is relatively easy to do, I write a feature myself (like the similarity search)
-* If it is relatively easy to do, but not perfect, I write it myself too, with the option of adding an adapter to another search engine later (like geo search)
-* If it is hard to do (and it is too much against Picky's structure and way of doing things), I write a Query object that uses another search engine. (no example yet)
+* If it is relatively easy to do, I write a feature myself (like the similarity search).
+* If it is relatively easy to do, but not perfect, I write it myself too, with the option of adding an adapter to another search engine later (like geo search).
+* If it is hard to do (and it is too much against Picky's structure and way of doing things), I write a Query object that uses another search engine (no example yet).
