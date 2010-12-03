@@ -8,9 +8,11 @@ h1. Roadmap
 # -Improve this Wiki-
 # Release 1.0.
 # Extract generators into picky-generators.
+# Add empty generators that generate "empty" projects.
 # Geospatial search.
 # More configuration examples in Wiki.
 # Better error reporting and helpful messages.
+# 0mq Interface (server and client) instead of HTTP.
 # Admin Interface to enable "live" settings.
 # Enable non-integer keys for key/value stores.
 # Get user feedback, get more beta testers.
