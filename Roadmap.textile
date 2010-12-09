@@ -6,7 +6,7 @@ h1. Roadmap
 # -Query normalization includes european i18n handling-
 # -Explanation on how to extend Picky with a new character normalizer-
 # -Improve this Wiki-
-# Release 1.0.
+# -Release 1.0-
 # Extract generators into picky-generators.
 # Add empty generators that generate "empty" projects.
 # Geospatial search.
