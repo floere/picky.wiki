@@ -8,7 +8,7 @@ h1. Roadmap
 # -Improve this Wiki-
 # -Release 1.0-
 # -Extract generators into picky-generators- (in 1.1.1)
-# Add empty generators that generate "empty" projects.
+# -Add empty generators that generate "empty" projects- (in 1.1.2)
 # Geospatial search.
 # More configuration examples in Wiki.
 # Better error reporting and helpful messages.
