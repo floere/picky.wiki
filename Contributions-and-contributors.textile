@@ -6,7 +6,7 @@ In alphabetical order:
 * "Andreas Schacke":http://github.com/andi (interface) - see his "simple-navigation":http://github.com/andi/simple-navigation navigation plugin for webapps.
 * "Benno Baumgartner":http://bennobaumgartner.com/ (beta testing) - listen and vote on CC music on "his evolution player":http://evolutionplayer.com/.
 * Christian Wassmer (release client similarity query testing)
-* "Eloy Duran":http://github.com/alloy (feedback on code) - many small and inspired ruby projects.
+* "Eloy Duran":http://github.com/alloy (feedback on code) - many small and interesting ruby projects.
 * Fabian Roth (original ur-version)
 * Fritz Hanke (general feedback) - my dad, see "his impressive panoramic images":http://www.gigapan.org/profiles/22456/.
 * Johanna Ziegel (maths)
