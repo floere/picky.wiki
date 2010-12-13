@@ -6,7 +6,9 @@ Consider a library search. You search for "Pinchn~", and Picky has a result with
 
 You get back a JSON formatted string from Picky that looks like this:
 
-@{"offset":0,"total":1,"duration":0.022148,"allocations":[["books",6.0,1,[["title","Pinchn~","pynchon"]],[27]]]}@
+```ruby
+{"offset":0,"total":1,"duration":0.022148,"allocations":[["books",6.0,1,[["title","Pinchn~","pynchon"]],[27]]]}@
+```
 
 What does it all mean?
 
@@ -57,7 +59,10 @@ It's a number of results, with additional metadata:
 h3. An example allocation
 
 Say you've searched for "Pinchn~ Novel". You'll get an allocation from Picky, like this:
-@["books",7.39,1,[["title","Pinchn~","pynchon"],["title","Novel","novel"]],[27]]@
+
+```ruby
+["books",7.39,1,[["title","Pinchn~","pynchon"],["title","Novel","novel"]],[27]]
+```
 
 * @"books"@: The name of the index this allocation is coming from.
 * @7.39@: The weight of this allocation. You can increase this by setting weights in the Query configuration, see [[Query Configuration]].
