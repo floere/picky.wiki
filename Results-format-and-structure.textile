@@ -54,6 +54,8 @@ It's a number of results, with additional metadata:
 * The core of the allocation: What search terms were found in which categories. In the example below, both terms were found in the title.
 * An array of ids. Up to 20, by default.
 
+h3. An example allocation
+
 Say you've searched for "Pinchn~ Novel". You'll get an allocation from Picky, like this:
 @["books",7.39,1,[["title","Pinchn~","pynchon"],["title","Novel","novel"]],[27]]@
 
