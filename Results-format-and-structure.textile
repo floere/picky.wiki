@@ -61,7 +61,7 @@ h3. An example allocation
 Say you've searched for "Pinchn~ Novel". You'll get an allocation from Picky, like this:
 
 ```ruby
-["books", 7.39, 1, [["title","Pinchn~","pynchon"], ["title","Novel","novel"]], [27]]
+["books", 7.39, 1, [["title", "Pinchn~", "pynchon"], ["title", "Novel", "novel"]], [27]]
 ```
 
 * @"books"@: The name of the index this allocation is coming from.
