@@ -14,7 +14,7 @@ What does it all mean?
 
 h2. The format
 
-[[JSON|http://www.json.org/]]. A very lightweight data interchange format. Picky is using a very fast, C-based lib to put the JSON strings together. The client is using the same lib to unwrap the JSON-formatted results. 
+[[JSON|http://www.json.org/]]. A very lightweight data interchange format. Picky is using a "very fast, C-based lib":http://github.com/brianmario/yajl-ruby (Ruby bindings) to put the JSON strings together. The client is using the same lib to unwrap the JSON-formatted results. 
 
 h2. The structure
 
