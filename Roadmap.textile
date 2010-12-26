@@ -1,16 +1,18 @@
 h1. Roadmap
 
-# -Release first version-
-# -Clean up code-
-# -Work on JS interface-
-# -Query normalization includes european i18n handling-
-# -Explanation on how to extend Picky with a new character normalizer-
-# -Improve this Wiki- (during 0.12.3)
-# -Release 1.0-
-# -Extract generators into picky-generators- (in 1.1.1)
-# -Add empty generators that generate "empty" projects- (in 1.1.2)
-# -Use Case- ("See it here":http://floere.github.com/picky/enterprise.html#use_case_1)
-# -"Live" Statistics interface- (in 1.2.1)
+# -Release first version- (0.0.1)
+# -Clean up code- (0.0.3)
+# -Work on JS interface- (0.0.5)
+# -Application Interface- (0.1.0)
+# -Query normalization includes european i18n handling- (0.2.2)
+# -Explanation on how to extend Picky with a new character normalizer- (0.10.0)
+# -Range search- (0.12.1)
+# -Improve this Wiki- (0.12.3)
+# -Release 1.0- (1.0.0 ;) )
+# -Extract generators into picky-generators- (1.1.1)
+# -Add empty generators that generate "empty" projects- (1.1.2)
+# -Use Case- (1.2.0, "See it here":http://floere.github.com/picky/enterprise.html#use_case_1)
+# -"Live" Statistics interface- (1.2.1)
 # Geospatial search.
 # More configuration examples in Wiki.
 # Better error reporting and helpful messages.
