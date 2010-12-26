@@ -10,6 +10,7 @@ h1. Roadmap
 # -Extract generators into picky-generators- (in 1.1.1)
 # -Add empty generators that generate "empty" projects- (in 1.1.2)
 # -Use Case- ("See it here":http://floere.github.com/picky/enterprise.html#use_case_1)
+# -"Live" Statistics interface-
 # Geospatial search.
 # More configuration examples in Wiki.
 # Better error reporting and helpful messages.
@@ -20,7 +21,6 @@ h1. Roadmap
 # Expose more configurations, if needed.
 # Listen to tester feedback. Act on it.
 # Default configurations, like "long indexing, great results", or "quick indexing, ok results".
-# "Live" Statistics interface.
 # Add Solr for enhanced similarity capability.
 # Obtain real live octopus. Conquer earth with it.
 # Implement coffee making capabilities.
