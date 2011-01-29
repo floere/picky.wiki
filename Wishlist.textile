@@ -3,6 +3,6 @@ h1. Wishlist
 I understand that not everything can be done by pull requests. Wiki your wishes for where Picky should go next here and I'll get back to you – if it's done, I'll link here.
 * String keys in the core engine (example of a good wish)
 * -It should work exactly like Lucene/Sphinx etc.- (example of a naughty wish ;) )
-* Redis Backend, please :) (example of something you yourself can do with ease, and send a pull request)
+* Redis Backend, please :) (example of something you yourself can do - although if you don't feel up to it, log here anyway)
 
 * You go here.
