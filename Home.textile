@@ -11,6 +11,7 @@ h2. Where to go from here?
 [[Google group (discussions)|http://groups.google.com/group/picky-ruby]]
 [[Contributions and Contributors]]
 [[Roadmap]]
+[[Wishlist]]
 
 h3. Configuring the server
 
