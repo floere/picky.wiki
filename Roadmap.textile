@@ -9,6 +9,7 @@ h1. Roadmap
 # -Range search- (0.12.1)
 # -Improve this Wiki- (0.12.3)
 # -Release 1.0- (1.0.0 ;) )
+# -Command line command "picky ..."- (1.1.0)
 # -Extract generators into picky-generators- (1.1.1)
 # -Add empty generators that generate "empty" projects- (1.1.2)
 # -Use Case- (1.2.0, "See it here":http://floere.github.com/picky/enterprise.html#use_case_1)
