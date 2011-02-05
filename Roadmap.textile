@@ -13,12 +13,14 @@ h1. Roadmap
 # -Add empty generators that generate "empty" projects- (1.1.2)
 # -Use Case- (1.2.0, "See it here":http://floere.github.com/picky/enterprise.html#use_case_1)
 # -"Live" Statistics interface- (1.2.1)
+# -Admin Interface to enable "live" settings.- (1.3.0)
+# -Enable non-integer keys for key/value stores.- (1.3.1)
+# Redis Index (in addition to the In-Memory Index)
+# Redis Backend
 # Geospatial search.
 # More configuration examples in Wiki.
 # Better error reporting and helpful messages.
 # 0mq Interface (server and client) instead of HTTP.
-# Admin Interface to enable "live" settings.
-# Enable non-integer keys for key/value stores.
 # Get user feedback, get more beta testers.
 # Expose more configurations, if needed.
 # Listen to tester feedback. Act on it.
