@@ -7,12 +7,17 @@ h2. Where to ask my questions?
 
 h2. Questions
 * [[How do I add a source?|FAQ#adding_source]]
+* [[Is Picky one of the ghosts in Pacman?|FAQ#pacman]]
 * [[How can I make Picky weigh certain results higher?|FAQ#weigh_results]]
 * [[How can I make the indexing faster?|FAQ#faster_indexing]]
 
 h2(#adding_source). How do I add a source?
 
 See [[contributing sources|Contributing-sources]].
+
+h2(#pacman). Is Picky one of the ghosts in Pacman?
+
+Um. Picky doesn't like to talk about his past. They're good buddies now. It annoys him though that Pacman is much better at bowling.
 
 h2(#weigh_results). How can I make Picky weigh certain results higher?
 
