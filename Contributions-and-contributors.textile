@@ -9,7 +9,7 @@ In alphabetical order:
 * "Eloy Duran":http://github.com/alloy (feedback on code) - many small and interesting ruby projects.
 * Fabian Roth (original ur-version)
 * Fritz Hanke (general feedback) - my dad, see "his impressive panoramic images":http://www.gigapan.org/profiles/22456/.
-* Johanna Ziegel (maths)
+* Johanna Ziegel (maths). See her papers and PhD dissertation.
 * "Kaspar Schiess":http://github.com/kschiess (discussions, feedback on setup, API discussions, Wiki) - see his project "Parslet":http://github.com/kschiess/parslet. A PEG parser/transformer that rocks way harder than any other.
 * "Lee Hambley":http://github.com/leehambley (Suggestion that I write "a note on realtime indexing":http://github.com/floere/picky/wiki/A-note-on-index-reloading-and-realtime-indexes).
 * "Matt Sanford":http://github.com/mzsanford (system requirements clarification)
