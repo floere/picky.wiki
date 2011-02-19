@@ -11,7 +11,7 @@ In alphabetical order:
 * Fritz Hanke (general feedback) - my dad, see "his impressive panoramic images":http://www.gigapan.org/profiles/22456/.
 * Johanna Ziegel (maths)
 * "Kaspar Schiess":http://github.com/kschiess (discussions, feedback on setup, API discussions, Wiki) - see his project "Parslet":http://github.com/kschiess/parslet. A PEG parser/transformer that rocks way harder than any other.
-* "Lee Hambley":http://github.com/leehambley For suggesting I write "a note on realtime indexing":http://github.com/floere/picky/wiki/A-note-on-index-reloading-and-realtime-indexes.
+* "Lee Hambley":http://github.com/leehambley (Suggestion that I write "a note on realtime indexing":http://github.com/floere/picky/wiki/A-note-on-index-reloading-and-realtime-indexes).
 * "Matt Sanford":http://github.com/mzsanford (system requirements clarification)
 * "Niko Dittmann":http://github.com/niko (Wiki love, documentation, general feedback, beta testing) - see his "ruby-shout":http://github.com/niko/ruby-shout audio streaming ruby wrapper.
 * "Samuel Tonini":http://github.com/zastav (stylin') - see his "shiny":https://github.com/zastav/shiny project. Ansi and HTML formatting. It's shiny!
