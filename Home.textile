@@ -13,6 +13,10 @@ h2. Where to go from here?
 [[Roadmap]]
 [[Wishlist]]
 
+h3. Caveats
+
+[[A note on index reloading and realtime indexes]]
+
 h3. Configuring the server
 
 [[Indexing|Indexing Configuration]] defines how data is indexed.
