@@ -1,8 +1,8 @@
-Currently, Picky supports neither index reloading (planned for 1.4.1/2) nor realtime indexes (not currently planned).
+Currently, Picky supports neither index reloading (planned for 1.4.2) nor realtime indexes (not currently planned).
 
 h2. Index Reloading
 
-Index Reloading is about having a running system which is able to reload the generated indexes into the memory at runtime. Picky will support this in 1.4.1 or 1.4.2 by way of signals. Also, a Redis index backend solution (1.5.0) is in the works which will update the indexes instantly as you index.
+Index Reloading is about having a running system which is able to reload the generated indexes into the memory at runtime. Picky will support this in 1.4.2 by way of signals. Also, a Redis index backend solution (1.5.0) is in the works which will update the indexes instantly as you index.
 
 h2. Realtime Indexes
 
