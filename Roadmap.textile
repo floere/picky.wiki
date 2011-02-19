@@ -1,5 +1,7 @@
 h1. Roadmap
 
+See "the issues":http://github.com/floere/picky/issues for latest news on what we are working on.
+
 # -Release first version- (0.0.1)
 # -Clean up code- (0.0.3)
 # -Work on JS interface- (0.0.5)
