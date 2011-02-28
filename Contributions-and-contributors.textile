@@ -39,7 +39,7 @@ In the top level project folder:
 
 * @install@: Installs all gems from source, locally.
 * @specs@: Runs all specs for all gems.
-* @integration@: Runs an integration test on the "getting started" (installs gems, opens a browser and runs a query). Needs a Redis server running on the default port.
+* @integration@: Runs an integration test on the "getting started" (installs gems, opens a browser and runs a query).
 
 In the specific project folders (like server, client, generators etc.):
 
