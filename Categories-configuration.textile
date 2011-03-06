@@ -12,7 +12,7 @@ h3. Example
 
 In code (using Ruby 1.9 new style hashes):
 ```ruby
-books_index = index :books, some_source # some_source can be a DB, CSV etc.
+books_index = Index::Memory.new :books, some_source # some_source can be a DB, CSV etc.
 books_index.define_category :title,
                             partial: Partial::Substring.new(from: 1)
 books_index.define_category :author,

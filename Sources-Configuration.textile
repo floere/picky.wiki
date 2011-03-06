@@ -17,8 +17,8 @@ The method *index(identifier_symbol, _source_, *categories, options = {})* takes
   
   class PickySearch < Application
     
-    books_index = index :books,
-                        Sources::CSV.new(:title, :author, :isbn, :year, :publisher, :subjects, :file => 'app/library.csv')
+    books_index = Index::Memory.new :books,
+                                    Sources::CSV.new(:title, :author, :isbn, :year, :publisher, :subjects, :file => 'app/library.csv')
     books_index.define_category :title, # ...
     
   end
@@ -42,7 +42,7 @@ Then, reference your columns by their names in the catgories:
 
 ```ruby
 
-  index = index :name, Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml')
+  index = Index::Memory.new :name, Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml')
   index.define_category :isbn
   index.define_category :title
 
@@ -80,7 +80,7 @@ If needed you can provide each category with its own source.
 
 ```ruby
   
-  index = index :name, Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml')
+  index = Index::Memory.new :name, Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml')
   index.define_category :isbn, :source => Sources::CSV.new(:isbn, :file => 'app/isbn.csv')
   index.define_category :title, :source => Sources::Delicious.new('username', 'password')
   
