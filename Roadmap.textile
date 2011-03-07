@@ -31,6 +31,6 @@ See "the issues":http://github.com/floere/picky/issues for latest news on what w
 # Listen to tester feedback. Act on it.
 # Default configurations, like "long indexing, great results", or "quick indexing, ok results".
 # Add Solr for enhanced similarity capability.
-# Obtain real live octopus. Conquer earth with it.
+# Obtain real live octopus. Call it Picky and teach it searching tricks. Also conquer earth with it.
 # Implement coffee making capabilities.
 # Become mayor of Krakow. Hold more conferences there. Eat all the available polish food.
