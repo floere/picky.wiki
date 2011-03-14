@@ -21,16 +21,14 @@ See "the issues":http://github.com/floere/picky/issues for latest news on what w
 # -Search Interface improvements and customizations.- (1.4.0)
 # -Reloadable indexes (in a running system).- (1.4.3, "Read about it":http://florianhanke.com/blog/2011/02/20/searching-with-picky-live-reloading-indexes.html)
 # -Redis Index (in addition to the In-Memory Index)- (1.5.0, "Read about it":http://florianhanke.com/blog/2011/03/02/searching-with-picky-redis.html)
-# Redis Backend
-# Geospatial search.
+# -Helpful Rake tasks (analysis, routes)- (1.5.3, "Read about it":http://florianhanke.com/blog/2011/03/13/searching-with-picky-rake-tasks.html)
+# -Better error reporting and helpful messages.- (ongoing, 1.5.1/2/3)
+# -Remove hashbang in client- (1.5.4)
 # More configuration examples in Wiki.
-# Better error reporting and helpful messages.
+# Geospatial search.
+# ... what do the users actually need?
+# Redis Backend. How?
 # 0mq Interface (server and client) instead of HTTP.
-# Get user feedback, get more beta testers.
-# Expose more configurations, if needed.
-# Listen to tester feedback. Act on it.
-# Default configurations, like "long indexing, great results", or "quick indexing, ok results".
-# Add Solr for enhanced similarity capability.
 # Obtain real live octopus. Call it Picky and teach it searching tricks. Also conquer earth with it.
 # Implement coffee making capabilities.
 # Become mayor of Krakow. Hold more conferences there. Eat all the available polish food.
