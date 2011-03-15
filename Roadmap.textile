@@ -24,6 +24,7 @@ See "the issues":http://github.com/floere/picky/issues for latest news on what w
 # -Helpful Rake tasks (analysis, routes)- (1.5.3, "Read about it":http://florianhanke.com/blog/2011/03/13/searching-with-picky-rake-tasks.html)
 # -Better error reporting and helpful messages.- (ongoing, 1.5.1/2/3)
 # -Remove hashbang in client- (1.5.4)
+# Moving to 2.0: Consolidate Full/Live, use an ids Parameter to differentiate (data/parameter driven).
 # More configuration examples in Wiki.
 # Geospatial search.
 # ... what do the users actually need?
