@@ -30,6 +30,6 @@ See "the issues":http://github.com/floere/picky/issues for latest news on what w
 # ... what do the users actually need?
 # Redis Data Source. How?
 # Socket etc. (server and client) instead of HTTP.
-# Obtain real live octopus. Call it Picky and teach it searching tricks. Also conquer earth with it.
+# Obtain real live octopus. Call it Picky and teach it searching tricks.
+# Become mayor of Krakow. Hold more Ruby conferences there. Eat all the available polish food.
 # Implement coffee making capabilities.
-# Become mayor of Krakow. Hold more conferences there. Eat all the available polish food.
