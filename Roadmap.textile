@@ -29,7 +29,7 @@ See "the issues":http://github.com/floere/picky/issues for latest news on what w
 # Geospatial search.
 # ... what do the users actually need?
 # Redis Data Source. How?
-# 0mq Interface (server and client) instead of HTTP.
+# Socket etc. (server and client) instead of HTTP.
 # Obtain real live octopus. Call it Picky and teach it searching tricks. Also conquer earth with it.
 # Implement coffee making capabilities.
 # Become mayor of Krakow. Hold more conferences there. Eat all the available polish food.
