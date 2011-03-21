@@ -26,12 +26,13 @@ See "the issues":http://github.com/floere/picky/issues for latest news on what w
 # -Remove hashbang in client.- (1.5.4)
 # -Moving to 2.0: Consolidate Full/Live, use an ids Parameter to differentiate (data/parameter driven).- (2.0.0.pre1)
 # -Moving to 2.0: Fix history JS problem.- (2.0.0.pre2)
-# Check if we are ready for 2.0. Get feedback.
+# Get feedback for 2.0.
+# Release 2.0.
 # More configuration examples in Wiki.
-# Geospatial search.
-# ... what do the users actually need?
-# Redis Data Source. How?
-# Socket etc. (server and client) instead of HTTP.
+# Area/Volumetric search examples.
+# Geospatial search examples.
+# Redis Data Source.
+# Socket etc. (server and client) in addition to HTTP.
 # Obtain real live octopus. Call it Picky and teach it searching tricks.
 # Become mayor of Krakow. Hold more Ruby conferences there. Eat all the available polish food.
 # Implement coffee making capabilities.
