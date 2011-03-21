@@ -1,6 +1,6 @@
 h1. Roadmap
 
-See "the issues":http://github.com/floere/picky/issues for latest news on what we are working on. This is just the strategy page on where Picky could go and what has been done previously.
+See "the issues":http://github.com/floere/picky/issues for latest news on what we are working on. This is just the strategy page on where Picky could go and what has been done previously. For more details on what has been done, see the "history file":https://github.com/floere/picky/blob/master/history.textile.
 
 # -Release first version- (0.0.1)
 # -Clean up code- (0.0.3)
