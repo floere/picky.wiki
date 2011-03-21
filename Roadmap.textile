@@ -23,8 +23,10 @@ See "the issues":http://github.com/floere/picky/issues for latest news on what w
 # -Redis Index (in addition to the In-Memory Index)- (1.5.0, "Read about it":http://florianhanke.com/blog/2011/03/02/searching-with-picky-redis.html)
 # -Helpful Rake tasks (analysis, routes)- (1.5.3, "Read about it":http://florianhanke.com/blog/2011/03/13/searching-with-picky-rake-tasks.html)
 # -Better error reporting and helpful messages.- (ongoing, 1.5.1/2/3)
-# -Remove hashbang in client- (1.5.4)
-# Moving to 2.0: Consolidate Full/Live, use an ids Parameter to differentiate (data/parameter driven).
+# -Remove hashbang in client.- (1.5.4)
+# -Moving to 2.0: Consolidate Full/Live, use an ids Parameter to differentiate (data/parameter driven).- (2.0.0.pre1)
+# -Moving to 2.0: Fix history JS problem.- (2.0.0.pre2)
+# Check if we are ready for 2.0. Get feedback.
 # More configuration examples in Wiki.
 # Geospatial search.
 # ... what do the users actually need?
