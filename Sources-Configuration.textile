@@ -14,13 +14,14 @@ h2(#example). Example
 The method *index(identifier_symbol, _source_, *categories, options = {})* takes a source as *second* argument.
 
 ```ruby
-  
+
   class PickySearch < Application
-    
+
     books_index = Index::Memory.new :books,
-                                    Sources::CSV.new(:title, :author, :isbn, :year, :publisher, :subjects, :file => 'app/library.csv')
-    books_index.define_category :title, # ...
-    
+                                    Sources::CSV.new(:title, :author, :isbn, :year, :publisher, :subjects, :file => 'app/library.csv') do
+      category :title, # ...
+    end
+
   end
 ```
 
@@ -42,9 +43,10 @@ Then, reference your columns by their names in the catgories:
 
 ```ruby
 
-  index = Index::Memory.new :name, Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml')
-  index.define_category :isbn
-  index.define_category :title
+  index = Index::Memory.new :name, Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml') do
+    category :isbn
+    category :title
+  end
 
 ```
 
@@ -79,11 +81,12 @@ h2(#experimental). Experimental
 If needed you can provide each category with its own source.
 
 ```ruby
-  
-  index = Index::Memory.new :name, Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml')
-  index.define_category :isbn, :source => Sources::CSV.new(:isbn, :file => 'app/isbn.csv')
-  index.define_category :title, :source => Sources::Delicious.new('username', 'password')
-  
+
+  index = Index::Memory.new :name, Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml') do
+    category :isbn, :source => Sources::CSV.new(:isbn, :file => 'app/isbn.csv')
+    category :title, :source => Sources::Delicious.new('username', 'password')
+  end
+
 ```
 
-But normally you won't need this. Don't hesitate to ask if you don't see any other possibility than using this.
+But normally you won't need this. Don't hesitate to ask for help if you don't see any other possibility than using this.
