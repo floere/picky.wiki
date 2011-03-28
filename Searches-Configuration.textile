@@ -1,8 +1,8 @@
-h1. Queries
+h1. Searches
 
-Queries search Picky indexes: @Query::<Full or Live>.new(*indexes_to_search, options = {})@
+Searches search Picky indexes: @Search.new(*indexes_to_search, options = {})@
 
-Queries are defined in @app/application.rb@ like all other search specific options.
+Searches are defined in @app/application.rb@ like all other search specific options.
 
 h2. FAQ
 
@@ -12,55 +12,53 @@ See below, under "weights option".
 
 h2. Simplest Example
 
-Queries operate on [[Indexes|Index Configuration]] and come in two flavors:
-* Full: Includes ids in results.
-* Live: Does not include ids in result. Mainly used for "live" queries, queries that only need the total of results, or what allocations are possible, to show to the end user.
+Searches operate on [[Indexes|Index Configuration]].
 
 ```ruby
-class PickySearch < Application
-  
-  # ...
-  
-  books_index = index # ... Index definition omitted.
-  
-  # ...
-  
-  full_books = Query::Full.new books_index
-  live_books = Query::Live.new books_index
-  
-  # ...
-  
-end
+  class PickySearch < Application
+
+    # ...
+
+    books_index = index # ... Index definition omitted.
+
+    # ...
+
+    books = Search.new books_index
+
+    # or directly
+
+    route %r{^/books$} => Search.new(books_index)
+
+    # ...
+
+  end
 ```
 
-This defines two Query possibilities, one with full results, one with live results.
-
-h2. Example with multiple indexes per Query
+h2. Example with multiple indexes per Search
 
 You can search over an arbitrary number of indexes. Say, you have multiple indexes, one for books, one for dvds, one for music. You can combine them to search through them all with a single query!
 
 ```ruby
 class PickySearch < Application
-  
+
   # ...
-  
+
   books_index = index # ...
   dvd_index   = index # ...
   music_index = index # ...
-  
+
   # ...
-  
-  full_books = Query::Full.new books_index, dvd_index, music_index
-  live_books = Query::Live.new books_index, dvd_index, music_index
-  
+
+  books = Search.new books_index, dvd_index, music_index
+
 end
 ```
 
 This will return results found in all three indexes.
 
-h1. Query Options
+h1. Search Options
 
-Apart from a list of indexes, queries take options.
+Apart from a list of indexes, searches take options.
 
 The options are currently:
 * weights:   Define a number of combinations that should receive positive or negative weights (see example below).
@@ -75,10 +73,9 @@ h2. weights option
                 [:title, :author]  => 5,
                 [:author, :year]   => 2
   }
-  
-  full_books = Query::Full.new books_index, options
-  live_books = Query::Live.new books_index, options
-  
+
+  books = Search.new books_index, options
+
 end
 ```
 Giving @[:author] => 6@ means that if results are found where Picky thinks that one or all search terms are in the title, it is weighed by 6 (a lot) higher.

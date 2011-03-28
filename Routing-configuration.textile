@@ -1,6 +1,6 @@
 h1. Routing
 
-Routes define a mapping for URL paths like /searches?query=something to [[Picky Query objects|Queries Configuration]].
+Routes define a mapping for URL paths like /searches?query=something to [[Picky Search objects|Searches Configuration]].
 
 Routing is defined in @app/application.rb@ like all other search specific options.
 
@@ -11,8 +11,7 @@ class PickySearch < Application
 
   # ...
 
-  route %r{^/books/full} => full_books_query
-  route %r{^/books/live} => live_books_query
+  route %r{^/books} => books_search
   root 200
 
 end
@@ -29,9 +28,9 @@ to calculate the results.
 
 So, sending the following url by curl to the above example server configuration
 
-@curl 'localhost:8080/books/live?query=test&offset=10'@
+@curl 'localhost:8080/books?query=test&ids=20&offset=10'@
 
-would return all [[result|Results Format and Structure]] combinations for query "test" (no ids as it is a live search) with an offset of 10, which means that the first 10 results would be omitted.
+would return all [[result|Results Format and Structure]] combinations for query "test" with an ids amount of 20 (20 result ids returned), and an offset of 10, which means that the first 10 results would be omitted.
 
 h2. route(path_mapping_hash)
 
@@ -41,20 +40,19 @@ It's simple. @route@ maps multiple (or just one) path matching regexps to querie
 class PickySearch < Application
 
   # ...
-  my_query = Query::Full.new my_beautiful_books_index
-  route %r{^/books/full} => my_query
+  route %r{^/books} => Search.new(my_beautiful_books_index)
 
 end
 ```
 
-This will match all URL paths beginning with @/books/full@ and map the request to the query @my_query@.
+This will match all URL paths beginning with @/books@ and map the request to the query @my_query@.
 
 h2. Matching query params
 
-route has another trick up its sleeve, it can also match a query param (just a single one):
+@route@ has another trick up its sleeve, it can also match a query param (just a single one):
 
 ```ruby
-route %r{^/books} => my_query, :some_type => :full
+route %r{^/books} => my_query, :some_type => :lovely_query_param
 ```
 
-This will match only @/books...?some_type=full@ (with the given query param – additional params are no problem, in fact needed, like @query=something@).
+This will match only @/books...?some_type=lovely_query_param@ (with the given query param – additional params are no problem, in fact needed, like @query=something@).

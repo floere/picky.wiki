@@ -21,7 +21,7 @@ Um. Picky doesn't like to talk about his past. They're good buddies now. It anno
 
 h2(#weigh_results). How can I make Picky weigh certain results higher?
 
-See weights option in [[Queries Configuration]].
+See weights option in [[Searches Configuration]].
 
 In short: Queries take an option, for example
 

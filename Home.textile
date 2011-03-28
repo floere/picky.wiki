@@ -26,7 +26,7 @@ h3. Configuring the server
 &nbsp;&nbsp;[[Categories|Categories Configuration]] categorize parts of the data.
 [[Querying|Querying Configuration]] defines how to handle a query.
 &nbsp;&nbsp;[[Character Substitution|Charactersubstituters-configuration]] replaces e.g. "ñ" with "n".
-[[Queries|Queries Configuration]] offer a search interface on indexes.
+[[Searches|Searches Configuration]] offer a search interface on one or more indexes.
 [[Routing|Routing Configuration]] maps URLs to queries.
 
 h3. Configuring the client
@@ -42,7 +42,7 @@ h3. The results
 
 h3. Extending and contributing to Picky
 
-[[Adding a Source|Contributing Sources]] of data. 
+[[Adding a Source|Contributing Sources]] of data.
 [[Adding a Character Substituter|Contributing CharacterSubstituters]] that replaces single characters.
 
 [[Feature Philosophy]]
