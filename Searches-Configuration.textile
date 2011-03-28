@@ -21,11 +21,7 @@ Searches operate on [[Indexes|Index Configuration]].
 
     books_index = index # ... Index definition omitted.
 
-    # ...
-
-    books = Search.new books_index
-
-    # or directly
+    # then ...
 
     route %r{^/books$} => Search.new(books_index)
 
