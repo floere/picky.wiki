@@ -4,6 +4,7 @@ Sources tell an index where to get its data.
 
 [[Example|Sources-Configuration#example]]
 [[Possible Sources|Sources-Configuration#sources]]
+&nbsp;&nbsp;[[Each|Sources-Configuration#sources_each]]
 &nbsp;&nbsp;[[Database|Sources-Configuration#sources_database]]
 &nbsp;&nbsp;[[CSV|Sources-Configuration#sources_csv]]
 &nbsp;&nbsp;[[Delicious|Sources-Configuration#sources_delicious]]
@@ -11,14 +12,20 @@ Sources tell an index where to get its data.
 
 h2(#example). Example
 
-The method *index(identifier_symbol, _source_, *categories, options = {})* takes a source as *second* argument.
+The method *Index::Memory(identifier_symbol, options = {})* takes either a @source@ option, or lets you define it in a block. (@Index::Redis@ is also possible as an index)
 
 ```ruby
 
   class PickySearch < Application
 
-    books_index = Index::Memory.new :books,
-                                    Sources::CSV.new(:title, :author, :isbn, :year, :publisher, :subjects, :file => 'app/library.csv') do
+    books_index = Index::Memory.new :books do
+      source   Sources::CSV.new(:title, :author, :isbn, :year, :publisher, :subjects, :file => 'app/library.csv')
+      category :title, # ...
+    end
+
+    # or
+
+    books_index = Index::Memory.new :books, source: Sources::CSV.new(:title, :author, :isbn, :year, :publisher, :subjects, :file => 'app/library.csv') do
       category :title, # ...
     end
 
@@ -28,6 +35,25 @@ The method *index(identifier_symbol, _source_, *categories, options = {})* takes
 The source defines where this index is getting its data from.
 
 h2(#sources). Possible sources
+
+h3(#sources_each). Any object supporting #each
+
+Picky supports any source as long as it supports @#each@. The objects returned by each must have each an @#id@ method, and also methods called like the categories (or their @:from@ option).
+
+So if there are categories :isbn and :tiiiiiiitle (with @:from => :title@), then the objects returned by the @#each@ method need a @#id@, a @#isbn@, and a @#title@ method.
+
+```ruby
+
+  array_of_objects_with_id_and_isbn_and_title = [...]
+  index = Index::Memory.new :name do
+    source   array_of_objects_with_methods_id_isbn_title
+    category :isbn
+    category :tiiiiiitle, :from => :title
+  end
+
+```
+
+Note that the @:from@ option enables you to have multiple categories with the same data in it (but perhaps one uses the @:similarity@ option, the other the @:partial@ option etc.)
 
 h3(#sources_database). Database
 
@@ -43,7 +69,8 @@ Then, reference your columns by their names in the catgories:
 
 ```ruby
 
-  index = Index::Memory.new :name, Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml') do
+  index = Index::Memory.new :name do
+    source   Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml')
     category :isbn
     category :title
   end
@@ -82,9 +109,9 @@ If needed you can provide each category with its own source.
 
 ```ruby
 
-  index = Index::Memory.new :name, Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml') do
-    category :isbn, :source => Sources::CSV.new(:isbn, :file => 'app/isbn.csv')
-    category :title, :source => Sources::Delicious.new('username', 'password')
+  index = Index::Memory.new :name do
+    category :isbn,  source: Sources::CSV.new(:isbn, :file => 'app/isbn.csv')
+    category :title, source: Sources::Delicious.new('username', 'password')
   end
 
 ```
