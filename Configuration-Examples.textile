@@ -15,7 +15,7 @@ h3. Default
              normalizes_words:                   [[/\$(\w+)/i, '\1 dollars']],
              rejects_token_if:                   lambda { |token| token.blank? || token == :hello },
              case_sensitive:                     false,
-             substitutes_characters_with: CharacterSubstituters::WestEuropean.new
+             substitutes_characters_with:        CharacterSubstituters::WestEuropean.new
 
 ```
 
