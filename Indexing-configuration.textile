@@ -79,7 +79,7 @@ This is the very first step. Here, characters can be replaced in the text using 
 
 A character substituter is an object that has a @#substitute(text)@ method that returns a text.
 
-Currently, there is only @CharacterSubstituters::WestEuropean.new@.
+Currently, there is only @CharacterSubstituters::WestEuropean.new@ (see [CharacterSubstituters|Charactersubstituters-configuration]).
 
 Example:
   @substitutes_characters_with: CharacterSubstituters::WestEuropean.new@
