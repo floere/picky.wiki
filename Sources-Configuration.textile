@@ -55,6 +55,23 @@ So if there are categories :isbn and :tiiiiiiitle (with @:from => :title@), then
 
 Note that the @:from@ option enables you to have multiple categories with the same data in it (but perhaps one uses the @:similarity@ option, the other the @:partial@ option etc.)
 
+A cooler example is this:
+
+Suppose you have a @Book@ object, @class Book < ActiveRecord::Base; end@, then you could pass it in like this:
+
+```ruby
+
+  class Book < ActiveRecord::Base; end
+  index = Index::Memory.new :name do
+    source   Book.order('isbn ASC')
+    category :isbn
+    category :tiiiiiitle, :from => :title
+  end
+
+```
+
+Picky will then traverse the books using @#each@ and call the @#id@, @#isbn@, and @#title@ methods on the returned objects.
+
 h3(#sources_database). Database
 
 ```ruby
