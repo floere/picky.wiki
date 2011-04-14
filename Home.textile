@@ -25,7 +25,7 @@ h3. Configuring the server
 [[Indexes|Index Configuration]] hold the data.
 &nbsp;&nbsp;[[Sources|Sources Configuration]] tell Picky where to get the data.
 &nbsp;&nbsp;[[Categories|Categories Configuration]] categorize parts of the data.
-[[Querying|Querying Configuration]] defines how to handle a query.
+[[Searching|Searching Configuration]] defines how to handle a query text.
 &nbsp;&nbsp;[[Character Substitution|Charactersubstituters-configuration]] replaces e.g. "ñ" with "n".
 [[Searches|Searches Configuration]] offer a search interface on one or more indexes.
 [[Routing|Routing Configuration]] maps URLs to queries.

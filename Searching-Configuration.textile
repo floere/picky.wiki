@@ -1,8 +1,8 @@
-h1. Querying
+h1. Searching
 
-Querying options define what Picky does with your query before actually searching. E.g. where does it split the search terms?
+Searching options define what Picky does with your query before actually searching. E.g. where does it split the search terms?
 
-Querying is defined in @app/application.rb@ like all other search specific options.
+Searching is defined in @app/application.rb@ like all other search specific options.
 
 h2. Examples
 

@@ -52,7 +52,7 @@ This example does:
 
 h2. indexing options
 
-Note: The options are almost the same as in the [[Querying Configuration|Querying-Configuration]].
+Note: The options are almost the same as in the [[Searching Configuration|Searching-Configuration]].
 
 The options are:
 * removes_characters(regexp)

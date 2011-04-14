@@ -58,7 +58,7 @@ Apart from a list of indexes, searches take options.
 
 The options are currently:
 * weights:   Define a number of combinations that should receive positive or negative weights (see example below).
-* tokenizer: The [[Tokenizer|Querying Configuration]] to use. Default is Tokenizer::Query.
+* tokenizer: The [[Tokenizer|Searching Configuration]] to use. Default is Tokenizer::Query.
 
 h2. weights option
 
