@@ -72,6 +72,8 @@ Suppose you have a @Book@ object, @class Book < ActiveRecord::Base; end@, then y
 
 Picky will then traverse the books using @#each@ and call the @#id@, @#isbn@, and @#title@ methods on the returned objects.
 
+The only problem is that @ranged_category@ is not yet possible with @#each@ sources.
+
 h3(#sources_database). Database
 
 ```ruby
