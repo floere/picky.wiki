@@ -7,10 +7,10 @@ A character substituter is what you use to normalize single characters. For exam
 This is already built in, and you can use it as follows:
 ```ruby
     # For indexing:
-    default_indexing substitutes_characters_with: CharacterSubstituters::WestEuropean.new
-    
+    indexing substitutes_characters_with: CharacterSubstituters::WestEuropean.new
+
     # For querying:
-    default_querying substitutes_characters_with: CharacterSubstituters::WestEuropean.new
+    searching substitutes_characters_with: CharacterSubstituters::WestEuropean.new
 ```
 
 However, the west european character substitution just changes ö into oe, and ç into c, and similar. For example, there is no conversion defined for polish or russian characters.
@@ -34,15 +34,15 @@ This is how the west european character substituter implements the substitute me
 ```ruby
     def substitute text
       trans = @chars.new(text).normalize(:kd)
-      
+
       # substitute special cases
       #
       trans.gsub!('ß', 'ss')
-      
+
       # substitute umlauts (of A,O,U,a,o,u)
       #
       trans.gsub!(/([AOUaou])\314\210/u, '\1e')
-      
+
       # get rid of ecutes, graves and …
       #
       trans.unpack('U*').select { |cp|

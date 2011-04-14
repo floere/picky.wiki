@@ -6,26 +6,42 @@ Querying is defined in @app/application.rb@ like all other search specific optio
 
 h2. Examples
 
-Define the default querying behaviour by calling @default_querying(options)@ with various options (described below, in the new Ruby 1.9 hash style):
+Define the default querying behaviour or a querying behaviour for a specific index by by calling @searching(options)@ with various options (described below, in the new Ruby 1.9 hash style):
 
 ```ruby
 class PickySearch < Application
 
   # ...
-  
-  default_querying removes_characters: /[^a-zA-Z0-9\s\/\-\,\\&\\"\~\*\:]/,
-                   stopwords: /\b(and|the|of|it|in|for)\b/,
-                   splits_text_on: /[\s\/\-\,\\&]+/,
-                   removes_characters_after_splitting: /\./,
-                   substitutes_characters_with: CharacterSubstituters::WestEuropean.new,
-                   normalizes_words: [
-                     [/deoxyribonucleic/i, 'DN'],
-                     [/\b(\w*)str(eet)?/, '\1st']
-                   ],
-                   maximum_tokens: 4
-  
+
+  # This sets the default behaviour, which can be overridden in a Search
+  # for that specific Search.
+  #
+  searching removes_characters: /[^a-zA-Z0-9\s\/\-\,\\&\\"\~\*\:]/,
+            stopwords: /\b(and|the|of|it|in|for)\b/,
+            splits_text_on: /[\s\/\-\,\\&]+/,
+            removes_characters_after_splitting: /\./,
+            substitutes_characters_with: CharacterSubstituters::WestEuropean.new,
+            normalizes_words: [
+              [/deoxyribonucleic/i, 'DN'],
+              [/\b(\w*)str(eet)?/, '\1st']
+            ],
+            maximum_tokens: 4
+
   # ...
-  
+
+  route %r{/books} => Search.new(some_index) do
+    searching removes_characters: /[^a-zA-Z0-9\s\/\-\,\\&\\"\~\*\:]/,
+              stopwords: /\b(and|the|of|it|in|for)\b/,
+              splits_text_on: /[\s\/\-\,\\&]+/,
+              removes_characters_after_splitting: /\./,
+              substitutes_characters_with: CharacterSubstituters::WestEuropean.new,
+              normalizes_words: [
+                [/deoxyribonucleic/i, 'DN'],
+                [/\b(\w*)str(eet)?/, '\1st']
+              ],
+              maximum_tokens: 4
+  end
+
 end
 ```
 
@@ -38,7 +54,7 @@ This example does:
 * *normalize* "Deoxyribonucleic" (and similar) to "DN", and "...street", "...str" to "...st".
 * finally only *allow maximally* 4 tokens through. (usually, 3 words are more than enough for Picky to find something)
 
-h2. default_querying options
+h2. searching options
 
 Note: The options are almost the same as in the [[Indexing Configuration|Indexing-Configuration]].
 
@@ -50,6 +66,7 @@ The options are:
 * substitutes_characters_with(substituter)
 * normalizes_words(array of [regexp, replacement])
 * maximum_tokens(amount)
+* rejects_token_if(a_lambda)
 
 By default, there is only one of these defined:
 @splits_text_on(/\s/)@

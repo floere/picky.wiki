@@ -6,25 +6,39 @@ Indexing is defined in @app/application.rb@ like all other index specific option
 
 h2. Examples
 
-Define the default indexing behaviour by calling @default_indexing(options)@ with various options (described below, in the new Ruby 1.9 hash style):
+Define the default indexing behaviour or an indexing behaviour for a specific index by calling @indexing(options)@ with various options (described below, in the new Ruby 1.9 hash style):
 
 ```ruby
 class PickySearch < Application
 
   # ...
-  
-  default_indexing removes_characters: /[^a-zA-Z0-9\.]/,
-                   stopwords: /\b(and|or|in|on|is|has)\b/,
-                   splits_text_on: /\s/,
-                   removes_characters_after_splitting: /\./,
-                   substitutes_characters_with: CharacterSubstituters::WestEuropean.new,
-                   normalizes_words: [
-                     [/(.*)hausen/, '\1hn'],
-                     [/\b(\w*)str(eet)?/, '\1st']
-                   ]
-  
+
+  indexing removes_characters: /[^a-zA-Z0-9\.]/,
+           stopwords: /\b(and|or|in|on|is|has)\b/,
+           splits_text_on: /\s/,
+           removes_characters_after_splitting: /\./,
+           substitutes_characters_with: CharacterSubstituters::WestEuropean.new,
+           normalizes_words: [
+             [/(.*)hausen/, '\1hn'],
+             [/\b(\w*)str(eet)?/, '\1st']
+           ]
+
   # ...
-  
+
+  index = Index::Memory.new(:some_index) do
+    # ...
+    indexing removes_characters: /[^a-zA-Z0-9\.]/,
+             stopwords: /\b(and|or|in|on|is|has)\b/,
+             splits_text_on: /\s/,
+             removes_characters_after_splitting: /\./,
+             substitutes_characters_with: CharacterSubstituters::WestEuropean.new,
+             normalizes_words: [
+               [/(.*)hausen/, '\1hn'],
+               [/\b(\w*)str(eet)?/, '\1st']
+             ]
+    # ...
+  end
+
 end
 ```
 
@@ -36,7 +50,7 @@ This example does:
 * *substitute* certain west european *special characters*, e.g. "ü" to "ue", or "ø" to "o". (if you have them indexed that way)
 * *normalize* "Petershausen" (and similar) to "Petershn", and "...street", "...str" to "...st".
 
-h2. default_indexing options
+h2. indexing options
 
 Note: The options are almost the same as in the [[Querying Configuration|Querying-Configuration]].
 
@@ -47,6 +61,7 @@ The options are:
 * removes_characters_after_splitting(regexp)
 * substitutes_characters_with(substituter)
 * normalizes_words(array of [regexp, replacement])
+* rejects_token_if(a_lambda)
 
 By default, there is only one of these defined:
 @splits_text_on(/\s/)@

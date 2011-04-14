@@ -1,4 +1,4 @@
-Currently, Picky supports index reloading (since 1.4.2), but not realtime indexes (not currently planned).
+Currently, Picky supports index reloading (since 1.4.2), but not realtime indexes (not currently planned). If you need that, there's lots of options out there.
 
 h2. Index Reloading
 
