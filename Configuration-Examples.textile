@@ -56,7 +56,8 @@ h3. For a specific Search
 ```ruby
 
     route %r{^/buks}  => Search.new(books_index) do
-      searching removes_characters: /[buks]/
+      searching removes_characters: /[buks]/i,
+                stopwords:          /\b(and|the|or|on|of|in|is|to|from|as|at|an)\b/i,
     end
 
 ```
