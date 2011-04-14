@@ -117,7 +117,7 @@ h3. normalizes_words(array of [regexp, replacement])
 Defines rules for words to replace after splitting.
 
 Example:
-  @normalizes_words: [[/\$(\w+)/i, '\1 dollars']]@
+  @normalizes_words: [ [/\$(\w+)/i, '\1 dollars'] ]@
 
 h3. removes_characters_after_splitting(regexp)
 
