@@ -107,6 +107,11 @@ h2. Routing & Search
           %r{\A/csv\Z}   => Search.new(csv_test_index, options),
           %r{\A/isbn\Z}  => Search.new(isbn_index),
           %r{\A/geo\Z}   => Search.new(mgeo_index),
-          %r{\A/all\Z}   => Search.new(books_index, csv_test_index, isbn_index, mgeo_index, options)
+          %r{\A/all\Z}   => Search.new(books_index, csv_test_index, isbn_index, mgeo_index, options),
+          %r{\A/special} => Search.new(books_index) do
+            searching removes_characters(/[a-c]/i)
+            boost [:title]  => +10,
+                  [:author] => -20,
+          end
 
 ```
