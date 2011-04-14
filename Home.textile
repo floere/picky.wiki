@@ -30,7 +30,7 @@ h3. Configuring the server
 [[Searches|Searches Configuration]] offer a search interface on one or more indexes.
 [[Routing|Routing Configuration]] maps URLs to queries.
 
-[[Configuration Examples]]
+[[Configuration Examples]] to get an idea how it's done.
 
 h3. Configuring the client
 
