@@ -59,35 +59,76 @@ h2. searching options
 Note: The options are almost the same as in the [[Indexing Configuration|Indexing-Configuration]].
 
 The options are:
+* substitutes_characters_with(substituter)
 * removes_characters(regexp)
 * stopwords(regexp)
 * splits_text_on(regexp)
 * removes_characters_after_splitting(regexp)
-* substitutes_characters_with(substituter)
 * normalizes_words(array of [regexp, replacement])
 * maximum_tokens(amount)
-* rejects_token_if(a_lambda)
 
-By default, there is only one of these defined:
+By default, one of these is defined:
 @splits_text_on(/\s/)@
 So, if none of the above options is defined, Picky splits on whitespaces (\s).
 
+h3. The process
+
+First, text is processed, then split into words, finally made into tokens.
+
+The order below represents the order the filters are applied.
+
+h3. substitutes_characters_with(substituter)
+
+This is the very first step. Here, characters can be replaced in the text using a character substituter.
+
+A character substituter is an object that has a @#substitute(text)@ method that returns a text.
+
+Currently, there is only @CharacterSubstituters::WestEuropean.new@.
+
+Example:
+  @substitutes_characters_with: CharacterSubstituters::WestEuropean.new@
+
 h3. removes_characters(regexp)
 
-h3. contracts_expressions(regexp, replacement)
+Defines what characters are removed from the search text.
+
+Example:
+  @removes_characters: /[0-9]/@ if you don't want any number to make it to the search engine.
+
+Note that it is case sensitive, so @/[a-z]/@ will only remove lowercase letters.
+
+Also note that Picky needs @:@, @"@, @~@, and @*@ to function properly, so please don't remove these.
+
+If you wish to define a whitelist, use @[^...]@, e.g. @/[^ïôåñëäöüa-zA-Z0-9\s\/\-\,\&\.\"\~\*\:]/i@.
 
 h3. stopwords(regexp)
+
+Defines what words are removed from the text, after removing specific characters.
+
+Example:
+@stopwords: /\b(and|the|of|it|in|for)\b/i@ would remove a number of stopwords, case-insensitively.
+
+Note that if the word occurs along, i.e. @"and"@, it is not removed from the query.
 
 h3. splits_text_on(regexp)
 
 Define how the text is split into tokens. Tokens are what Picky works with and tries to find in indexes.
 
-So, if you define @splits_text_on(/\s/)@, then Picky will split input text "my beautiful query" into tokens [:my, :beautiful, :query].
-
-h3. removes_characters_after_splitting(regexp)
-
-h3. substitutes_characters_with(substituter)
+So, if you define @splits_text_on(/\s/)@, then Picky will split input text @"my beautiful query"@ into tokens @[:my, :beautiful, :query]@.
 
 h3. normalizes_words(array of [regexp, replacement])
 
+Defines rules for words to replace after splitting.
+
+Example:
+  @normalizes_words: [[/\$(\w+)/i, '\1 dollars']]@
+
+h3. removes_characters_after_splitting(regexp)
+
+This is the same as @removes_characters@ (see above), but after splitting.
+
 h3. maximum_tokens(amount)
+
+Define the maximum number of tokens that make it through.
+
+If somebody is searching for @hi my name is peter and I would like to search for a car@, and @maximum_tokens: 4@ is set, only @hi my name is@ makes it through.
