@@ -30,10 +30,10 @@ See "the issues":http://github.com/floere/picky/issues for latest news on what w
 # -Release 2.0.- (2.0.0, surprise)
 # -More configuration examples in Wiki.- ("See it here":http://github.com/floere/picky/wiki/Configuration-Examples)
 # -Area/Volumetric search examples.- ("See them here":http://florianhanke.com/blog/2011/04/09/searching-with-picky-area-search.html)
-# New style API, in 2.2.0.
+# -New style API. (Sources etc.)- (2.2.0)
 # Geospatial search examples.
 # Redis Data Source.
-# MongoDB Data Source
+# MongoDB Data Source.
 # Socket etc. (server and client) in addition to HTTP.
 # Obtain real live octopus. Call it Picky and teach it searching tricks.
 # Become mayor of Krakow. Hold more Ruby conferences there. Eat all the available polish food.
