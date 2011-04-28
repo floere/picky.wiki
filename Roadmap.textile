@@ -31,10 +31,10 @@ See "the issues":http://github.com/floere/picky/issues for latest news on what w
 # -More configuration examples in Wiki.- ("See it here":http://github.com/floere/picky/wiki/Configuration-Examples)
 # -Area/Volumetric search examples.- ("See them here":http://florianhanke.com/blog/2011/04/09/searching-with-picky-area-search.html)
 # -New style API. (Sources etc.)- (2.2.0, "Read about it":http://florianhanke.com/blog/2011/04/14/picky-two-point-two-point-oh.html)
-# Geospatial search examples.
-# Redis Data Source.
-# MongoDB Data Source.
-# Socket etc. (server and client) in addition to HTTP.
+# -MongoDB Data Source.- (2.2.0, "Read about it":http://florianhanke.com/blog/2011/04/14/picky-two-point-two-point-oh.html)
+# -Geospatial search examples.- ("Read about it here":http://florianhanke.com/blog/2011/04/19/picky-geosearch-1.html and "here":http://florianhanke.com/blog/2011/04/26/picky-geosearch-2.html)
+# From this point on, see "the issue page":https://github.com/floere/picky/issues for more infos.
+# Soonish: Socket etc. (server and client) in addition to HTTP.
 # Obtain real live octopus. Call it Picky and teach it searching tricks.
 # Become mayor of Krakow. Hold more Ruby conferences there. Eat all the available polish food.
 # Implement coffee making capabilities.
