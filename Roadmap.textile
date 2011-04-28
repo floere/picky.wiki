@@ -32,6 +32,7 @@ See "the issues":http://github.com/floere/picky/issues for latest news on what w
 # -Area/Volumetric search examples.- ("See them here":http://florianhanke.com/blog/2011/04/09/searching-with-picky-area-search.html)
 # -New style API. (Sources etc.)- (2.2.0, "Read about it":http://florianhanke.com/blog/2011/04/14/picky-two-point-two-point-oh.html)
 # -MongoDB Data Source.- (2.2.0, "Read about it":http://florianhanke.com/blog/2011/04/14/picky-two-point-two-point-oh.html)
+# -Better speccing tools.- ("Read about them here":http://florianhanke.com/blog/2011/04/17/picky-integration-testing.html)
 # -Geospatial search examples.- ("Read about it here":http://florianhanke.com/blog/2011/04/19/picky-geosearch-1.html and "here":http://florianhanke.com/blog/2011/04/26/picky-geosearch-2.html)
 # More Search options to include/exclude categories, retrying searches, advanced moves and tricks.
 # Socket etc. (server and client) in addition to HTTP.
