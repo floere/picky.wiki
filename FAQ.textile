@@ -28,12 +28,12 @@ So what you can do is have a fixed range around what one is searching for. To do
 
 @ranged_category :price, 50@
 
-This would – if someone searches for @83@ – search from 33 to 133 (from -50 to +50 around the searched value).
+This would – if someone searches for @83@ – search from 33 to 133 (from @-50@ to @+50@ around the searched value).
 You can apply the same idea to a date search, where you would use seconds. So
 
 @ranged_category :birthdate, 3600@
 
-would search inside a range of 3600 seconds, or 2 hourse (-3600 to +3600 seconds around the searched value).
+would search inside a range of @3600@ seconds, or 2 hours (@-3600@ to @+3600@ seconds around the searched value).
 
 h2(#pacman). Is Picky one of the ghosts in Pacman?
 
