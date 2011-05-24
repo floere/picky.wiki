@@ -7,6 +7,7 @@ h2. Where to ask my questions?
 
 h2. Questions
 * [[How do I add a source?|FAQ#adding_source]]
+* [[Can I do range queries?|FAQ#range_queries]]
 * [[Is Picky one of the ghosts in Pacman?|FAQ#pacman]]
 * [[How can I make Picky weigh certain results higher?|FAQ#weigh_results]]
 * [[How can I make the indexing faster?|FAQ#faster_indexing]]
@@ -14,6 +15,25 @@ h2. Questions
 h2(#adding_source). How do I add a source?
 
 See [[contributing sources|Contributing-sources]].
+
+h2(#range_queries). Can I do range queries?
+
+Range queries are for example:
+* Return all results where the price is between 100$ and 200$.
+* Return all results where the date is between 7/3/1977 and 24/5/2011.
+
+Picky can do it, although only on fixed ranges. See "this blog post":http://florianhanke.com/blog/2011/04/09/searching-with-picky-area-search.html for more info.
+
+So what you can do is have a fixed range around what one is searching for. To do it, you use the @ranged_category@ method:
+
+@ranged_category :price, 50@
+
+This would – if someone searches for @83@ – search from 33 to 133 (from -50 to +50 around the searched value).
+You can apply the same idea to a date search, where you would use seconds. So
+
+@ranged_category :birthdate, 3600@
+
+would search inside a range of 3600 seconds, or 2 hourse (-3600 to +3600 seconds around the searched value).
 
 h2(#pacman). Is Picky one of the ghosts in Pacman?
 
