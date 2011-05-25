@@ -19,7 +19,7 @@ In alphabetical order:
 * "Samuel Tonini":http://github.com/zastav (stylin') - see his "shiny":https://github.com/zastav/shiny project. Ansi and HTML formatting. It's shiny!
 * "Severin Schoepke":http://github.com/severin (general feedback) - see his "tree run":http://github.com/severin/tree_run game. Made in under 3 hours.
 * "Simon Krollpfeifer":https://github.com/ClintKrollwood (Mongo source, good feedback, discovered API bugs).
-* "Stanisław Wasiutyński":http://github.com/stanley (CouchDB source, bugfix)
+* "Stanisław Wasiutyński":http://github.com/stanley (CouchDB source, active record dependency in client, bugfix)
 * "Stefan Lüchinger":http://github.com/slu (javascript)
 
 Andreas and Stefan worked with me on the original "TwixTel":http://twixtel.ch project.
