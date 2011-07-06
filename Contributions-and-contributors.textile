@@ -18,7 +18,7 @@ In alphabetical order:
 * "Niko Dittmann":http://github.com/niko (Wiki love, documentation, general feedback, beta testing) - see his "ruby-shout":http://github.com/niko/ruby-shout audio streaming ruby wrapper.
 * "Samuel Tonini":http://github.com/tonini (stylin') - see his "shiny":https://github.com/tonini/shiny project. Ansi and HTML formatting. It's shiny!
 * "Severin Schoepke":http://github.com/severin (general feedback) - see his "tree run":http://github.com/severin/tree_run game. Made in under 3 hours.
-* "Simon Krollpfeifer":https://github.com/ClintKrollwood (Mongo source, invaluable feedback, discovered API bugs).
+* "Simon Krollpfeifer":https://github.com/ClintKrollwood (User of the months of June and July 2011, Mongo source, invaluable feedback, discovered API bugs).
 * "Stanisław Wasiutyński":http://github.com/stanley (CouchDB source, active record dependency in client, bugfix)
 * "Stefan Lüchinger":http://github.com/slu (javascript)
 
