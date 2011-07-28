@@ -6,7 +6,7 @@ application.
 
 Add the mongomapper gem to your Gemfile
 
-# Gemfile
+## Gemfile
 
     gem 'mongo_mapper'
 
