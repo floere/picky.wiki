@@ -100,7 +100,7 @@ As mentioned above with a Delegator class
       def wish_cost
         wife.wishes.map(&:cost).join(" ") unless wife.wishes.blank?
       end
-   end
+    end
       
 
 Change you man class to look like this:
@@ -132,14 +132,14 @@ Last step is to change the applicaton.rb accordingly:
         source Man.all
 
         key_format :to_s
-        category :first_name, 		partial: Partial::Substring.new(from: 1)
-	category :last_name,	        partial: Partial::Substring.new(from: 1)
+        category :first_name,       partial: Partial::Substring.new(from: 1)
+        category :last_name,        partial: Partial::Substring.new(from: 1)
         category :favourite_beer,	partial: Partial::Substring.new(from: 3)
         category :job,          	partial: Partial::Substring.new(from: 3)
 
         category :wife,           	partial: Partial::Substring.new(from: 1)
-        category :wish_type,           	partial: Partial::Substring.new(from: 3)
-        category :wish_cost,           	partial: Partial::Substring.new(from: 3)
+        category :wish_type,        partial: Partial::Substring.new(from: 3)
+        category :wish_cost,        partial: Partial::Substring.new(from: 3)
       end
  
       complete_search = Search.new men
