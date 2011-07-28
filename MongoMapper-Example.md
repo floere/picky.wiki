@@ -27,17 +27,17 @@ Run
 
     development:
       adapter: mongodb
-      database: estate_development
+      database: fate_of_men_development
       host: localhost
 
     production:
       adapter: mongodb
-      database: estate_production
+      database: fate_of_men_production
       host: localhost
 
     test:
       adapter: mongodb
-      database: estate_test
+      database: fate_of_men_test
       host: localhost
 
 
