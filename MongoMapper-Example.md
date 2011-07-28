@@ -103,7 +103,10 @@ As mentioned above with a Delegator class
     end
       
 
-Change you man class to look like this:
+
+Change your man class to look like this:
+
+
 
 ### lib/models/man.rb
 
