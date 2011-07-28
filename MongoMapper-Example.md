@@ -12,17 +12,18 @@ Add the mongomapper gem to your Gemfile
 
 
 Run 
+
     bundle install
 
 
-# lib/initializers/mongo.rb
+### lib/initializers/mongo.rb
 
     settings = YAML.load(File.read(File.expand_path('../../config/mongo.yml', File.dirname(__FILE__))))["#{PICKY_ENVIRONMENT}"]
     MongoMapper.connection = Mongo::Connection.new(settings['host'], settings['port'])
     MongoMapper.database = settings['database']
 
 
-# config/mongo.yml
+### config/mongo.yml
 
     development:
       adapter: mongodb
@@ -40,13 +41,13 @@ Run
       host: localhost
 
 
-# How to use embedded documents with picky server
+## How to use embedded documents with picky server
 
 There might be several ways to approach this problem, a really cool way is to use
 a Delegator class. Let us assume, we have a model called man.
 This man has one wife.
 
-# lib/models/man.rb
+### lib/models/man.rb
 
     class Man
       include MongoMapper::Document
@@ -59,7 +60,7 @@ This man has one wife.
       has_one :wife
     end
 
-# lib/models/wife.rb
+### lib/models/wife.rb
 
     class Wife
       include MongoMapper::EmbeddedDocument
@@ -70,7 +71,7 @@ This man has one wife.
       has_many :wishes      
     end
 
-# lib/models/wish.rb
+### lib/models/wish.rb
 
     class Wish
       include MongoMapper::EmbeddedDocument
@@ -85,7 +86,7 @@ This man has one wife.
 Ok, so how do we help our poor man to keep track of the wishes of his wife with picky power?
 As mentioned above with a Delegator class
 
-# lib/wife_delegator.rb
+### lib/wife_delegator.rb
 
     module WifeDelegator
       def wife
@@ -104,7 +105,7 @@ As mentioned above with a Delegator class
 
 Change you man class to look like this:
 
-# lib/models/man.rb
+### lib/models/man.rb
 
     require "wife_delegator"
 
@@ -118,7 +119,7 @@ Change you man class to look like this:
 
 Last step is to change the applicaton.rb accordingly:
 
-# app/application.rb
+### app/application.rb
 
     require "lib/models/man"
     require "lib/models/wife"
