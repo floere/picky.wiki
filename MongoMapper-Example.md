@@ -120,7 +120,7 @@ Change your man class to look like this:
     end
 
 
-Last step is to change the applicaton.rb accordingly:
+Last step is to change the application.rb accordingly:
 
 ### app/application.rb
 
