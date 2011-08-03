@@ -45,7 +45,7 @@ Run
 
 There might be several ways to approach this problem, a really cool way is to use
 a Delegator class. Let us assume, we have a model called man.
-This man has one wife.
+This man has one wife. The wife has a few wishes.
 
 ### lib/models/man.rb
 
