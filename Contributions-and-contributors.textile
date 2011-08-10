@@ -1,6 +1,6 @@
 h1. Contributors
 
-A big fat thank you to all!
+A big fat **THANK YOU** to all!
 
 In alphabetical order:
 * "Andreas Schacke":http://github.com/andi (interface) - see his "simple-navigation":http://github.com/andi/simple-navigation navigation plugin for webapps.
