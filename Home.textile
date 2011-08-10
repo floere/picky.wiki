@@ -32,7 +32,7 @@ h3. Configuring the server
 
 [[Configuration Examples]] to get an idea how it's done.
 
-[[MongoMapper Example]] to see how to use MongoMapper.
+[[MongoMapper Example]] to see how to set up Picky to use with MongoMapper/MongoDB.
 
 h3. Configuring the client
 
