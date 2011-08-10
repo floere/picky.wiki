@@ -32,6 +32,8 @@ h3. Configuring the server
 
 [[Configuration Examples]] to get an idea how it's done.
 
+[[MongoMapper Example]] to see how to use MongoMapper.
+
 h3. Configuring the client
 
 Note: For now, see the instructions at "http://localhost:3000/configure":http://localhost:3000/configure in the scaffolding client.
