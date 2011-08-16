@@ -12,7 +12,7 @@ Sources tell an index where to get its data.
 
 h2(#example). Example
 
-The method *Index::Memory(identifier_symbol, options = {})* takes either a @source@ option, or lets you define it in a block. (@Index::Redis@ is also possible as an index)
+The method *Index::Memory(identifier_symbol, options = {})* lets you define it in a block. (@Index::Redis@ is also possible as an index)
 
 ```ruby
 
