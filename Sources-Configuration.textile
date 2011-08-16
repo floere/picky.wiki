@@ -23,12 +23,6 @@ The method *Index::Memory(identifier_symbol, options = {})* lets you define it i
       category :title, # ...
     end
 
-    # or
-
-    books_index = Index::Memory.new :books, source: Sources::CSV.new(:title, :author, :isbn, :year, :publisher, :subjects, :file => 'app/library.csv') do
-      category :title, # ...
-    end
-
   end
 ```
 
