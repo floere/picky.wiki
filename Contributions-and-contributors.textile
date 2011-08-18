@@ -46,4 +46,4 @@ In the top level project folder:
 
 In the specific project folders (like server, client, generators etc.):
 
-* @rake@: Runs the specs for the specific project.
+* @rake@: Runs the specs for the specific project. (for some, you need a "Redis":http://redis.io server running)
