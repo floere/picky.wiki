@@ -6,9 +6,9 @@ Picky is a really _easy to use_ and _fast_ Ruby search engine that helps your us
 
 h2. Where to go from here?
 
-[[The official introductory page|http://floere.github.com/picky/]]
+[[The official introductory page|http://florianhanke.com/picky/]]
+[[The one page documentation|http://florianhanke.com/picky/documentation.html]]
 [[FAQ]]
-[[Google group (discussions)|http://groups.google.com/group/picky-ruby]]
 IRC #picky
 [[Contributions and Contributors]]
 [[Roadmap]]
