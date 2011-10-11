@@ -8,7 +8,9 @@ Add the mongomapper gem to your Gemfile
 
 ## Gemfile
 
+```ruby
     gem 'mongo_mapper'
+```
 
 
 Run 
@@ -18,13 +20,15 @@ Run
 
 ### lib/initializers/mongo.rb
 
+```ruby
     settings = YAML.load(File.read(File.expand_path('../../config/mongo.yml', File.dirname(__FILE__))))["#{PICKY_ENVIRONMENT}"]
     MongoMapper.connection = Mongo::Connection.new(settings['host'], settings['port'])
     MongoMapper.database = settings['database']
-
+```
 
 ### config/mongo.yml
 
+```yaml
     development:
       adapter: mongodb
       database: fate_of_men_development
@@ -39,7 +43,7 @@ Run
       adapter: mongodb
       database: fate_of_men_test
       host: localhost
-
+```
 
 ## How to use embedded documents with picky server
 
@@ -49,6 +53,7 @@ This man has one wife. The wife has a few wishes.
 
 ### lib/models/man.rb
 
+```ruby
     class Man
       include MongoMapper::Document
       
@@ -59,9 +64,11 @@ This man has one wife. The wife has a few wishes.
 
       has_one :wife
     end
+```
 
 ### lib/models/wife.rb
 
+```ruby
     class Wife
       include MongoMapper::EmbeddedDocument
 
@@ -70,9 +77,11 @@ This man has one wife. The wife has a few wishes.
       belongs_to :man
       has_many :wishes      
     end
+```
 
 ### lib/models/wish.rb
 
+```ruby
     class Wish
       include MongoMapper::EmbeddedDocument
       
@@ -81,13 +90,14 @@ This man has one wife. The wife has a few wishes.
 
       belongs_to :wife
     end
-
+```
 
 Ok, so how do we help our poor man to keep track of the wishes of his wife with picky power?
 As mentioned above with a Delegator class
 
 ### lib/wife_delegator.rb
 
+```ruby
     module WifeDelegator
       def wife
         wife.name
@@ -101,15 +111,13 @@ As mentioned above with a Delegator class
         wife.wishes.map(&:cost).join(" ") unless wife.wishes.blank?
       end
     end
-      
-
+```
 
 Change your man class to look like this:
 
-
-
 ### lib/models/man.rb
 
+```ruby
     require "wife_delegator"
 
     class man
@@ -118,12 +126,13 @@ Change your man class to look like this:
 
         ...
     end
-
+```
 
 Last step is to change the application.rb accordingly:
 
 ### app/application.rb
 
+```ruby
     require "lib/models/man"
     require "lib/models/wife"
     require "lib/models/wish"
@@ -148,7 +157,6 @@ Last step is to change the application.rb accordingly:
       complete_search = Search.new men
       route %r{^/men$} => complete_search
     end
-
+```
 
 Well, that's all folks.
-
