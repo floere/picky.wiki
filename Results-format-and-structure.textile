@@ -33,11 +33,13 @@ Picky gives you a hash:
       ["books", // The index name.
         6.0, // The weight of the result. Allocations are ordered by their weights.
         [
-          "title", // Name of the category of the following search terms.
-          "Pinchn~", // The original search term (upper case and all).
-          "pynchon" // The search term as picky interpreted it.
+          [
+            "title", // Name of the category of the following search terms.
+            "Pinchn~", // The original search term (upper case and all).
+            "pynchon" // The search term as picky interpreted it.
+          ],
+          ... // More search terms in this allocation.
         ],
-        ... // More search terms in this allocation.
         [27], // An array of the found ids. Up to 20 per default, or more or less if you define otherwise.
       ],
       ... // More allocations, ordered by weight, descending.
