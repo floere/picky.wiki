@@ -1,4 +1,4 @@
-Currently, Picky supports index reloading (since 1.4.2), but not realtime indexes (not currently planned). If you need that, there's lots of options out there.
+Currently, Picky supports index reloading (since 1.4.2), and realtime indexes (since 3.1.10).
 
 h2. Index Reloading
 
@@ -6,9 +6,6 @@ Index Reloading is about having a running system which is able to reload the gen
 
 h2. Realtime Indexes
 
-Realtime indexes are about having any changes indexed instantly. There are very few real realtime indexing search engines. Picky will probably not support this in the near or medium future.
-However, often I find that realtime indexing is not needed and that indexing data every X minutes/hours/days is sufficient enough. Users don't mind a little wait, I've found.
+Realtime indexes are about having any changes indexed instantly. There are very few real realtime indexing search engines. Picky is supporting this.
 
-Also, I cannot currently support an ActiveRecord etc. solution that hooks into the models, as manpower is very limited atm.
-
-If you really, absolutely need realtime indexing then Picky is not the search engine for you, I'm afraid to say.
+But, I cannot currently support an ActiveRecord etc. solution that hooks into the models, as manpower is very limited atm. An idea would be to simply notify Picky of changes (via Redis Pubsub or similar etc.) and use the Index#replace method to update the index.
