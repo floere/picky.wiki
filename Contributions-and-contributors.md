@@ -12,7 +12,7 @@ In alphabetical order:
 * Fritz Hanke (general feedback) - my dad, see "his impressive panoramic images":http://www.gigapan.org/profiles/22456/.
 * Jason Botwick (1.4.2 release problem, id indexing problem).
 * Johanna Ziegel (maths). See her papers and PhD dissertation.
-* Glen Maddern:http://github.com/geelen (Bugreports) - see his startup "Goodfilms":http://goodfil.ms.
+* "Glen Maddern":http://github.com/geelen (Bugreports) - see his startup "Goodfilms":http://goodfil.ms.
 * "Kaspar Schiess":http://github.com/kschiess (discussions, feedback on setup, API discussions, Wiki) - see his project "Parslet":http://github.com/kschiess/parslet. A PEG parser/transformer that rocks way harder than any other.
 * "Lee Hambley":http://github.com/leehambley (suggestion that I write "a note on realtime indexing":http://github.com/floere/picky/wiki/A-note-on-index-reloading-and-realtime-indexes).
 * "Matt Sanford":http://github.com/mzsanford (system requirements clarification)
