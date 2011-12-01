@@ -12,11 +12,12 @@ In alphabetical order:
 * Fritz Hanke (general feedback) - my dad, see "his impressive panoramic images":http://www.gigapan.org/profiles/22456/.
 * Jason Botwick (1.4.2 release problem, id indexing problem).
 * Johanna Ziegel (maths). See her papers and PhD dissertation.
+* Glen Maddern:http://github.com/geelen (Bugreports) - see his startup "Goodfilms":http://goodfil.ms.
 * "Kaspar Schiess":http://github.com/kschiess (discussions, feedback on setup, API discussions, Wiki) - see his project "Parslet":http://github.com/kschiess/parslet. A PEG parser/transformer that rocks way harder than any other.
 * "Lee Hambley":http://github.com/leehambley (suggestion that I write "a note on realtime indexing":http://github.com/floere/picky/wiki/A-note-on-index-reloading-and-realtime-indexes).
 * "Matt Sanford":http://github.com/mzsanford (system requirements clarification)
 * "Niko Dittmann":http://github.com/niko (pushed me to write realtime indexes, great bug hunter, wiki love, documentation, general feedback, beta testing) - see his "ruby-shout":http://github.com/niko/ruby-shout audio streaming ruby wrapper.
-* "Roger Braun":http://github.com/rogerbraun (SQLite backend!, teaching Picky japanese) - see the fantastic japanese "WaDoku search engine":http://wadoku.eu/search/index?utf8=%E2%9C%93&search=wasabi.
+* "Roger Braun":http://github.com/rogerbraun (SQLite backend, making it realtime, teaching Picky japanese) - see the fantastic japanese "WaDoku search engine":http://wadoku.eu/search/index?utf8=%E2%9C%93&search=wasabi.
 * "Samuel Tonini":http://github.com/tonini (stylin') - see his "shiny":https://github.com/tonini/shiny project. Ansi and HTML formatting. It's shiny!
 * "Severin Schoepke":http://github.com/severin (general feedback, generators, documentation, webpage) - see his "tree run":http://github.com/severin/tree_run game. Made in under 3 hours.
 * "Simon Krollpfeifer":http://github.com/ClintKrollwood (user of the month for June and July 2011, Mongo source, invaluable feedback, discovered API bugs).
