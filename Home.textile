@@ -43,10 +43,11 @@ h3. The results
 
 h3. Extending and contributing to Picky
 
-[[Adding a Source|Contributing Sources]] of data.
-[[Adding a Character Substituter|Contributing CharacterSubstituters]] that replaces single characters.
-
 [[Feature Philosophy]]
+APIs (to come with the release of 4.0)
+
+-[[Adding a Source|Contributing Sources]] of data.-
+-[[Adding a Character Substituter|Contributing CharacterSubstituters]] that replaces single characters.-
 
 h3. Performance Tips
 
