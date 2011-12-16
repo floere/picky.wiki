@@ -10,6 +10,8 @@ Sources tell an index where to get its data.
 ** [[ActiveRecord|Sources-Configuration#examples-activerecord]]
 ** [[CSV|Sources-Configuration#examples-csv]]
 ** [[RSS|Sources-Configuration#examples-rss]]
+* [[Advanced Examples|Sources-Configuration#advanced-examples]]
+** [[Aggregating|Sources-Configuration#advanced-examples-aggregating]]
 
 h2(#example). Quick Example
 
@@ -145,4 +147,27 @@ h3(#examples-rss). RSS
     # More categories here...
   end
 
+```
+
+h2(#advanced-examples). Advanced Examples
+
+h3(#advanced-examples-aggregating). Aggregating
+
+Getting data from relations:
+
+```ruby
+  class Book < ActiveRecord::Base
+ 
+    has_many :categories
+
+    def category_names_from_categories
+      categories.map(&:name).join(" ")
+    end
+
+  end
+
+  Index.new :aggregated do
+    source     { Book.all }
+    category   :category, :from => :category_names_from_categories
+  end
 ```
