@@ -23,8 +23,8 @@ h3. For a specific index
 
 ```ruby
 
-    Index::Memory.new(:special_indexing) do
-      source   Sources::CSV.new(:title, file: 'data/books.csv')
+    Picky::Index.new(:special_indexing) do
+      source   { Book.order('title ASC') }
       indexing removes_characters: /[^äöüd-zD-Z0-9\s\/\-\"\&\.]/i, # a-c, A-C are removed
                splits_text_on:     /[\s\/\-\"\&\/]/
       category :title,
@@ -40,78 +40,44 @@ h2. Searching
 h3. Default
 
 ```ruby
-
-    querying removes_characters:                 /[^ïôåñëäöüa-zA-Z0-9\s\/\-\,\&\.\"\~\*\:]/i,
-             stopwords:                          /\b(and|the|or|on|of|in|is|to|from|as|at|an)\b/i,
-             splits_text_on:                     /[\s\/\-\,\&\/]/,
-             removes_characters_after_splitting: //,
-             case_sensitive:                     true,
-             maximum_tokens:                     5,
-             substitutes_characters_with:        CharacterSubstituters::WestEuropean.new
-
+querying removes_characters:                 /[^ïôåñëäöüa-zA-Z0-9\s\/\-\,\&\.\"\~\*\:]/i,
+         stopwords:                          /\b(and|the|or|on|of|in|is|to|from|as|at|an)\b/i,
+         splits_text_on:                     /[\s\/\-\,\&\/]/,
+         removes_characters_after_splitting: //,
+         case_sensitive:                     true,
+         maximum_tokens:                     5,
+         substitutes_characters_with:        CharacterSubstituters::WestEuropean.new
 ```
 
 h3. For a specific Search
 
 ```ruby
-
-    route %r{^/buks}  => Search.new(books_index) do
-      searching removes_characters: /[buks]/i,
-                stopwords:          /\b(and|the|or|on|of|in|is|to|from|as|at|an)\b/i
-    end
-
+Picky::Search.new books_index do
+  searching removes_characters: /[buks]/i,
+            stopwords:          /\b(and|the|or|on|of|in|is|to|from|as|at|an)\b/i
+end
 ```
 
 h2. Index
 
 ```ruby
-
-    Index::Memory.new(:books, result_identifier: 'Books') do
-      source   Sources::CSV.new(:title, :author, :isbn, :year, :publisher, :subjects, file: 'data/books.csv')
-      category :title,
-               qualifiers: [:t, :title, :titre],
-               partial:    Partial::Substring.new(from: 1),
-               similarity: Similarity::DoubleMetaphone.new(2)
-      category :author,
-               qualifiers: [:a, :author, :auteur],
-               partial:    Partial::Substring.new(from: -2)
-      category :year,
-               qualifiers: [:y, :year, :annee],
-               partial:    Partial::None.new
-      category :publisher, qualifiers: [:p, :publisher]
-      category :subjects, qualifiers: [:s, :subject]
-    end
-
+Picky::Index.new(:books, result_identifier: 'Books') do
+  source   { Book.order('isbn ASC') }
+  category :title,
+           qualifiers: [:t, :title, :titre],
+           partial:    Partial::Substring.new(from: 1),
+           similarity: Similarity::DoubleMetaphone.new(2)
+  category :author,
+           qualifiers: [:a, :author, :auteur],
+           partial:    Partial::Substring.new(from: -2)
+  category :year,
+           qualifiers: [:y, :year, :annee],
+           partial:    Partial::None.new
+  category :publisher, qualifiers: [:p, :publisher]
+  category :subjects, qualifiers: [:s, :subject]
+end
 ```
 
-h2. Routing & Search
+h2. Routing
 
-```ruby
-
-    options = {
-      :weights => {
-        [:title, :author] => +3,
-        [:title, :isbn]   => +1,
-        [:isbn, :author]  => -5
-      }
-    }
-
-    # Access for the picky-live gem.
-    #
-    route %r{\A/admin\Z} => LiveParameters.new
-
-    # Access for anybody wanting to run searches (e.g. the picky-client gem).
-    #
-    route %r{\A/books\Z} => Search.new(books_index, isbn_index, options),
-          %r{\A/redis\Z} => Search.new(redis_index, options),
-          %r{\A/csv\Z}   => Search.new(csv_test_index, options),
-          %r{\A/isbn\Z}  => Search.new(isbn_index),
-          %r{\A/geo\Z}   => Search.new(mgeo_index),
-          %r{\A/all\Z}   => Search.new(books_index, csv_test_index, isbn_index, mgeo_index, options),
-          %r{\A/special} => Search.new(books_index) do
-            searching removes_characters(/[a-c]/i)
-            boost [:title]  => +10,
-                  [:author] => -20,
-          end
-
-```
+See "Sinatra":http://sinatrarb.com.
