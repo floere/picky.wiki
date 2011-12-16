@@ -25,7 +25,7 @@ class PickySearch < Application
               [/deoxyribonucleic/i, 'DN'],
               [/\b(\w*)str(eet)?/, '\1st']
             ],
-            maximum_tokens: 4
+            max_words: 4
 
   # ...
 
@@ -39,7 +39,7 @@ class PickySearch < Application
                 [/deoxyribonucleic/i, 'DN'],
                 [/\b(\w*)str(eet)?/, '\1st']
               ],
-              maximum_tokens: 4
+              max_words: 4
   end
 
 end
@@ -65,7 +65,7 @@ The options are:
 * splits_text_on(regexp)
 * removes_characters_after_splitting(regexp)
 * normalizes_words(array of [regexp, replacement])
-* maximum_tokens(amount)
+* max_words(amount)
 
 By default, one of these is defined:
 @splits_text_on(/\s/)@
@@ -127,8 +127,8 @@ h3. removes_characters_after_splitting(regexp)
 
 This is the same as @removes_characters@ (see above), but after splitting.
 
-h3. maximum_tokens(amount)
+h3. max_words(amount)
 
-Define the maximum number of tokens that make it through.
+Define the maximum number of words that make it through.
 
-If somebody is searching for @hi my name is peter and I would like to search for a car@, and @maximum_tokens: 4@ is set, only @hi my name is@ makes it through.
+If somebody is searching for @hi my name is peter and I would like to search for a car@, and @max_words: 4@ is set, only @hi my name is@ makes it through.
