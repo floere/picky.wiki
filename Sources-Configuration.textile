@@ -2,131 +2,48 @@ h1. Sources
 
 Sources tell an index where to get its data.
 
-[[Example|Sources-Configuration#example]]
-[[Possible Sources|Sources-Configuration#sources]]
-&nbsp;&nbsp;[[Each|Sources-Configuration#sources_each]]
-&nbsp;&nbsp;[[Database|Sources-Configuration#sources_database]]
-&nbsp;&nbsp;[[CSV|Sources-Configuration#sources_csv]]
-&nbsp;&nbsp;[[Delicious|Sources-Configuration#sources_delicious]]
-[[Experimental|Sources-Configuration#experimental]]
+[[Quick Example|Sources-Configuration#example]]
+[[Each Method|Sources-Configuration#each]]
+[[Source Method|Sources-Configuration#source]]
+[[Examples|Sources-Configuration#examples]]
 
-h2(#example). Example
+h2(#example). Quick Example
 
-The method *Index::Memory(identifier_symbol, options = {})* lets you define it in a block. (@Index::Redis@ is also possible as an index)
+h2(#each). Each Method
 
-```ruby
+Picky gets its data from traversing the data through the @#each@ method of whatever you give it as source.
 
-  class PickySearch < Application
-
-    books_index = Index::Memory.new :books do
-      source   Sources::CSV.new(:title, :author, :isbn, :year, :publisher, :subjects, :file => 'app/library.csv')
-      category :title, # ...
-    end
-
-  end
-```
-
-The source defines where this index is getting its data from.
-
-h2(#sources). Possible sources
-
-h3(#sources_each). Any object supporting #each
-
-Picky supports any source as long as it supports @#each@. The objects returned by each must have each an @#id@ method, and also methods called like the categories (or their @:from@ option).
-
-So if there are categories :isbn and :tiiiiiiitle (with @:from => :title@), then the objects returned by the @#each@ method need a @#id@, a @#isbn@, and a @#title@ method.
+For example, this could be an ActiveRecord object.
 
 ```ruby
-
-  array_of_objects_with_id_and_isbn_and_title = [...]
-  index = Index::Memory.new :name do
-    source   array_of_objects_with_methods_id_isbn_title
-    category :isbn
-    category :tiiiiiitle, :from => :title
-  end
-
+Picky::Index.new(:books) do
+  source {}
+end
 ```
 
-Note that the @:from@ option enables you to have multiple categories with the same data in it (but perhaps one uses the @:similarity@ option, the other the @:partial@ option etc.)
+h2(#each). Source Method
 
-A cooler example is this:
+As you've seen, you tell the @Picky::Index@ where to get the data by calling source inside the index definition. There's two ways:
 
-Suppose you have a @Book@ object, @class Book < ActiveRecord::Base; end@, then you could pass it in like this:
+* with a block (delayed execution when the index is indexing)
+* without a block (execution as soon as the index definition is evaluated)
+
+What's the difference?
 
 ```ruby
-
-  class Book < ActiveRecord::Base; end
-  index = Index::Memory.new :name do
-    source   Book.order('isbn ASC')
-    category :isbn
-    category :tiiiiiitle, :from => :title
-  end
-
+Picky::Index.new(:books) do
+  source { Book.order('title DESC') }
+end
 ```
 
-Picky will then traverse the books using @#each@ and call the @#id@, @#isbn@, and @#title@ methods on the returned objects.
-
-The only problem is that @ranged_category@ is not yet possible with @#each@ sources.
-
-h3(#sources_database). Database
+This will be executed each time the books are indexed.
 
 ```ruby
-
-  Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml')
-  Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', active_records_configuration_options_hash)
-
+Picky::Index.new(:books) do
+  source Book.order('title DESC').all
+end
 ```
 
-You can use join statements etc. (The :file option points to a yml with an active record config hash)
-Then, reference your columns by their names in the catgories:
+This will be executed each time the index definition is read. So once for all indexing.
 
-```ruby
-
-  index = Index::Memory.new :name do
-    source   Sources::DB.new('SELECT id, title, author, isbn13 as isbn FROM books', :file => 'app/db.yml')
-    category :isbn
-    category :title
-  end
-
-```
-
-h3(#sources_csv). CSV
-
-```ruby
-
-  Sources::CSV.new(:title, :author, :isbn, :year, :publisher, :subjects, :file => 'app/library.csv')
-
-```
-
-The first column in the CSV needs to be the id. The others are assumed to be in the order you provide.
-
-h4. Options
-
-* file: Relative file path of the data csv file.
-
-Ruby 1.9 options like col_sep, row_sep etc. are all available (see "http://ruby-doc.org/ruby-1.9/classes/CSV.html":http://ruby-doc.org/ruby-1.9/classes/CSV.html#M001346 for details).
-
-h3(#sources_delicious). Delicious
-
-```ruby
-
-  Sources::Delicious.new('username', 'password')
-
-```
-
-Delicious then provides a selection of categories: title, tags, url.
-
-h2(#experimental). Experimental
-
-If needed you can provide each category with its own source.
-
-```ruby
-
-  index = Index::Memory.new :name do
-    category :isbn,  source: Sources::CSV.new(:isbn, :file => 'app/isbn.csv')
-    category :title, source: Sources::Delicious.new('username', 'password')
-  end
-
-```
-
-But normally you won't need this. Don't hesitate to ask for help if you don't see any other possibility than using this.
+h2(#examples). Examples
