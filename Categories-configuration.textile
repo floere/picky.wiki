@@ -36,18 +36,17 @@ h3. Options of category
 
 * partial: @Partial::None.new@ or @Partial::Substring.new(from: starting_char, to: ending_char)@. Default is @Partial::Substring.new(from: -3, to: -1)@.
 * similarity: @Similarity::None.new@,  @Similarity::DoubleMetaphone.new(similar_words_searched)@, @Similarity::Metaphone.new(similar_words_searched)@, or @Similarity::Soundex.new(similar_words_searched)@. Default is @Similarity::None.new@.
+* weight: @Weights::Logarithmic.new@, @Weights::Constant.new@ or @Weights::Dynamic.new@. Default is @Weights::Logarithmic.new@.
+* key_format: How to format the ids/keys. If it is integers, like from a database, use @:to_i@, or nothing, as @:to_i@ is the default. If it's strings, from Redis or similar, use @:to_s@, or @:to_sym@ if you prefer Symbols. Note that Symbols are not garbage collected, and will use up more permanent memory. However, this can improve speed.
+* backend: The backend to use. Default is @Backends::Memory.new@. Other options are: @Backends::Redis.new@, @Backends::SQLite.new@, @Backends::File.new@.
+* tokenizer: Give the category a specific tokenizer. Takes the same options as @Picky::Index#indexing@.
 * qualifiers: An array of qualifiers with which you can define which category you'd like to search, for example "title:hobbit" will search for hobbit in just title categories. Example: @qualifiers: [:t, :titre, :title]@ (use it for example with multiple languages). Default is the name of the category.
 * qualifier: Convenience options if you just need a single qualifier, see above. Example: @qualifiers => :title@. Default is the name of the category.
-* source: Use a different source than the index uses. If you think you need that, there might be a better solution to your problem. Please post to the mailing list first with your application.rb :)
 * from: Take the data from the data category with this name. Example: You have a source @Sources::CSV.new(:title, file:'some_file.csv')@ but you want the category to be called differently. The you use from: @category(:similar_title, :from => :title)@.
+* source: Use a different source than the index uses. If you think you need that, there might be a better solution to your problem. Please post to the mailing list first with your application.rb :)
 
 h3. Advanced options
 
 TODO
 
-* weights
 * tokenizer
-* exact_index_bundle
-* partial_index_bundle
-* exact_indexing_bundle
-* partial_indexing_bundle
