@@ -111,7 +111,7 @@ class CSVBooks
 end
 
 Picky::Index.new(:books) do
-  source { CSVBooks.new(File.extend_path('../filename.csv', __FILE__), col_sep: "\t") }
+  source { CSVBooks.new(File.expand_path('../books.csv', __FILE__), col_sep: "\t") }
   category :title
   category :author
 end
