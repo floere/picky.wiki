@@ -24,7 +24,6 @@ h3. Configuring the server
 [[Searching|Searching Configuration]] defines how to handle a query text.
 &nbsp;&nbsp;[[Character Substitution|Charactersubstituters-configuration]] replaces e.g. "ñ" with "n".
 [[Searches|Searches Configuration]] offer a search interface on one or more indexes.
-[[Routing|Routing Configuration]] maps URLs to queries.
 
 [[Configuration Examples]] to get an idea how it's done.
 
