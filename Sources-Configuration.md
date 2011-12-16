@@ -73,10 +73,7 @@ h3(#examples-array). Simple Array
 ```ruby
 Picky::Index.new(:books) do
   source do
-    [
-      Book.new(1, 'title 1'),
-      Book.new(2, 'title 2')
-    ]
+    [Book.new(1, 'title 1'), Book.new(2, 'title 2')]
   end
   category :title
 end
