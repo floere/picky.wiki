@@ -2,14 +2,14 @@ h1. Sources
 
 Sources tell an index where to get its data.
 
-[[Quick Example|Sources-Configuration#example]]
-[[Each Method|Sources-Configuration#each]]
-[[Source Method|Sources-Configuration#source]]
-[[Examples|Sources-Configuration#examples]]
-  [[Simple Array|Sources-Configuration#examples-array]]
-  [[ActiveRecord|Sources-Configuration#examples-activerecord]]
-  [[CSV|Sources-Configuration#examples-csv]]
-  [[RSS|Sources-Configuration#examples-rss]]
+* [[Quick Example|Sources-Configuration#example]]
+* [[Each Method|Sources-Configuration#each]]
+* [[Source Method|Sources-Configuration#source]]
+* [[Examples|Sources-Configuration#examples]]
+** [[Simple Array|Sources-Configuration#examples-array]]
+** [[ActiveRecord|Sources-Configuration#examples-activerecord]]
+** [[CSV|Sources-Configuration#examples-csv]]
+** [[RSS|Sources-Configuration#examples-rss]]
 
 h2(#example). Quick Example
 
