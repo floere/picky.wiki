@@ -9,7 +9,7 @@ h2. Where to go from here?
 [[The official introductory page|http://florianhanke.com/picky/]]
 [[The one page documentation|http://florianhanke.com/picky/documentation.html]]
 [[FAQ]]
-IRC #picky
+"IRC":http://webchat.freenode.net/ #picky
 [[Contributions and Contributors]]
 [[Roadmap]]
 [[Wishlist]]
