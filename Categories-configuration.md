@@ -6,7 +6,7 @@ An index needs:
 
 For a valid index, you will need to define the index and one or more categories. An index without categories cannot be searched. The categories link the data – the *what* – in the source to *how* the data is searched.
 
-To define a category on an index (and its data), use the @define_category@ method.
+To define a category on an index (and its data), use the @category@ method.
 
 h3. Example
 
@@ -30,16 +30,16 @@ For the author category, we also want Picky to find partial matches, and also ph
 
 The isbn category uses neither a similarity, nor a partial search – does not make sense on an ISBN –, but a special tokenizer which will define how ISBNs are indexed. If you're starting out with Picky you won't need that yet.
 
-h3. Options of define_category
+h3. Options of category
 
-@define_category@ defines both how data is indexed and how data is searched. The first argument is the identifier of the category. This identifier is used in the front end, but also to categorize query text. For example, "title:hobbit" will narrow the hobbit query on categories with the identifier @:title@.
+@category@ defines both how data is indexed and how data is searched. The first argument is the identifier of the category. This identifier is used in the front end, but also to categorize query text. For example, "title:hobbit" will narrow the hobbit query on categories with the identifier @:title@.
 
 * partial: @Partial::None.new@ or @Partial::Substring.new(from: starting_char, to: ending_char)@. Default is @Partial::Substring.new(from: -3, to: -1)@.
 * similarity: @Similarity::None.new@,  @Similarity::DoubleMetaphone.new(similar_words_searched)@, @Similarity::Metaphone.new(similar_words_searched)@, or @Similarity::Soundex.new(similar_words_searched)@. Default is @Similarity::None.new@.
 * qualifiers: An array of qualifiers with which you can define which category you'd like to search, for example "title:hobbit" will search for hobbit in just title categories. Example: @qualifiers: [:t, :titre, :title]@ (use it for example with multiple languages). Default is the name of the category.
 * qualifier: Convenience options if you just need a single qualifier, see above. Example: @qualifiers => :title@. Default is the name of the category.
 * source: Use a different source than the index uses. If you think you need that, there might be a better solution to your problem. Please post to the mailing list first with your application.rb :)
-* from: Take the data from the data category with this name. Example: You have a source @Sources::CSV.new(:title, file:'some_file.csv')@ but you want the category to be called differently. The you use from: @define_category(:similar_title, :from => :title)@.
+* from: Take the data from the data category with this name. Example: You have a source @Sources::CSV.new(:title, file:'some_file.csv')@ but you want the category to be called differently. The you use from: @category(:similar_title, :from => :title)@.
 
 h3. Advanced options
 
