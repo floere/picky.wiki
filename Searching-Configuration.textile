@@ -29,7 +29,7 @@ class PickySearch < Application
 
   # ...
 
-  route %r{/books} => Search.new(some_index) do
+  search = Search.new some_index do
     searching removes_characters: /[^a-zA-Z0-9\s\/\-\,\\&\\"\~\*\:]/,
               stopwords: /\b(and|the|of|it|in|for)\b/,
               splits_text_on: /[\s\/\-\,\\&]+/,
