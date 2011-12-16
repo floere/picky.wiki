@@ -6,8 +6,14 @@ Sources tell an index where to get its data.
 [[Each Method|Sources-Configuration#each]]
 [[Source Method|Sources-Configuration#source]]
 [[Examples|Sources-Configuration#examples]]
+  [[Simple Array|Sources-Configuration#examples-array]]
+  [[ActiveRecord|Sources-Configuration#examples-activerecord]]
+  [[CSV|Sources-Configuration#examples-csv]]
+  [[RSS|Sources-Configuration#examples-rss]]
 
 h2(#example). Quick Example
+
+Picky sources simply need an @#each@ method that returns objects.
 
 ```ruby
 Picky::Index.new(:books) do
@@ -85,6 +91,8 @@ Picky::Index.new(:books) do
   category :isbn
 end
 ```
+
+Other ORMs will work in a similar way.
 
 h3(#examples-csv). CSV
 
