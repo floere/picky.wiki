@@ -69,5 +69,3 @@ Giving @[:author] => 6@ means that if results are found where Picky thinks that 
 The order is important!
 
 So for example you can give more weight to @[:street, :streetnumber]@, but subtract points for @[:streetnumber, :street]@, an unlikely order of search terms.
-
-As a rule of thumb: 6 is very high, 0 is the default added weight, -6 is a very harsh penalty.
