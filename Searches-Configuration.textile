@@ -1,77 +1,65 @@
-h1. Searches
+h1. Search
 
-Searches search Picky indexes: @Search.new(*indexes_to_search, options = {})@
+Indexes alone cannot be searched. You need a @Search@ object and give it all indexes you want to search: @Search.new(*indexes_to_search)@
 
-Searches are defined in @app/application.rb@ like all other search specific options.
-
-h2. FAQ
-
-h3. How to prefer certain results?
-
-See below, under "weights option".
-
-h2. Simplest Example
+h2. Example
 
 Searches operate on [[Indexes|Index Configuration]].
 
 ```ruby
-  class PickySearch < Application
+books_index = Picky::Index.new :books do
+  # ...
+end
 
-    # ...
+books = Search.new books_index
 
-    books_index = index # ... Index definition omitted.
-
-    # then ...
-
-    route %r{^/books$} => Search.new(books_index)
-
-    # ...
-
-  end
+books.search 'test'
 ```
 
-h2. Example with multiple indexes per Search
+h2. Multiple Indexes
 
 You can search over an arbitrary number of indexes. Say, you have multiple indexes, one for books, one for dvds, one for music. You can combine them to search through them all with a single query!
 
 ```ruby
-class PickySearch < Application
+books_index = index # ...
+dvd_index   = index # ...
+music_index = index # ...
 
-  # ...
+books = Search.new books_index, dvd_index, music_index
 
-  books_index = index # ...
-  dvd_index   = index # ...
-  music_index = index # ...
-
-  # ...
-
-  books = Search.new books_index, dvd_index, music_index
-
-end
+books.search 'test'
 ```
 
 This will return results found in all three indexes.
 
-h1. Search Options
+h2. Options
 
-Apart from a list of indexes, searches take options.
+Apart from a list of indexes, searches take options in their options block.
 
 The options are currently:
-* weights:   Define a number of combinations that should receive positive or negative weights (see example below).
-* tokenizer: The [[Tokenizer|Searching Configuration]] to use. Default is Tokenizer::Query.
+* *boost(hash_or_object)*: Define a number of combinations that should receive positive or negative weights (see example below).
+* *searching(options_or_tokenizer)*: The [[Tokenizer Options|Searching Configuration]] to use. Either pass in a hash or an object that responds to @tokenize(text)@ and returns @[ [token1, token2], [original1, original2] ]@.
+* *max_allocations(amount)*: The maximum number of allocations to calculate.
+* *terminate_early(extra_allocations = 0)*: Only calculate enough allocations for the ids. Good for when you just need the result ids and want to speed up the search a little.
+* *ignore_unassigned_tokens*: If a token cannot be assigned to a category, simply ignore it. As opposed to returning 0 results because the one token cannot be found in any category.
+
+Call them as methods in the block:
+
+```ruby
+books = Search.new books_index do
+  searching splits_text_on: /\s\-\&/,
+            max_words: 4
+  terminate_early
+end
+```
 
 h2. weights option
 
 ```ruby
-
-  options = {
-    :weights => [:author]          => 6,
-                [:title, :author]  => 5,
-                [:author, :year]   => 2
-  }
-
-  books = Search.new books_index, options
-
+books = Search.new books_index do
+  boost [:author]          => 6,
+        [:title, :author]  => 5,
+        [:author, :year]   => 2
 end
 ```
 Giving @[:author] => 6@ means that if results are found where Picky thinks that one or all search terms are in the title, it is weighed by 6 (a lot) higher.
@@ -83,7 +71,3 @@ The order is important!
 So for example you can give more weight to @[:street, :streetnumber]@, but subtract points for @[:streetnumber, :street]@, an unlikely order of search terms.
 
 As a rule of thumb: 6 is very high, 0 is the default added weight, -6 is a very harsh penalty.
-
-h2. tokenizer option
-
-TODO
