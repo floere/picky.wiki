@@ -25,6 +25,30 @@ h3. Configuring the server
 &nbsp;&nbsp;[[Character Substitution|Charactersubstituters-configuration]] replaces e.g. "ñ" with "n".
 [[Searches|Searches Configuration]] offer a search interface on one or more indexes.
 
+Click parts of the example to get more info:
+
+bc. # Indexes hold the indexed data.
+#
+data = [[Picky::Index.new|Index Configuration]] :example do
+  # Defines how data is indexed.
+  #
+  [[indexing|Indexing Configuration]] [[substitutes_characters_with|Charactersubstituters-configuration]]: CharacterSubstituters::WestEuropean.new
+           [[and more options|Indexing Configuration]]
+  [[source { Book.order('title ASC') }|Sources Configuration]] # tell Picky where to get the data.
+  # [[Categories|Categories Configuration]] categorize parts of the data.
+  #
+  [[category|Categories Configuration]] :title, partial: Partial::Substring.new(from: 1)
+  [[category|Categories Configuration]] :author, similarity: Similarity::DoubleMetaphone.new(2)
+end
+#
+# [[Searches|Searches Configuration]] offer a search interface on one or more indexes.
+#
+search = [[Search.new|Searches Configuration]] data do
+  # Defines how to handle a query text.
+  #
+  [[searching|Searching Configuration]] splits_text_on: /\s\&/
+end
+
 [[Configuration Examples]] to get an idea how it's done.
 
 [[MongoMapper Example]] to see how to set up Picky to use with MongoMapper/MongoDB.
