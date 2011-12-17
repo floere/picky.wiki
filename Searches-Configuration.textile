@@ -47,7 +47,7 @@ Call them as methods in the block:
 
 ```ruby
 books = Search.new books_index do
-  searching splits_text_on: /\s\-\&/,
+  searching splits_text_on: /\s\_/,
             max_words: 4
   terminate_early
 end
