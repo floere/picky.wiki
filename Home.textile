@@ -64,18 +64,9 @@ h3. The results
 
 [[Format and Structure|Results Format and Structure]] of the Picky JSON.
 
-h3. Extending and contributing to Picky
-
-[[Feature Philosophy]]
-APIs (to come with the release of 4.0)
-
--[[Adding a Source|Contributing Sources]] of data.-
--[[Adding a Character Substituter|Contributing CharacterSubstituters]] that replaces single characters.-
-
 h3. Performance Tips
 
 [[Best Practices Setup]]
-[[Indexing Performance]]
 
 h3. Caveats
 
