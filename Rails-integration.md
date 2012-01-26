@@ -2,9 +2,9 @@
 
 If you only want a simple full-text search in your Rails app, you can use this technique. It is easy to extend to other use cases as well.
 
-1. Add "picky" to you Gemfile
+*  Add "picky" to you Gemfile
 
-2. In the model you want to be indexed and searchable, add a search method and an after_save indexer.
+*  In the model you want to be indexed and searchable, add a search method and an after_save indexer.
 
 ```ruby
 class Book < ActiveRecord::Base
@@ -14,8 +14,9 @@ class Book < ActiveRecord::Base
     BookIndex.replace self
   end
 
-  # This returns an ActiveRecord relation, you can still use
-  # Kaminari or similar things.
+  # This returns an ActiveRecord relation, so you can still use
+  # Kaminari for pagination or other scopes without hitting the
+  # database.
   def self.search keys
     # TODO: Picky can not return all ids, so be sure to use a large 
     # value for the maximum amount that is returned.
@@ -26,7 +27,7 @@ class Book < ActiveRecord::Base
 end
 ```
 
-3. Add a config/initializers/picky.rb
+* Add a config/initializers/picky.rb
 
 ```ruby
 if Book.table_exists? then 
@@ -54,4 +55,4 @@ if Book.table_exists? then
 end
 ```
 
-4. That's it.
+* That's it.
