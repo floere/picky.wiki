@@ -2,7 +2,7 @@
 
 If you only want a simple full-text search in your Rails app, you can use this technique. It is easy to extend to other use cases as well.
 
-1.  Add "picky" to you Gemfile
+1.  Add "picky" to your Gemfile
 
 2.  In the model you want to be indexed and searchable, add a search method and an after_save indexer.
 ```ruby
