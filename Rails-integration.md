@@ -2,10 +2,9 @@
 
 If you only want a simple full-text search in your Rails app, you can use this technique. It is easy to extend to other use cases as well.
 
-*  Add "picky" to you Gemfile
+1.  Add "picky" to you Gemfile
 
-*  In the model you want to be indexed and searchable, add a search method and an after_save indexer.
-
+2.  In the model you want to be indexed and searchable, add a search method and an after_save indexer.
 ```ruby
 class Book < ActiveRecord::Base
   after_save :reindex
@@ -27,8 +26,7 @@ class Book < ActiveRecord::Base
 end
 ```
 
-* Add a config/initializers/picky.rb
-
+3. Add a config/initializers/picky.rb
 ```ruby
 if Book.table_exists? then 
   BookIndex = Picky::Index.new :books do
@@ -55,4 +53,4 @@ if Book.table_exists? then
 end
 ```
 
-* That's it.
+4. That's it.
