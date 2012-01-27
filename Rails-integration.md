@@ -1,5 +1,7 @@
 # Rails integration
 
+(This page was contributed by [Roger Braun](http://github.com/rogerbraun))
+
 If you only want a simple search for all the fields of your Model in your Rails app, you can use this technique. It is easy to extend to other use cases as well.
 
 1.  Add "picky" to your Gemfile
