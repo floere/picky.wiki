@@ -32,7 +32,7 @@ As an example, see "issue 76":http://github.com/floere/picky/issues/76#issuecomm
 
 What can you do?
 
-"@BadMinus":http://github.com/BadMinus solved this specific case the following way: "http://github.com/floere/picky/issues/76#issuecomment-5280965":http://github.com/floere/picky/issues/76#issuecomment-5280965, reprinted in full:
+"Mitya":http://github.com/BadMinus solved this specific case the following way: "http://github.com/floere/picky/issues/76#issuecomment-5280965":http://github.com/floere/picky/issues/76#issuecomment-5280965, reprinted in full:
 
 ```ruby
 require 'unicode' # gem
@@ -46,7 +46,7 @@ class String
 end
 ```
 
-"@Manfreds":http://github.com/Manfreds helpfully offers a few other solutions: "http://github.com/floere/picky/issues/76#issuecomment-5280616":http://github.com/floere/picky/issues/76#issuecomment-5280616. For example, if you used his Unichars lib:
+"Manfred Stienstra":http://github.com/Manfred helpfully offers a few other solutions: "http://github.com/floere/picky/issues/76#issuecomment-5280616":http://github.com/floere/picky/issues/76#issuecomment-5280616. For example, if you used his Unichars lib:
 
 ```ruby
 require 'unichars' # gem
