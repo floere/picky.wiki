@@ -32,7 +32,7 @@ Ruby only knows how to make ASCII characters lower case. As an example, see "iss
 
 The equivalence between characters is a little bit more complicated than with ASCII strings. There is a technical and a cultural reason, for the full discussion on the issues see: "Unicode equivalence (on Wikipedia)":http://en.wikipedia.org/wiki/Unicode_equivalence.
 
-h2. What can you do?
+h3. What can you do?
 
 "Mitya":http://github.com/BadMinus solved this specific case the following way: "http://github.com/floere/picky/issues/76#issuecomment-5280965":http://github.com/floere/picky/issues/76#issuecomment-5280965, reprinted in full:
 
