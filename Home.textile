@@ -50,9 +50,11 @@ search = [[Search.new|Searches Configuration]] data do
 end
 
 [[Configuration Examples]] to get an idea how it's done.
+[[Handling UTF-8]] or cyrillic etc. alphabets
+
+h3. Integration
 
 [[Rails integration]] for a quick and easy integration in your Rails server.
-
 [[MongoMapper Example]] to see how to set up Picky to use with MongoMapper/MongoDB.
 
 h3. Configuring the client
