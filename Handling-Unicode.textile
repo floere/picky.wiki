@@ -24,7 +24,7 @@ This means: "Indexing removes characters, but not cyrillic or numeric ones, or n
 
 The Ruby documentation has more on Unicode character classes: "http://www.ruby-doc.org/core-1.9.3/Regexp.html":http://www.ruby-doc.org/core-1.9.3/Regexp.html (look for @\p{<character_class_name>}@)
 
-h2. Problems with case insensitive search engines
+h2. Problems with case insensitive searches
 
 Picky uses @downcase!@ to make searches case insensitive. This sometimes does not work.
 
