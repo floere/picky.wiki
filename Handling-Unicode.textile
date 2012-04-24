@@ -1,4 +1,4 @@
-h1. Handling Unicode / UTF-8
+h1. Handling Unicode
 
 This page answers all your questions regarding "How to make Picky work with my Unicode character sets".
 
