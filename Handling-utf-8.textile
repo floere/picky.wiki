@@ -7,7 +7,7 @@ The basic generator will generate a project that does not work with e.g. Japanes
 This is because indexing will remove all characters not defined in the example's "negative" ("remove not these") regexp:
 
 ```ruby
-remove_characters: /[^a-z0-9\s]/i
+indexing removes_characters: /[^a-z0-9\s]/i
 ```
 
 (the newlines are not removed so the text can be split on them later on). What this means is that your non-alphanumeric characters are simply removed.
@@ -15,8 +15,10 @@ remove_characters: /[^a-z0-9\s]/i
 If you wish Picky to index your Cyrillic characters, you need to tell it to do so:
 
 ```ruby
-/[^\p{Cyrillic}0-9\s]/i
+indexing removes_characters: /[^\p{Cyrillic}0-9\s]/i
 ```
+
+This means: "Indexing removes characters, but not cyrillic or numeric ones, or newlines".
 
 The Ruby documentation has more on Unicode character classes: http://www.ruby-doc.org/core-1.9.3/Regexp.html (look for @\p{<character_class_name>}@)
 
