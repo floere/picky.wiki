@@ -4,9 +4,19 @@ h2. Indexing special character sets
 
 The basic generator will generate a project that does not work with e.g. Japanese or Cyrillic character sets.
 
-This is because indexing will remove all characters not defined in the example's "negative" ("remove not these") regexp: @remove_characters: /[^a-z0-9\s]/i@ (the newlines are not removed so the text can be split on them later on). What this means is that your non-alphanumeric characters are simply removed.
+This is because indexing will remove all characters not defined in the example's "negative" ("remove not these") regexp:
 
-If you wish Picky to index your Cyrillic characters, you need to tell it to do so: @/[^\p{Cyrillic}0-9\s]/i@.
+```ruby
+remove_characters: /[^a-z0-9\s]/i
+```
+
+(the newlines are not removed so the text can be split on them later on). What this means is that your non-alphanumeric characters are simply removed.
+
+If you wish Picky to index your Cyrillic characters, you need to tell it to do so:
+
+```ruby
+/[^\p{Cyrillic}0-9\s]/i
+```
 
 The Ruby documentation has more on Unicode character classes: http://www.ruby-doc.org/core-1.9.3/Regexp.html (look for @\p{<character_class_name>}@)
 
