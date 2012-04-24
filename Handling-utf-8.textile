@@ -1,5 +1,7 @@
 h1. Handling UTF-8
 
+This page answers all your questions regarding "How to make Picky work with my Unicode character sets".
+
 h2. Indexing special character sets
 
 The basic generator will generate a project that does not work with e.g. Japanese or Cyrillic character sets.
