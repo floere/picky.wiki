@@ -32,7 +32,7 @@ As an example, see "issue 76":http://github.com/floere/picky/issues/76#issuecomm
 
 What can you do?
 
-"@BadMinus":http://github.com/BadMinus solved it the following way: http://github.com/floere/picky/issues/76#issuecomment-5280965, reprinted in full:
+"@BadMinus":http://github.com/BadMinus solved this specific case the following way: "http://github.com/floere/picky/issues/76#issuecomment-5280965":http://github.com/floere/picky/issues/76#issuecomment-5280965, reprinted in full:
 
 ```ruby
 require 'unicode' # gem
@@ -46,7 +46,7 @@ class String
 end
 ```
 
-However, "@Manfreds":http://github.com/Manfreds offers a few other solutions: http://github.com/floere/picky/issues/76#issuecomment-5280616. For example, if you used his Unichars lib:
+"@Manfreds":http://github.com/Manfreds helpfully offers a few other solutions: "http://github.com/floere/picky/issues/76#issuecomment-5280616":http://github.com/floere/picky/issues/76#issuecomment-5280616. For example, if you used his Unichars lib:
 
 ```ruby
 require 'unichars' # gem
@@ -62,7 +62,7 @@ end
 
 The mentioned libs differ in scope and performance. We suggest you use one fitting your needs.
 
-Remember: If all else fails, you can always override @String#downcase!@ to have Picky work as you need it to.
+Remember: If all else fails, you can always override @String#downcase!@ to have Ruby and Picky work as you need it to.
 
 ```ruby
 class String
