@@ -26,9 +26,11 @@ The Ruby documentation has more on Unicode character classes: "http://www.ruby-d
 
 h2. Problems with case insensitive searches
 
-Picky uses @downcase!@ to make searches case insensitive. This sometimes does not work.
+Picky uses @downcase!@ to make searches case insensitive. There are two reasons why this might cause problems with unicode strings.
 
-As an example, see "issue 76":http://github.com/floere/picky/issues/76#issuecomment-5279670. Ruby does not downcase cyrillic characters.
+Ruby only knows how to make ASCII characters lower case. As an example, see "issue 76":http://github.com/floere/picky/issues/76#issuecomment-5279670. Ruby does not downcase cyrillic characters.
+
+The equivalence between characters is a little bit more complicated than with ASCII strings. There is a technical and a cultural reason, for the full discussion on the issues see: "Unicode equivalence (on Wikipedia)":http://en.wikipedia.org/wiki/Unicode_equivalence.
 
 What can you do?
 
