@@ -20,7 +20,7 @@ indexing removes_characters: /[^\p{Cyrillic}0-9\s]/i
 
 This means: "Indexing removes characters, but not cyrillic or numeric ones, or newlines".
 
-The Ruby documentation has more on Unicode character classes: http://www.ruby-doc.org/core-1.9.3/Regexp.html (look for @\p{<character_class_name>}@)
+The Ruby documentation has more on Unicode character classes: "http://www.ruby-doc.org/core-1.9.3/Regexp.html":http://www.ruby-doc.org/core-1.9.3/Regexp.html (look for @\p{<character_class_name>}@)
 
 h2. Problems with case insensitive search engines
 
