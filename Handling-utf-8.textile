@@ -1,0 +1,56 @@
+h1. Handling UTF-8
+
+h2. Indexing special character sets
+
+The basic generator will usually
+
+h2. Problems with case insensitive search engines
+
+Picky uses @downcase!@ to make searches case insensitive. This sometimes does not work.
+
+As an example, see "issue 76":http://github.com/floere/picky/issues/76#issuecomment-5279670. Ruby does not downcase cyrillic characters.
+
+What can you do?
+
+"@BadMinus":http://github.com/BadMinus solved it the following way: http://github.com/floere/picky/issues/76#issuecomment-5280965, reprinted in full:
+
+```ruby
+require 'unicode' # gem
+class String
+  def downcase
+     Unicode::downcase(self)
+  end
+  def downcase!
+    self.replace downcase
+  end
+end
+```
+
+However, "@Manfreds":http://github.com/Manfreds offers a few other solutions: http://github.com/floere/picky/issues/76#issuecomment-5280616. For example, if you used his Unichars lib:
+
+```ruby
+require 'unichars' # gem
+class String
+  def downcase
+     Unichars.new(self).downcase
+  end
+  def downcase!
+    self.replace downcase
+  end
+end
+```
+
+The mentioned libs differ in scope and performance. We suggest you use one fitting your needs.
+
+Remember: If all else fails, you can always override @String#downcase!@ to have Picky work as you need it to.
+
+```ruby
+class String
+  def downcase
+     # Your correct downcase implementation that also works for Klingon
+  end
+  def downcase!
+    self.replace downcase
+  end
+end
+```
