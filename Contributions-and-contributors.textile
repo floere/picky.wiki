@@ -7,7 +7,7 @@ In alphabetical order:
 * "Benno Baumgartner":http://bennobaumgartner.com/ (beta testing) - listen and vote on CC music on "his evolution player":http://evolutionplayer.com/.
 * Christian Wassmer (release client similarity query testing)
 * "Dan Farino":http://github.com/danfarino (fix for processor core detection)
-* "Eloy Duran":http://github.com/alloy (feedback on code) - many small and interesting ruby projects.
+* "Eloy Duran":http://github.com/alloy (feedback on code and MacRuby problems) - many small and interesting ruby projects.
 * Fabian Roth (original ur-version)
 * Fritz Hanke (general feedback) - my dad, see "his impressive panoramic images":http://www.gigapan.org/profiles/22456/.
 * Jason Botwick (1.4.2 release problem, id indexing problem).
@@ -16,7 +16,7 @@ In alphabetical order:
 * "Glen Maddern":http://github.com/geelen (Bugreports) - see his startup "Goodfilms":http://goodfil.ms.
 * "Kaspar Schiess":http://github.com/kschiess (discussions, feedback on setup, API discussions, Wiki) - see his project "Parslet":http://github.com/kschiess/parslet. A PEG parser/transformer that rocks way harder than any other.
 * "Lee Hambley":http://github.com/leehambley (suggestion that I write "a note on realtime indexing":http://github.com/floere/picky/wiki/A-note-on-index-reloading-and-realtime-indexes).
-* "Lukas Rieder":http://github.com/overbryd (Help with MacRubyizing).
+* "Lukas Rieder":http://github.com/overbryd (Help with MacRubyizing, especially encoding problems).
 * "Matt Sanford":http://github.com/mzsanford (system requirements clarification)
 * "Niko Dittmann":http://github.com/niko ("New Relic instrumentation":https://github.com/newrelic/rpm_contrib/pull/22, pushed me to write realtime indexes, great bug hunter, wiki love, documentation, general feedback, beta testing) - see his "ruby-shout":http://github.com/niko/ruby-shout audio streaming ruby wrapper.
 * "Roger Braun":http://github.com/rogerbraun (Feedback on encoding problems, SQLite backend, making it realtime, teaching Picky japanese) - see the fantastic japanese "WaDoku search engine":http://wadoku.eu/search/index?utf8=%E2%9C%93&search=wasabi.
