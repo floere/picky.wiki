@@ -31,7 +31,7 @@ Picky gives you a hash:
   allocations: // An array of possible allocations of search terms to categories (see below). Using the example above we get:
     [
       ["books", // The index name.
-        6.0, // The weight of the result. Allocations are ordered by their weights.
+        6.0, // The score of the result. Allocations are ordered by their scores (which includes the boost).
         [
           [
             "title", // Name of the category of the following search terms.
@@ -42,7 +42,7 @@ Picky gives you a hash:
         ],
         [27], // An array of the found ids. Up to 20 per default, or more or less if you define otherwise.
       ],
-      ... // More allocations, ordered by weight, descending.
+      ... // More allocations, ordered by score, descending.
     ]
 }
 ```
@@ -53,7 +53,7 @@ h2. What is an allocation?
 
 It's a number of results, with additional metadata:
 * Which index it came from. (Helpful if you use multiple indexes in a Query)
-* What weight it has.
+* What score it has.
 * How many results are in this allocation.
 * The core of the allocation: What search terms were found in which categories. In the example below, both terms were found in the title.
 * An array of ids. Up to 20, by default.
@@ -67,7 +67,7 @@ Say you've searched for "Pinchn~ Novel". You'll get an allocation from Picky, li
 ```
 
 * @"books"@: The name of the index this allocation is coming from.
-* @7.39@: The weight of this allocation. You can increase this by setting weights in the Query configuration, see [[Query Configuration]].
+* @7.39@: The score of this allocation. You can increase this by setting boosts in the Query configuration, see [[Query Configuration]].
 * @1@: The number of results.
 * @'[["title","Pinchn~","pynchon"],["title","Novel","novel"]]@: Search terms with categories and Picky-interpreted terms. They are ordered as the user entered them:
 ** @"title"@: The category where "pynchon" has been found.
