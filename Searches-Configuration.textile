@@ -57,9 +57,9 @@ h2. weights option
 
 ```ruby
 books = Search.new books_index do
-  boost [:author]          => 6,
-        [:title, :author]  => 5,
-        [:author, :year]   => 2
+  boost [:author]          => 6, # Eg. 'Goethe'. Note that this only boosts on a single word.
+        [:title, :author]  => 5, # Eg. 'hobbit tolkien'
+        [:author, :year]   => 2  # Eg. 'orwell 1948'
 end
 ```
 Giving @[:author] => 6@ means that if results are found where Picky thinks that one or all search terms are in the title, it is weighed by 6 (a lot) higher.
