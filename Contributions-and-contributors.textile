@@ -23,6 +23,7 @@ In alphabetical order:
 * "Michał Prawda":http://github.com/prami (bug report).
 * "Niko Dittmann":http://github.com/niko ("New Relic instrumentation":https://github.com/newrelic/rpm_contrib/pull/22, pushed me to write realtime indexes, great bug hunter, wiki love, documentation, general feedback, beta testing) - see his "ruby-shout":http://github.com/niko/ruby-shout audio streaming ruby wrapper.
 * "Roger Braun":http://github.com/rogerbraun (Feedback on encoding problems, SQLite backend, making it realtime, teaching Picky japanese) - see the fantastic japanese "WaDoku search engine":http://wadoku.eu/search/index?utf8=%E2%9C%93&search=wasabi.
+* "Richo Healey":http://github.com/richo (Sane environment handling).
 * "Samuel Tonini":http://github.com/tonini (stylin') - see his "shiny":https://github.com/tonini/shiny project. Ansi and HTML formatting. It's shiny!
 * "Severin Schoepke":http://github.com/severin (general feedback, generators, documentation, webpage) - see his "tree run":http://github.com/severin/tree_run game. Made in under 3 hours.
 * "Simon Krollpfeifer":http://github.com/ClintKrollwood (user of the month for June and July 2011, Mongo source, invaluable feedback, discovered API bugs).
