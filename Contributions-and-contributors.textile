@@ -20,7 +20,7 @@ In alphabetical order:
 * "Lee Hambley":http://github.com/leehambley (suggestion that I write "a note on realtime indexing":http://github.com/floere/picky/wiki/A-note-on-index-reloading-and-realtime-indexes).
 * "Lukas Rieder":http://github.com/overbryd (Help with MacRubyizing, especially encoding problems).
 * "Matt Sanford":http://github.com/mzsanford (system requirements clarification)
-* "Michał Prawda":http://github.com/prami (bug report).
+* "Michał Prawda":http://github.com/prami (Polish character substituter, bug report).
 * "Niko Dittmann":http://github.com/niko ("New Relic instrumentation":https://github.com/newrelic/rpm_contrib/pull/22, pushed me to write realtime indexes, great bug hunter, wiki love, documentation, general feedback, beta testing) - see his "ruby-shout":http://github.com/niko/ruby-shout audio streaming ruby wrapper.
 * "Roger Braun":http://github.com/rogerbraun (Feedback on encoding problems, SQLite backend, making it realtime, teaching Picky japanese) - see the fantastic japanese "WaDoku search engine":http://wadoku.eu/search/index?utf8=%E2%9C%93&search=wasabi.
 * "Richo Healey":http://github.com/richo (Sane environment handling).
