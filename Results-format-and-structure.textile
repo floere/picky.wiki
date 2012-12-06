@@ -35,6 +35,11 @@ Picky gives you a hash:
         [
           [
             "title", // Name of the category of the following search terms.
+            "Gravity", // The original search term (upper case and all).
+            "gravity" // The search term as picky interpreted it.
+          ],
+          [
+            "author", // Name of the category of the following search terms.
             "Pinchn~", // The original search term (upper case and all).
             "pynchon" // The search term as picky interpreted it.
           ],
