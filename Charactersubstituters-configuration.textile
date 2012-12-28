@@ -6,7 +6,7 @@ Character substituters tell an indexer or query how to replace funky characters,
 [[Possible CharacterSubstituters|Charactersubstituters-configuration#character_substituters]]
 &nbsp;&nbsp;[[WestEuropean|Charactersubstituters-Configuration#character_substituters_west_european]]
 &nbsp;&nbsp;(There's a built-in Polish one)
-&nbsp;&nbsp;(And a Vietnamese one: https://github.com/duyleekun/picky-vietnamese)
+&nbsp;&nbsp;(And a Vietnamese one: [https://github.com/duyleekun/picky-vietnamese](https://github.com/duyleekun/picky-vietnamese))
 
 Q: Why don't you provide a single substituter for all the world's characters?
 A: Since it is expensive, it's better to use one that is just doing what you need.
