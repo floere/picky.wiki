@@ -14,6 +14,7 @@ In alphabetical order:
 * Jason Botwick (1.4.2 release problem, id indexing problem).
 * Johanna Ziegel (maths). See her papers and PhD dissertation.
 * "John Barton":http://github.com/joho (feedback, pull request) - see his startup "Goodfilms":http://goodfil.ms.
+* "Joost Baaij":http://github.com/tilsammans (small cleanups and modernizations).
 * "Joshua Ballanco":http://github.com/jballanc (MacRuby hint).
 * "Glen Maddern":http://github.com/geelen (Bugreports) - see his startup "Goodfilms":http://goodfil.ms.
 * "Kaspar Schiess":http://github.com/kschiess (discussions, feedback on setup, API discussions, Wiki) - see his project "Parslet":http://github.com/kschiess/parslet. A PEG parser/transformer that rocks way harder than any other.
