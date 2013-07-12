@@ -1,6 +1,6 @@
 ## Setting up Picky to use MongoDB with MongoMapper
 
-Note: Sorry for the weird example. Provided by the community – please improve if you have the time.
+Note: Sorry for the weird example (Discussed in: https://github.com/floere/picky/issues/113). Provided by the community – please improve if you have the time.
 
 For MongoDB awesomeness, just add the following files to your picky-server
 application.
