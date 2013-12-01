@@ -55,7 +55,6 @@ end
 h3. Integration
 
 [[Rails integration]] for a quick and easy integration in your Rails server.
-[[MongoMapper Example]] to see how to set up Picky to use with MongoMapper/MongoDB.
 
 h3. Configuring the client
 
