@@ -32,6 +32,7 @@ Picky gives you a hash:
     [
       ["books", // The index name.
         6.0, // The score of the result. Allocations are ordered by their scores (which includes the boost).
+        2, // The total of ids in this allocation.
         [
           [
             "title", // Name of the category of the following search terms.
