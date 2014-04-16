@@ -5,7 +5,7 @@ A big fat **THANK YOU** to all!
 In alphabetical order:
 * "Andreas Schacke":http://github.com/andi (interface) - see his "simple-navigation":http://github.com/andi/simple-navigation navigation plugin for webapps.
 * "Andy Kitchen":http://github.com/andykitchen (Clang issue) - see him live in Melbourne on his video guitar.
-* "Beat Richartz":https://github.com/beatrichartz (Documentation improvements).
+* "Beat Richartz":https://github.com/beatrichartz (Documentation improvements) - put a mustache on sinatra with "sinatra-mustache":https://github.com/beatrichartz/sinatra-mustache.
 * "Benno Baumgartner":http://bennobaumgartner.com/ (beta testing) - listen and vote on CC music on "his evolution player":http://evolutionplayer.com/.
 * Christian Wassmer (release client similarity query testing)
 * "Dan Farino":http://github.com/danfarino (fix for processor core detection)
