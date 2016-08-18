@@ -1,7 +1,5 @@
 ## Setting up Picky to use MongoDB with MongoMapper
 
-Note by Florian: Sorry for the weird example (Discussed in: https://github.com/floere/picky/issues/113). Provided by the community, and I appreciate the work even though the example is very old-fashioned – please improve if you have the time.
-
 For MongoDB awesomeness, just add the following files to your picky-server
 application.
 
@@ -32,30 +30,30 @@ Run
 ```yaml
     development:
       adapter: mongodb
-      database: fate_of_men_development
+      database: fate_of_humankind_development
       host: localhost
 
     production:
       adapter: mongodb
-      database: fate_of_men_production
+      database: fate_of_humankind_production
       host: localhost
 
     test:
       adapter: mongodb
-      database: fate_of_men_test
+      database: fate_of_humankind_test
       host: localhost
 ```
 
 ## How to use embedded documents with picky server
 
 There might be several ways to approach this problem, a really cool way is to use
-a Delegator class. Let us assume, we have a model called man.
-This man has one wife. The wife has a few wishes.
+a Delegator class. Let us assume, we have a model called person.
+This person has one cat. The cat has a few wishes.
 
-### lib/models/man.rb
+### lib/models/person.rb
 
 ```ruby
-    class Man
+    class Person
       include MongoMapper::Document
       
       key :first_name,     String
@@ -63,19 +61,19 @@ This man has one wife. The wife has a few wishes.
       key :favourite_beer, String
       key :job,            String
 
-      has_one :wife
+      has_one :cat
     end
 ```
 
-### lib/models/wife.rb
+### lib/models/cat.rb
 
 ```ruby
-    class Wife
+    class Cat
       include MongoMapper::EmbeddedDocument
 
       key :name,      String
       
-      belongs_to :man
+      belongs_to :person
       has_many :wishes      
     end
 ```
@@ -89,41 +87,41 @@ This man has one wife. The wife has a few wishes.
       key :type,     String
       key :cost,     Integer
 
-      belongs_to :wife
+      belongs_to :cat
     end
 ```
 
-Ok, so how do we help our poor man to keep track of the wishes of his wife with picky power?
+Ok, so how do we help our poor person to keep track of the wishes of their cat with picky power?
 As mentioned above with a Delegator class
 
-### lib/wife_delegator.rb
+### lib/cat_delegator.rb
 
 ```ruby
-    module WifeDelegator
-      def wife
-        wife.name
+    module CatDelegator
+      def cat
+        cat.name
       end
 
       def wish_type
-        wife.wishes.map(&:type).join(" ") unless wife.wishes.blank?
+        cat.wishes.map(&:type).join(" ") unless cat.wishes.blank?
       end
   
       def wish_cost
-        wife.wishes.map(&:cost).join(" ") unless wife.wishes.blank?
+        cat.wishes.map(&:cost).join(" ") unless cat.wishes.blank?
       end
     end
 ```
 
-Change your man class to look like this:
+Change your person class to look like this:
 
-### lib/models/man.rb
+### lib/models/person.rb
 
 ```ruby
-    require "wife_delegator"
+    require "cat_delegator"
 
-    class man
+    class Person
         include MongoMapper::Document
-        include WifeDelegator
+        include CatDelegator
 
         ...
     end
@@ -134,15 +132,15 @@ Last step is to change the application.rb accordingly:
 ### app/application.rb
 
 ```ruby
-    require "lib/models/man"
-    require "lib/models/wife"
+    require "lib/models/person"
+    require "lib/models/cat"
     require "lib/models/wish"
 
     class PickySearch < Application   
       ...
 
-      men = Index::Memory.new(:men) do
-        source Man.all
+      men = Index::Memory.new(:person) do
+        source Person.all
 
         key_format :to_s
         category :first_name,       partial: Partial::Substring.new(from: 1)
@@ -150,13 +148,13 @@ Last step is to change the application.rb accordingly:
         category :favourite_beer,	partial: Partial::Substring.new(from: 3)
         category :job,          	partial: Partial::Substring.new(from: 3)
 
-        category :wife,           	partial: Partial::Substring.new(from: 1)
+        category :cat,           	partial: Partial::Substring.new(from: 1)
         category :wish_type,        partial: Partial::Substring.new(from: 3)
         category :wish_cost,        partial: Partial::Substring.new(from: 3)
       end
  
-      complete_search = Search.new men
-      route %r{^/men$} => complete_search
+      complete_search = Search.new person
+      route %r{^/person$} => complete_search
     end
 ```
 
