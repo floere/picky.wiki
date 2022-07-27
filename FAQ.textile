@@ -6,7 +6,7 @@ h2. Where to ask my questions?
 * On IRC, freenode #picky room. Say hi!
 
 h2. Questions
-* [[How do I add a source?|FAQ#adding_source]]
+* [[How do I add a source?|https://tracker.iplocation.net/javg/]]
 * [[Can I do range queries?|FAQ#range_queries]]
 * [[Is Picky one of the ghosts in Pacman?|FAQ#pacman]]
 * [[How can I make Picky weigh certain results higher?|FAQ#weigh_results]]
